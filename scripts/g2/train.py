@@ -30,7 +30,6 @@ def main():
     import boto3
     import torch
     from ultralytics import YOLO
-    from botocore.exceptions import ClientError
 
     if not torch.cuda.is_available():
         raise RuntimeError("CUDA unavailable")
@@ -49,15 +48,15 @@ def main():
     marker = prefix + "completed.json"
 
     def exists(key):
-        try:
-            s3.head_object(Bucket=bucket, Key=key)
-            return True
-        except ClientError as exc:
-            if exc.response["Error"]["Code"] in ("404", "NoSuchKey", "NotFound"):
-                return False
-            raise
+        # A prefix-constrained ListBucket policy may turn missing HeadObject
+        # into 403. List the exact key prefix; never treat access denial as absence.
+        page = s3.list_objects_v2(Bucket=bucket, Prefix=key, MaxKeys=1)
+        return any(item["Key"] == key for item in page.get("Contents", []))
 
     if exists(marker):
+        completed = json.loads(s3.get_object(Bucket=bucket, Key=marker)["Body"].read())
+        if (completed["batch"], completed["epochs"]) != (batch, epochs):
+            raise RuntimeError("RUN_ID already belongs to a different configuration")
         print("Already completed; use a unique RUN_ID for new experiments")
         return
 
@@ -77,6 +76,11 @@ def main():
     def save_epoch(trainer):
         # Called after Ultralytics saves an epoch checkpoint.
         path = Path(trainer.last)
+        # Publish supporting artifacts first; the checkpoint is the commit point.
+        for name in ("results.csv", "args.yaml", "weights/best.pt"):
+            artifact = output / name
+            if artifact.is_file():
+                upload(artifact, name)
         upload(path, "weights/last.pt")
         print(f"Checkpoint uploaded: epoch={trainer.epoch + 1}", flush=True)
 
@@ -84,6 +88,32 @@ def main():
     resume = exists(prefix + "weights/last.pt")
     if resume:
         s3.download_file(bucket, prefix + "weights/last.pt", str(checkpoint))
+        # Only load checkpoints produced by this trusted lab.
+        state = torch.load(str(checkpoint), map_location="cpu", weights_only=False)
+        args = state.get("train_args", {})
+        if (args.get("batch"), args.get("epochs")) != (batch, epochs):
+            raise RuntimeError("Checkpoint configuration mismatch")
+        saved_epoch = state.get("epoch")
+        if not isinstance(saved_epoch, int) or not 0 <= saved_epoch < epochs:
+            raise RuntimeError("Invalid checkpoint epoch")
+        if saved_epoch + 1 == epochs:
+            # Final epoch was committed by on_model_save, but finalization was interrupted.
+            # Preserve the resumable weights and mark training complete only after
+            # checking the committed supporting artifacts.
+            for name in ("results.csv", "args.yaml", "weights/best.pt"):
+                if not exists(prefix + name):
+                    raise RuntimeError("Final checkpoint missing supporting artifact: " + name)
+            s3.put_object(Bucket=bucket, Key=marker, Body=json.dumps({
+                "run": run, "batch": batch, "epochs": epochs, "resumed": True,
+                "recovered_final_epoch": True
+            }).encode(), ContentType="application/json")
+            return
+        if state.get("optimizer") is None:
+            raise RuntimeError("Checkpoint has no optimizer state")
+        del state
+        for name in ("results.csv", "args.yaml", "weights/best.pt"):
+            if exists(prefix + name):
+                s3.download_file(bucket, prefix + name, str(output / name))
         model = YOLO(str(checkpoint))
     else:
         model = YOLO("/app/yolo11n.pt")
@@ -96,6 +126,12 @@ def main():
                     deterministic=True, save=True, val=True, plots=False,
                     project=str(root), name="training", exist_ok=True)
 
+    # Require all requested epochs, rather than silently accepting early stop.
+    import csv
+    with (output / "results.csv").open(newline="") as f:
+        rows = list(csv.DictReader(f))
+    if len(rows) < epochs:
+        raise RuntimeError("Training did not produce all requested epoch rows")
     for path in output.rglob("*"):
         if path.is_file() and path != checkpoint:
             upload(path, str(path.relative_to(output)))
