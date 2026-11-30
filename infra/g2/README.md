@@ -1,6 +1,14 @@
-# G2 Terraform — OFF-1: network and EKS control plane (not deployed)
+# G2 Terraform — OFF-1: integrated infrastructure (not deployed)
 
 > **Status (2026-11-26): Network source passed local init/fmt/validate with Terraform 1.17.2 and AWS provider 6.74.0. EKS control plane source also passed local fmt/validate (2026-11-26). No AWS resources created.** Don't run `terraform apply` yet. Terraform state is not committed.
+
+## Integrated architecture
+
+- [03 — Full AWS infrastructure (SVG)](../../docs/diagrams/g2/03-full-architecture.svg) · [draw.io](../../docs/diagrams/g2/03-full-architecture.drawio)
+- [04 — Kubernetes workload placement (SVG)](../../docs/diagrams/g2/04-workload.svg) · [draw.io](../../docs/diagrams/g2/04-workload.drawio)
+- [05 — IAM and Pod Identity (SVG)](../../docs/diagrams/g2/05-identity.svg) · [draw.io](../../docs/diagrams/g2/05-identity.drawio)
+
+These are planned experiment-state diagrams, not observed deployments. AZ placement is illustrative; GPU desired size is zero at bootstrap. Earlier diagrams remain historical snapshots.
 
 ## Logical network design
 
@@ -27,7 +35,7 @@ The integrated diagram combines resource placement and route targets in one view
 ![G2 EKS control plane architecture](../../docs/diagrams/g2/02-control-plane.svg)
 
 [Editable control-plane diagram](../../docs/diagrams/g2/02-control-plane.drawio). The network-stage snapshot remains above.
-- CPU and GPU node group sources are now defined; CNI identity, Pod Identity and add-ons are now defined; local validation pending.
+- CPU/GPU node groups, CNI identity, Pod Identity and add-ons passed local Terraform validation. Runtime checks remain pending.
 
 ## CPU managed node group (source only)
 
@@ -38,7 +46,7 @@ The integrated diagram combines resource placement and route targets in one view
 
 ## GPU managed node group (source only)
 
-- g6.xlarge, AL2023 x86_64 NVIDIA, On-Demand, min/desired/max 0/2/2, both private subnets; actual AZ placement is not guaranteed.
+- g6.xlarge, AL2023 x86_64 NVIDIA, On-Demand, min/desired/max 0/0/2 at bootstrap; set `gpu_desired_size=2` only for experiments, both private subnets; actual AZ placement is not guaranteed.
 - Encrypted 100 GiB gp3 root, IMDSv2 required, hop limit 1, shared worker IAM role.
 - Label `workload=gpu`; taint `nvidia.com/gpu=true:NoSchedule`. YOLO requires selector, toleration and GPU limit. Required node DaemonSets must tolerate the taint.
 - NVIDIA device plugin is separately installed; check CNI identity and add-on dependencies before apply. GPU source passed local fmt/validate (2026-11-26).
@@ -47,7 +55,7 @@ The integrated diagram combines resource placement and route targets in one view
 
 - `addons.tf`: managed VPC CNI, Pod Identity Agent and kube-proxy before compute; CoreDNS after CPU nodes, selected to system nodes.
 - `pod-identity.tf`: dedicated CNI role via add-on association, YOLO role via gpu-training/yolo association. Existing bucket name supplied as `data_bucket_name`; datasets read-only, results/g2 read/write, prefix-scoped listing. No object deletion.
-- Add-on compatible defaults are resolved during plan; verify versions, configuration schema, agent/CNI tolerations and bootstrap behavior before ON. Actual ServiceAccount YAML is pending.
+- Add-on compatible defaults are resolved during plan; verify versions, configuration schema, agent/CNI tolerations and bootstrap behavior before ON. ServiceAccount YAML is defined in `k8s/g2/yolo/namespace.yaml`.
 - CNI and agent use NAT for AWS API access; S3 traffic uses the gateway endpoint. No AWS deployment yet.
 
 ## Local read-only checks (no AWS resources created)
@@ -59,7 +67,7 @@ terraform fmt -check
 terraform validate
 ```
 
-`terraform init -backend=false` downloads providers but does not create AWS resources; `terraform validate` checks configuration locally. The next stage adds NVIDIA Device Plugin and workload manifests. **Do not run `terraform apply` or create chargeable NAT/EIP until the full G2 ON checklist is complete**.
+`terraform init -backend=false` downloads providers but does not create AWS resources; `terraform validate` checks configuration locally. Device Plugin and monitoring Helm templates rendered locally; YOLO Python syntax and Job rendering passed. Image build, plan, runtime and cleanup checks remain pending. **Do not run `terraform apply` or create chargeable NAT/EIP until the full G2 ON checklist is complete**.
 
 Once all stages are prepared, inspect `terraform plan` against the target AWS account and region, confirm budget/cleanup and backup, then explicitly proceed to `apply`.
 
