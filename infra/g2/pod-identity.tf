@@ -33,7 +33,7 @@ resource "aws_iam_role_policy_attachment" "cni" {
 
 resource "aws_iam_role" "yolo" {
   name               = "${var.name}-yolo-role"
-  assume_role_policy = local.pod_identity_trust
+  assume_role_policy = local.pod_identity_trust.yolo
 }
 
 resource "aws_iam_role_policy" "yolo_s3" {
