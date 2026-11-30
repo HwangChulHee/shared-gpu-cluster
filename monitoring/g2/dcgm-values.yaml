@@ -1,0 +1,24 @@
+# Chart baseline 3.7.0. Verify runtime and image compatibility before ON.
+image:
+  tag: 3.3.9-3.6.1-ubuntu22.04
+nodeSelector:
+  workload: gpu
+tolerations:
+  - key: nvidia.com/gpu
+    operator: Equal
+    value: "true"
+    effect: NoSchedule
+extraEnv:
+  - name: NVIDIA_VISIBLE_DEVICES
+    value: all
+  - name: NVIDIA_DRIVER_CAPABILITIES
+    value: compute,utility
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    memory: 512Mi
+serviceMonitor:
+  enabled: true
+  interval: 15s
