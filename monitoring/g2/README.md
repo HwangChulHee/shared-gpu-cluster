@@ -1,5 +1,5 @@
 # G2 monitoring — OFF-1
-Pinned baseline charts: kube-prometheus-stack 69.8.2 and dcgm-exporter 3.7.0. These are not latest-version claims. Verify EKS version, driver compatibility, rendered manifests and actual GPU visibility before ON. DCGM uses NVIDIA runtime device injection without requesting scheduler GPU resources; verify this works with the EKS NVIDIA AMI. SYS_ADMIN is a lab security trade-off. No public Grafana endpoint.
+Pinned baseline charts: kube-prometheus-stack 69.8.2 and dcgm-exporter 4.8.4. These are not latest-version claims. Verify EKS version, driver compatibility, rendered manifests and actual GPU visibility before ON. DCGM uses NVIDIA runtime device injection without requesting scheduler GPU resources; verify this works with the EKS NVIDIA AMI. SYS_ADMIN is a lab security trade-off. No public Grafana endpoint.
 
 ## OFF: render only
 ```bash
@@ -7,7 +7,7 @@ helm repo add prometheus-community https://prometheus-community.github.io/helm-c
 helm repo add gpu-helm-charts https://nvidia.github.io/dcgm-exporter/helm-charts
 helm repo update
 helm template mon prometheus-community/kube-prometheus-stack --version 69.8.2 -n monitoring -f monitoring/g2/stack-values.yaml > /tmp/g2-stack.yaml
-helm template dcgm gpu-helm-charts/dcgm-exporter --version 3.7.0 -n monitoring -f monitoring/g2/dcgm-values.yaml > /tmp/g2-dcgm.yaml
+helm template dcgm gpu-helm-charts/dcgm-exporter --version 4.8.4 -n monitoring -f monitoring/g2/dcgm-values.yaml > /tmp/g2-dcgm.yaml
 ```
 Inspect selectors, tolerations, resource requests, monitor selectors and datasource UID. No deployment.
 
