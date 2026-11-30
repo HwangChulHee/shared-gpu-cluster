@@ -1,0 +1,49 @@
+# G2 disposable monitoring stack.
+alertmanager:
+  enabled: false
+kubeEtcd:
+  enabled: false
+kubeScheduler:
+  enabled: false
+kubeControllerManager:
+  enabled: false
+kubeProxy:
+  enabled: false
+prometheusOperator:
+  nodeSelector:
+    workload: system
+  admissionWebhooks:
+    patch:
+      nodeSelector:
+        workload: system
+prometheus:
+  prometheusSpec:
+    nodeSelector:
+      workload: system
+    retention: 24h
+    scrapeInterval: 15s
+    serviceMonitorSelectorNilUsesHelmValues: false
+    resources:
+      requests:
+        cpu: 200m
+        memory: 512Mi
+      limits:
+        memory: 2Gi
+grafana:
+  nodeSelector:
+    workload: system
+  persistence:
+    enabled: false
+  service:
+    type: ClusterIP
+  sidecar:
+    dashboards:
+      enabled: true
+    datasources:
+      uid: prometheus
+kube-state-metrics:
+  nodeSelector:
+    workload: system
+prometheus-node-exporter:
+  tolerations:
+    - operator: Exists
