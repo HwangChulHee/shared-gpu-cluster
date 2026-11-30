@@ -1,0 +1,16 @@
+# Dedicated GPU nodes; no NFD/GFD or GPU sharing.
+nodeSelector:
+  workload: gpu
+affinity: {}
+tolerations:
+  - key: nvidia.com/gpu
+    operator: Equal
+    value: "true"
+    effect: NoSchedule
+migStrategy: none
+failOnInitError: true
+deviceListStrategy: envvar
+gfd:
+  enabled: false
+nfd:
+  enabled: false
