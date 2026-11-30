@@ -46,3 +46,13 @@ Thumbs.db
 /monitoring/backups/
 
 /artifacts/
+
+# Terraform local state, plans and account-specific variables
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+*.bak
