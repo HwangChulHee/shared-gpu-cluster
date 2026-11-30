@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: gpu-training
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: yolo
+  namespace: gpu-training
