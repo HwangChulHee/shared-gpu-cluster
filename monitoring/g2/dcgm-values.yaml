@@ -1,6 +1,6 @@
-# Chart baseline 3.7.0. Verify runtime and image compatibility before ON.
+# Chart baseline 4.8.4. Verify runtime and image compatibility before ON.
 image:
-  tag: 3.3.9-3.6.1-ubuntu22.04
+  tag: 4.6.1-4.8.4-distroless
 nodeSelector:
   workload: gpu
 tolerations:
