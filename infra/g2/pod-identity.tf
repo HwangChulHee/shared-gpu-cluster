@@ -1,19 +1,29 @@
 locals {
-  pod_identity_trust = jsonencode({
-    Version = "2012-10-17"
-    Statement = [{
-      Effect = "Allow"
-      Principal = {
-        Service = "pods.eks.amazonaws.com"
-      }
-      Action = ["sts:AssumeRole", "sts:TagSession"]
-    }]
-  })
+  pod_identity_trust = {
+    for name, identity in {
+      cni  = { namespace = "kube-system", service_account = "aws-node" }
+      yolo = { namespace = "gpu-training", service_account = "yolo" }
+    } : name => jsonencode({
+      Version = "2012-10-17"
+      Statement = [{
+        Effect    = "Allow"
+        Principal = { Service = "pods.eks.amazonaws.com" }
+        Action    = ["sts:AssumeRole", "sts:TagSession"]
+        Condition = {
+          StringEquals = {
+            "aws:RequestTag/kubernetes-namespace"       = identity.namespace
+            "aws:RequestTag/kubernetes-service-account" = identity.service_account
+            "aws:RequestTag/eks-cluster-name"           = aws_eks_cluster.g2.name
+          }
+        }
+      }]
+    })
+  }
 }
 
 resource "aws_iam_role" "cni" {
   name               = "${var.name}-cni-role"
-  assume_role_policy = local.pod_identity_trust
+  assume_role_policy = local.pod_identity_trust.cni
 }
 
 resource "aws_iam_role_policy_attachment" "cni" {
