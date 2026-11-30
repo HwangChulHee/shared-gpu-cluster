@@ -53,3 +53,14 @@ variable "data_bucket_name" {
   description = "Existing G1 S3 bucket for datasets and G2 results"
   type        = string
 }
+
+variable "gpu_desired_size" {
+  description = "GPU nodes: keep zero during infrastructure bootstrap; set two for experiments"
+  type        = number
+  default     = 0
+
+  validation {
+    condition     = contains([0, 1, 2], var.gpu_desired_size)
+    error_message = "GPU desired size must be 0, 1 or 2."
+  }
+}
