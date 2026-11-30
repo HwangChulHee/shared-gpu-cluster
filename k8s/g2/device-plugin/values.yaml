@@ -1,7 +1,7 @@
 # Dedicated GPU nodes; no NFD/GFD or GPU sharing.
 nodeSelector:
   workload: gpu
-affinity: {}
+affinity: null
 tolerations:
   - key: nvidia.com/gpu
     operator: Equal
