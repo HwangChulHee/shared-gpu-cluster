@@ -30,7 +30,7 @@ def copy_tree(src, dst):
             raise RuntimeError(f"Potential credential in {f}; review before publication")
         cleaned = text.replace(ACCOUNT, "REDACTED_ACCOUNT")
         # Keep private lab IP addresses, timing and measurement values intact.
-        cleaned = re.sub(r'(?i)(\"(?:PublicIpAddress|public_ip)\"\s*:\s*\")[^\"]+(\" )?', lambda m: m.group(1)+"REDACTED_PUBLIC_IP"+(m.group(2) or ""), cleaned)
+        cleaned = re.sub(r'(?i)("(?:PublicIpAddress|public_ip)"\s*:\s*")[^"]+(")', r'\1REDACTED_PUBLIC_IP\2', cleaned)
         rel = f.relative_to(src)
         target = dst / rel
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -61,6 +61,16 @@ def main():
             raise RuntimeError(f"Destination exists: {DEST}; review before replacing")
         import shutil
         shutil.copytree(stage,DEST)
+        reports = DEST.parent
+        performance = reports/"01-performance.md"
+        old = performance.read_text()
+        old = old.replace("원본은 공개 저장소에 업로드하지 않았다.", "공개용 원본 데이터: [성능 실험 증거](evidence/01-performance/).")
+        performance.write_text(old)
+        reliability = reports/"02-reliability.md"
+        old = reliability.read_text()
+        marker = "\n\n**공개 실험 증거:** [클러스터 실험](evidence/02-cluster/) · [단일 서버 프로세스 복구](evidence/02-process-recovery/).\n"
+        if marker.strip() not in old:
+            reliability.write_text(old.rstrip()+marker)
         print(json.dumps(counts,indent=2))
         print(f"Prepared {DEST}; review, git add and commit separately.")
 if __name__=="__main__":
