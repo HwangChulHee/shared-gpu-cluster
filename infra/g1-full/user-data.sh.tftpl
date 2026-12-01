@@ -27,9 +27,12 @@ finish() {
 trap finish EXIT
 # On initial boot, bootstrap can reboot the host. Disable EXIT trap for that deliberate reboot.
 if [[ ! -f /var/lib/g1-bootstrap/driver-installed ]]; then
-  trap - EXIT
   bash /home/ubuntu/shared-gpu-cluster/scripts/g1/bootstrap.sh
-  trap finish EXIT
+  if [[ ! -f /var/lib/g1-bootstrap/success ]]; then
+    # Driver phase requested reboot; do not power off or publish terminal status.
+    trap - EXIT
+    exit 0
+  fi
 fi
 # On reboot g1-bootstrap.service performs the remainder.
 if [[ ! -f /var/lib/g1-bootstrap/success ]]; then
