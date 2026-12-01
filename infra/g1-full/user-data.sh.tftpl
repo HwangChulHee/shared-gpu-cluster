@@ -1,0 +1,56 @@
+#!/bin/bash
+set -euxo pipefail
+exec > >(tee -a /var/log/g1-launch.log /dev/console) 2>&1
+apt-get update
+apt-get install -y git curl unzip
+runuser -u ubuntu -- git clone https://github.com/HwangChulHee/shared-gpu-cluster.git /home/ubuntu/shared-gpu-cluster
+runuser -u ubuntu -- git -C /home/ubuntu/shared-gpu-cluster checkout --detach ${revision}
+cat > /usr/local/sbin/g1-full-auto <<'EOF'
+#!/bin/bash
+set -Eeuo pipefail
+exec > >(tee -a /var/log/g1-full-auto.log /dev/console) 2>&1
+session='${session}'
+dest="s3://shared-gpu-cluster-351889159717-ap-northeast-2-an/results/g1-full/$session"
+finish() {
+  rc=$?
+  trap - EXIT
+  set +e
+  printf '{"exit_code":%s}\n' "$rc" >/tmp/g1-status.json
+  if command -v aws >/dev/null; then
+    aws s3 cp /var/log/g1-full-auto.log "$dest/automation.log" --region ap-northeast-2
+    aws s3 cp /var/log/g1-bootstrap.log "$dest/bootstrap.log" --region ap-northeast-2
+    aws s3 cp /tmp/g1-status.json "$dest/status.json" --region ap-northeast-2
+  fi
+  # Stop this dedicated instance even if upload fails; local controller verifies and destroys.
+  systemctl poweroff --no-block
+}
+trap finish EXIT
+# On initial boot, bootstrap can reboot the host. Disable EXIT trap for that deliberate reboot.
+if [[ ! -f /var/lib/g1-bootstrap/driver-installed ]]; then
+  trap - EXIT
+  bash /home/ubuntu/shared-gpu-cluster/scripts/g1/bootstrap.sh
+  trap finish EXIT
+fi
+# On reboot g1-bootstrap.service performs the remainder.
+if [[ ! -f /var/lib/g1-bootstrap/success ]]; then
+  systemctl start g1-bootstrap.service
+fi
+test -f /var/lib/g1-bootstrap/success
+runuser -u ubuntu -- env HOME=/home/ubuntu G1_SESSION="$session" bash /home/ubuntu/shared-gpu-cluster/scripts/g1/run-full-benchmark.sh
+EOF
+chmod 0700 /usr/local/sbin/g1-full-auto
+cat > /etc/systemd/system/g1-full-auto.service <<'EOF'
+[Unit]
+Description=Dedicated G1 benchmark
+Wants=network-online.target
+After=network-online.target cloud-final.service g1-bootstrap.service
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/g1-full-auto
+TimeoutStartSec=7200
+[Install]
+WantedBy=multi-user.target
+EOF
+systemctl daemon-reload
+systemctl enable g1-full-auto.service
+systemctl start --no-block g1-full-auto.service
