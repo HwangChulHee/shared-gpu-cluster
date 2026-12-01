@@ -6,7 +6,7 @@ export PYTHONUNBUFFERED=1
 source "$HOME/gpu-venv/bin/activate"
 [[ -f /var/lib/g1-bootstrap/success ]] || { echo "Bootstrap incomplete"; exit 1; }
 bucket=shared-gpu-cluster-351889159717-ap-northeast-2-an
-session="g1-full-$(date -u +%Y%m%dT%H%M%SZ)"
+session="${G1_SESSION:-g1-full-$(date -u +%Y%m%dT%H%M%SZ)}"
 nvidia-smi
 python - <<'PY'
 import torch, ultralytics
