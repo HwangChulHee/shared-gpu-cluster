@@ -1,0 +1,376 @@
+{
+    "Reservations": [
+        {
+            "ReservationId": "r-0e72a911e2efbb3ba",
+            "OwnerId": "REDACTED_ACCOUNT",
+            "RequesterId": "154997438628",
+            "Groups": [],
+            "Instances": [
+                {
+                    "Architecture": "x86_64",
+                    "BlockDeviceMappings": [
+                        {
+                            "DeviceName": "/dev/xvda",
+                            "Ebs": {
+                                "AttachTime": "2026-12-01T07:05:10+00:00",
+                                "DeleteOnTermination": true,
+                                "Status": "attached",
+                                "VolumeId": "vol-033335ce482826a68",
+                                "EbsCardIndex": 0
+                            }
+                        }
+                    ],
+                    "ClientToken": "fleet-dba43ea4-1517-699e-0610-2ca8495ed656-0",
+                    "EbsOptimized": false,
+                    "EnaSupport": true,
+                    "Hypervisor": "xen",
+                    "IamInstanceProfile": {
+                        "Arn": "arn:aws:iam::REDACTED_ACCOUNT:instance-profile/eks-4ed1182c-df70-9602-a555-f6a75f776a15",
+                        "Id": "AIPAVD3R2OYS64XPFATS2"
+                    },
+                    "NetworkInterfaces": [
+                        {
+                            "Attachment": {
+                                "AttachTime": "2026-12-01T07:05:09+00:00",
+                                "AttachmentId": "eni-attach-00c2a4ba2a6e37f64",
+                                "DeleteOnTermination": true,
+                                "DeviceIndex": 0,
+                                "Status": "attached",
+                                "NetworkCardIndex": 0
+                            },
+                            "Description": "",
+                            "Groups": [
+                                {
+                                    "GroupId": "sg-051a6aa46c0ec9f6c",
+                                    "GroupName": "eks-cluster-sg-shared-gpu-g2-eks-1748646676"
+                                }
+                            ],
+                            "Ipv6Addresses": [],
+                            "MacAddress": "0a:ff:c9:cf:43:63",
+                            "NetworkInterfaceId": "eni-092f11afd88fb6cad",
+                            "OwnerId": "REDACTED_ACCOUNT",
+                            "PrivateDnsName": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+                            "PrivateIpAddress": "10.42.11.58",
+                            "PrivateIpAddresses": [
+                                {
+                                    "Primary": true,
+                                    "PrivateDnsName": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.58"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-202.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.202"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-10.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.10"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-8.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.8"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-78.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.78"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-173.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.173"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-66.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.66"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-198.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.198"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-230.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.230"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-102.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.102"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-184.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.184"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-152.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.152"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-217.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.217"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-95.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.95"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-28.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.28"
+                                }
+                            ],
+                            "SourceDestCheck": true,
+                            "Status": "in-use",
+                            "SubnetId": "subnet-03a9f8ea523847e7f",
+                            "VpcId": "vpc-007b2f6086808de7d",
+                            "InterfaceType": "interface",
+                            "Operator": {
+                                "Managed": false
+                            }
+                        },
+                        {
+                            "Attachment": {
+                                "AttachTime": "2026-12-01T07:05:49+00:00",
+                                "AttachmentId": "eni-attach-08a438de5bf9a2ca7",
+                                "DeleteOnTermination": true,
+                                "DeviceIndex": 1,
+                                "Status": "attached",
+                                "NetworkCardIndex": 0
+                            },
+                            "Description": "aws-K8S-i-041675eaa81c2d4f6",
+                            "Groups": [
+                                {
+                                    "GroupId": "sg-051a6aa46c0ec9f6c",
+                                    "GroupName": "eks-cluster-sg-shared-gpu-g2-eks-1748646676"
+                                }
+                            ],
+                            "Ipv6Addresses": [],
+                            "MacAddress": "0a:ff:f0:b2:4e:51",
+                            "NetworkInterfaceId": "eni-0cf574f1180317727",
+                            "OwnerId": "REDACTED_ACCOUNT",
+                            "PrivateDnsName": "ip-10-42-11-43.ap-northeast-2.compute.internal",
+                            "PrivateIpAddress": "10.42.11.43",
+                            "PrivateIpAddresses": [
+                                {
+                                    "Primary": true,
+                                    "PrivateDnsName": "ip-10-42-11-43.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.43"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-233.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.233"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-14.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.14"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-79.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.79"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-237.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.237"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-205.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.205"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-194.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.194"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-226.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.226"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-161.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.161"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-155.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.155"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-60.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.60"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-61.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.61"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-93.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.93"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-125.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.125"
+                                },
+                                {
+                                    "Primary": false,
+                                    "PrivateDnsName": "ip-10-42-11-19.ap-northeast-2.compute.internal",
+                                    "PrivateIpAddress": "10.42.11.19"
+                                }
+                            ],
+                            "SourceDestCheck": true,
+                            "Status": "in-use",
+                            "SubnetId": "subnet-03a9f8ea523847e7f",
+                            "VpcId": "vpc-007b2f6086808de7d",
+                            "InterfaceType": "interface",
+                            "Operator": {
+                                "Managed": false
+                            }
+                        }
+                    ],
+                    "RootDeviceName": "/dev/xvda",
+                    "RootDeviceType": "ebs",
+                    "SecurityGroups": [
+                        {
+                            "GroupId": "sg-051a6aa46c0ec9f6c",
+                            "GroupName": "eks-cluster-sg-shared-gpu-g2-eks-1748646676"
+                        }
+                    ],
+                    "SourceDestCheck": true,
+                    "StateReason": {
+                        "Code": "Client.UserInitiatedShutdown",
+                        "Message": "Client.UserInitiatedShutdown: User initiated shutdown"
+                    },
+                    "Tags": [
+                        {
+                            "Key": "eks:cluster-name",
+                            "Value": "shared-gpu-g2-eks"
+                        },
+                        {
+                            "Key": "aws:ec2launchtemplate:version",
+                            "Value": "1"
+                        },
+                        {
+                            "Key": "aws:eks:cluster-name",
+                            "Value": "shared-gpu-g2-eks"
+                        },
+                        {
+                            "Key": "aws:ec2launchtemplate:id",
+                            "Value": "lt-0059c7fd763996e03"
+                        },
+                        {
+                            "Key": "k8s.io/cluster-autoscaler/enabled",
+                            "Value": "true"
+                        },
+                        {
+                            "Key": "kubernetes.io/cluster/shared-gpu-g2-eks",
+                            "Value": "owned"
+                        },
+                        {
+                            "Key": "aws:ec2:fleet-id",
+                            "Value": "fleet-dba43ea4-1517-699e-0610-2ca8495ed656"
+                        },
+                        {
+                            "Key": "k8s.io/cluster-autoscaler/shared-gpu-g2-eks",
+                            "Value": "owned"
+                        },
+                        {
+                            "Key": "aws:autoscaling:groupName",
+                            "Value": "eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15"
+                        },
+                        {
+                            "Key": "eks:nodegroup-name",
+                            "Value": "shared-gpu-g2-gpu"
+                        }
+                    ],
+                    "VirtualizationType": "hvm",
+                    "CpuOptions": {
+                        "CoreCount": 2,
+                        "ThreadsPerCore": 2
+                    },
+                    "CapacityReservationSpecification": {
+                        "CapacityReservationPreference": "open"
+                    },
+                    "HibernationOptions": {
+                        "Configured": false
+                    },
+                    "MetadataOptions": {
+                        "State": "pending",
+                        "HttpTokens": "required",
+                        "HttpPutResponseHopLimit": 1,
+                        "HttpEndpoint": "enabled",
+                        "HttpProtocolIpv6": "disabled",
+                        "InstanceMetadataTags": "disabled"
+                    },
+                    "EnclaveOptions": {
+                        "Enabled": false
+                    },
+                    "BootMode": "uefi-preferred",
+                    "PlatformDetails": "Linux/UNIX",
+                    "UsageOperation": "RunInstances",
+                    "UsageOperationUpdateTime": "2026-12-01T07:05:09+00:00",
+                    "PrivateDnsNameOptions": {
+                        "HostnameType": "ip-name",
+                        "EnableResourceNameDnsARecord": false,
+                        "EnableResourceNameDnsAAAARecord": false
+                    },
+                    "MaintenanceOptions": {
+                        "AutoRecovery": "default",
+                        "RebootMigration": "default"
+                    },
+                    "CurrentInstanceBootMode": "uefi",
+                    "NetworkPerformanceOptions": {
+                        "BandwidthWeighting": "default"
+                    },
+                    "Operator": {
+                        "Managed": false,
+                        "HiddenByDefault": false
+                    },
+                    "InstanceId": "i-041675eaa81c2d4f6",
+                    "ImageId": "ami-0904f7d4da06e43d4",
+                    "State": {
+                        "Code": 32,
+                        "Name": "shutting-down"
+                    },
+                    "PrivateDnsName": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+                    "PublicDnsName": "",
+                    "StateTransitionReason": "User initiated (2026-12-01 07:56:31 GMT)",
+                    "AmiLaunchIndex": 0,
+                    "ProductCodes": [],
+                    "InstanceType": "g6.xlarge",
+                    "LaunchTime": "2026-12-01T07:05:09+00:00",
+                    "Placement": {
+                        "AvailabilityZoneId": "apne2-az3",
+                        "GroupName": "",
+                        "Tenancy": "default",
+                        "AvailabilityZone": "ap-northeast-2c"
+                    },
+                    "Monitoring": {
+                        "State": "disabled"
+                    },
+                    "SubnetId": "subnet-03a9f8ea523847e7f",
+                    "VpcId": "vpc-007b2f6086808de7d",
+                    "PrivateIpAddress": "10.42.11.58"
+                }
+            ]
+        }
+    ]
+}

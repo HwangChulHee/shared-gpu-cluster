@@ -1,0 +1,18 @@
+NAME                                                     READY   STATUS    RESTARTS   AGE     IP             NODE                                              NOMINATED NODE   READINESS GATES
+pod/dcgm-dcgm-exporter-m2s7l                             1/1     Running   0          55m     10.42.10.41    ip-10-42-10-33.ap-northeast-2.compute.internal    <none>           <none>
+pod/mon-grafana-69569d759d-ljhmq                         3/3     Running   0          66m     10.42.11.224   ip-10-42-11-238.ap-northeast-2.compute.internal   <none>           <none>
+pod/mon-kube-prometheus-stack-operator-598db7ff7-h26s6   1/1     Running   0          66m     10.42.11.142   ip-10-42-11-238.ap-northeast-2.compute.internal   <none>           <none>
+pod/mon-kube-state-metrics-7db46996cd-qsl9g              1/1     Running   0          66m     10.42.11.26    ip-10-42-11-238.ap-northeast-2.compute.internal   <none>           <none>
+pod/mon-prometheus-node-exporter-m5lq2                   0/1     Pending   0          3m47s   <none>         ip-10-42-11-58.ap-northeast-2.compute.internal    <none>           <none>
+pod/mon-prometheus-node-exporter-vkdbh                   1/1     Running   0          66m     10.42.11.238   ip-10-42-11-238.ap-northeast-2.compute.internal   <none>           <none>
+pod/mon-prometheus-node-exporter-vmpt8                   1/1     Running   0          55m     10.42.10.33    ip-10-42-10-33.ap-northeast-2.compute.internal    <none>           <none>
+pod/prometheus-mon-kube-prometheus-stack-prometheus-0    2/2     Running   0          66m     10.42.11.209   ip-10-42-11-238.ap-northeast-2.compute.internal   <none>           <none>
+
+NAME                                           TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)             AGE   SELECTOR
+service/dcgm-dcgm-exporter                     ClusterIP   172.20.120.241   <none>        9400/TCP            57m   app.kubernetes.io/component=dcgm-exporter,app.kubernetes.io/instance=dcgm,app.kubernetes.io/name=dcgm-exporter
+service/mon-grafana                            ClusterIP   172.20.255.95    <none>        80/TCP              66m   app.kubernetes.io/instance=mon,app.kubernetes.io/name=grafana
+service/mon-kube-prometheus-stack-operator     ClusterIP   172.20.238.94    <none>        443/TCP             66m   app=kube-prometheus-stack-operator,release=mon
+service/mon-kube-prometheus-stack-prometheus   ClusterIP   172.20.7.30      <none>        9090/TCP,8080/TCP   66m   app.kubernetes.io/name=prometheus,operator.prometheus.io/name=mon-kube-prometheus-stack-prometheus
+service/mon-kube-state-metrics                 ClusterIP   172.20.45.25     <none>        8080/TCP            66m   app.kubernetes.io/instance=mon,app.kubernetes.io/name=kube-state-metrics
+service/mon-prometheus-node-exporter           ClusterIP   172.20.182.117   <none>        9100/TCP            66m   app.kubernetes.io/instance=mon,app.kubernetes.io/name=prometheus-node-exporter
+service/prometheus-operated                    ClusterIP   None             <none>        9090/TCP            66m   app.kubernetes.io/name=prometheus

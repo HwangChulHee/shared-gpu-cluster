@@ -1,0 +1,175 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "matrix",
+    "result": [
+      {
+        "metric": {
+          "UUID": "GPU-55602149-083e-f28d-2eef-6469b52c974b",
+          "__name__": "DCGM_FI_DEV_GPU_TEMP",
+          "container": "exporter",
+          "device": "nvidia0",
+          "endpoint": "metrics",
+          "exported_container": "yolo",
+          "exported_namespace": "gpu-training",
+          "exported_pod": "e02-b128-20261201073018-mhsxm",
+          "gpu": "0",
+          "hostname": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+          "instance": "10.42.11.217:9400",
+          "job": "dcgm-dcgm-exporter",
+          "modelName": "NVIDIA L4",
+          "namespace": "monitoring",
+          "pci_bus_id": "00000000:31:00.0",
+          "pod": "dcgm-dcgm-exporter-b5tsq",
+          "service": "dcgm-dcgm-exporter"
+        },
+        "values": [
+          [
+            1796110233,
+            "39"
+          ],
+          [
+            1796110248,
+            "37"
+          ],
+          [
+            1796110263,
+            "37"
+          ],
+          [
+            1796110278,
+            "48"
+          ],
+          [
+            1796110293,
+            "48"
+          ],
+          [
+            1796110308,
+            "53"
+          ],
+          [
+            1796110323,
+            "53"
+          ],
+          [
+            1796110338,
+            "59"
+          ],
+          [
+            1796110353,
+            "59"
+          ]
+        ]
+      },
+      {
+        "metric": {
+          "UUID": "GPU-55602149-083e-f28d-2eef-6469b52c974b",
+          "__name__": "DCGM_FI_DEV_GPU_TEMP",
+          "container": "exporter",
+          "device": "nvidia0",
+          "endpoint": "metrics",
+          "gpu": "0",
+          "hostname": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+          "instance": "10.42.11.217:9400",
+          "job": "dcgm-dcgm-exporter",
+          "modelName": "NVIDIA L4",
+          "namespace": "monitoring",
+          "pci_bus_id": "00000000:31:00.0",
+          "pod": "dcgm-dcgm-exporter-b5tsq",
+          "service": "dcgm-dcgm-exporter"
+        },
+        "values": [
+          [
+            1796110218,
+            "39"
+          ],
+          [
+            1796110368,
+            "59"
+          ],
+          [
+            1796110383,
+            "59"
+          ],
+          [
+            1796110398,
+            "51"
+          ]
+        ]
+      },
+      {
+        "metric": {
+          "UUID": "GPU-6c96d81c-fed3-dc26-4f1a-b86ebb0444c6",
+          "__name__": "DCGM_FI_DEV_GPU_TEMP",
+          "container": "exporter",
+          "device": "nvidia0",
+          "endpoint": "metrics",
+          "gpu": "0",
+          "hostname": "ip-10-42-10-33.ap-northeast-2.compute.internal",
+          "instance": "10.42.10.41:9400",
+          "job": "dcgm-dcgm-exporter",
+          "modelName": "NVIDIA L4",
+          "namespace": "monitoring",
+          "pci_bus_id": "00000000:31:00.0",
+          "pod": "dcgm-dcgm-exporter-m2s7l",
+          "service": "dcgm-dcgm-exporter"
+        },
+        "values": [
+          [
+            1796110218,
+            "33"
+          ],
+          [
+            1796110233,
+            "33"
+          ],
+          [
+            1796110248,
+            "33"
+          ],
+          [
+            1796110263,
+            "33"
+          ],
+          [
+            1796110278,
+            "33"
+          ],
+          [
+            1796110293,
+            "33"
+          ],
+          [
+            1796110308,
+            "33"
+          ],
+          [
+            1796110323,
+            "33"
+          ],
+          [
+            1796110338,
+            "33"
+          ],
+          [
+            1796110353,
+            "33"
+          ],
+          [
+            1796110368,
+            "33"
+          ],
+          [
+            1796110383,
+            "33"
+          ],
+          [
+            1796110398,
+            "33"
+          ]
+        ]
+      }
+    ]
+  }
+}

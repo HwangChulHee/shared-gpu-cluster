@@ -122,4 +122,4 @@ Batch Size를 32로 고정하고 Workers 수에 따른 학습 성능 및 시스�
 - [Terraform 구성](../../../infra/g1-full/main.tf)
 - [실험 실행 및 수집 코드](../../../scripts/g1/full-benchmark.py)
 - [실험 자동화 실행 코드](../../../scripts/g1/launch-full-from-wsl.sh)
-- 원본 실측 세션: 2026-12-01 08:44:50 UTC 시작. S3 및 로컬에 보존된 `aggregate.csv`, `runs.csv`, `report.md`, `complete.json`, 조건별 학습 로그와 `host-metrics.csv`에 근거함. 원본은 공개 저장소에 업로드하지 않았다.
+- 원본 실측 세션: 2026-12-01 08:44:50 UTC 시작. S3 및 로컬에 보존된 `aggregate.csv`, `runs.csv`, `report.md`, `complete.json`, 조건별 학습 로그와 `host-metrics.csv`에 근거함. 공개용 원본 데이터: [성능 실험 증거](evidence/01-performance/).

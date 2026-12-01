@@ -1,0 +1,68 @@
+Name:             gpu-torch-test
+Namespace:        default
+Priority:         0
+Service Account:  default
+Node:             ip-10-42-11-58.ap-northeast-2.compute.internal/10.42.11.58
+Start Time:       Tue, 01 Dec 2026 16:08:21 +0900
+Labels:           run=gpu-torch-test
+                  topology.kubernetes.io/region=ap-northeast-2
+                  topology.kubernetes.io/zone=ap-northeast-2c
+Annotations:      <none>
+Status:           Succeeded
+IP:               10.42.11.102
+IPs:
+  IP:  10.42.11.102
+Containers:
+  gpu-torch-test:
+    Container ID:  containerd://b6c1f5083ac76d365ee172199f5877baeb832c4653d8e267f79db54aee6e1b54
+    Image:         REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1
+    Image ID:      REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo@sha256:a4663a7117e43efffd3cdd80c54a9498fa869970564cf1c80018d997be1095c1
+    Port:          <none>
+    Host Port:     <none>
+    Command:
+      python
+      -c
+    Args:
+      import torch; print(torch.cuda.is_available()); print(torch.cuda.get_device_name(0)); x=torch.ones((1024,1024),device="cuda"); print(x @ x)
+    State:          Terminated
+      Reason:       Completed
+      Exit Code:    0
+      Started:      Tue, 01 Dec 2026 16:09:55 +0900
+      Finished:     Tue, 01 Dec 2026 16:09:58 +0900
+    Ready:          False
+    Restart Count:  0
+    Limits:
+      nvidia.com/gpu:  1
+    Requests:
+      nvidia.com/gpu:  1
+    Environment:       <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-28mpw (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   False 
+  Initialized                 True 
+  Ready                       False 
+  ContainersReady             False 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-28mpw:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   BestEffort
+Node-Selectors:              workload=gpu
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+                             nvidia.com/gpu=true:NoSchedule
+                             nvidia.com/gpu:NoSchedule op=Exists
+Events:
+  Type    Reason     Age    From               Message
+  ----    ------     ----   ----               -------
+  Normal  Scheduled  3m14s  default-scheduler  Successfully assigned default/gpu-torch-test to ip-10-42-11-58.ap-northeast-2.compute.internal
+  Normal  Pulling    3m13s  kubelet            spec.containers{gpu-torch-test}: Pulling image "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1"
+  Normal  Pulled     100s   kubelet            spec.containers{gpu-torch-test}: Successfully pulled image "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1" in 1m32.941s (1m32.941s including waiting). Image size: 3934419405 bytes.
+  Normal  Created    100s   kubelet            spec.containers{gpu-torch-test}: Container created
+  Normal  Started    100s   kubelet            spec.containers{gpu-torch-test}: Container started

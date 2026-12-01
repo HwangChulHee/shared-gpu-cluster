@@ -119,3 +119,5 @@ G2 원본 증거는 S3 `evidence/g2/20261201/`에 보존되어 있다. 정확한
 S3 Checkpoint를 통해 학습 상태를 컴퓨팅 자원과 분리하고, EKS Job 및 학습 재개 로직으로 Pod와 Node 장애 이후 별도의 수동 복구 없이 학습을 완료하였다. ASG를 통한 GPU 인프라 복원도 확인하였다.
 
 마지막 정상 Checkpoint 이후 진행된 학습은 유실될 수 있다. 전체 GPU Node 동시 손실, AZ 전체 장애, 업로드 도중 Checkpoint 일관성은 검증 범위에 포함하지 않았다.
+
+**공개 실험 증거:** [클러스터 실험](evidence/02-cluster/) · [단일 서버 프로세스 복구](evidence/02-process-recovery/).

@@ -1,0 +1,74 @@
+Name:             e03-c-20261201073811-lztg6
+Namespace:        gpu-training
+Priority:         0
+Service Account:  yolo
+Node:             <none>
+Labels:           batch.kubernetes.io/controller-uid=55076a25-81b2-4d42-bc92-364b005e3d78
+                  batch.kubernetes.io/job-name=e03-c-20261201073811
+                  controller-uid=55076a25-81b2-4d42-bc92-364b005e3d78
+                  eks.amazonaws.com/pod-identity=enabled
+                  job-name=e03-c-20261201073811
+Annotations:      <none>
+Status:           Pending
+IP:               
+IPs:              <none>
+Controlled By:    Job/e03-c-20261201073811
+Containers:
+  yolo:
+    Image:      REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1
+    Port:       <none>
+    Host Port:  <none>
+    Limits:
+      cpu:             3
+      memory:          10Gi
+      nvidia.com/gpu:  1
+    Requests:
+      cpu:             2
+      memory:          6Gi
+      nvidia.com/gpu:  1
+    Environment:
+      RUN_ID:                                  e03-c-20261201073811
+      DATA_BUCKET:                             shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an
+      BATCH_SIZE:                              32
+      EPOCHS:                                  5
+      AWS_STS_REGIONAL_ENDPOINTS:              regional
+      AWS_DEFAULT_REGION:                      ap-northeast-2
+      AWS_REGION:                              ap-northeast-2
+      AWS_CONTAINER_CREDENTIALS_FULL_URI:      http://169.254.170.23/v1/credentials
+      AWS_CONTAINER_AUTHORIZATION_TOKEN_FILE:  /var/run/secrets/pods.eks.amazonaws.com/serviceaccount/eks-pod-identity-token
+    Mounts:
+      /dev/shm from shm (rw)
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-mkxg7 (ro)
+      /var/run/secrets/pods.eks.amazonaws.com/serviceaccount from eks-pod-identity-token (ro)
+      /workspace from workspace (rw)
+Conditions:
+  Type           Status
+  PodScheduled   False 
+Volumes:
+  eks-pod-identity-token:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  83808
+  workspace:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     
+    SizeLimit:  30Gi
+  shm:
+    Type:       EmptyDir (a temporary directory that shares a pod's lifetime)
+    Medium:     Memory
+    SizeLimit:  1Gi
+  kube-api-access-mkxg7:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    Optional:                false
+    DownwardAPI:             true
+QoS Class:                   Burstable
+Node-Selectors:              workload=gpu
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+                             nvidia.com/gpu=true:NoSchedule
+                             nvidia.com/gpu:NoSchedule op=Exists
+Events:
+  Type     Reason            Age   From               Message
+  ----     ------            ----  ----               -------
+  Warning  FailedScheduling  102s  default-scheduler  0/3 nodes are available: 1 node(s) didn't match Pod's node affinity/selector, 2 Insufficient cpu, 2 Insufficient nvidia.com/gpu. no new claims to deallocate, preemption: 0/3 nodes are available: 1 Preemption is not helpful for scheduling, 2 No preemption victims found for incoming pod.

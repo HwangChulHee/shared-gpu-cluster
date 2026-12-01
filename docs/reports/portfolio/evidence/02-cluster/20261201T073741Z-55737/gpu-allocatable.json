@@ -1,0 +1,178 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "matrix",
+    "result": [
+      {
+        "metric": {
+          "__name__": "kube_node_status_allocatable",
+          "container": "kube-state-metrics",
+          "endpoint": "http",
+          "instance": "10.42.11.26:8080",
+          "job": "kube-state-metrics",
+          "namespace": "monitoring",
+          "node": "ip-10-42-10-33.ap-northeast-2.compute.internal",
+          "pod": "mon-kube-state-metrics-7db46996cd-qsl9g",
+          "resource": "nvidia_com_gpu",
+          "service": "mon-kube-state-metrics",
+          "unit": "integer"
+        },
+        "values": [
+          [
+            1796110421,
+            "1"
+          ],
+          [
+            1796110436,
+            "1"
+          ],
+          [
+            1796110451,
+            "1"
+          ],
+          [
+            1796110466,
+            "1"
+          ],
+          [
+            1796110481,
+            "1"
+          ],
+          [
+            1796110496,
+            "1"
+          ],
+          [
+            1796110511,
+            "1"
+          ],
+          [
+            1796110526,
+            "1"
+          ],
+          [
+            1796110541,
+            "1"
+          ],
+          [
+            1796110556,
+            "1"
+          ],
+          [
+            1796110571,
+            "1"
+          ],
+          [
+            1796110586,
+            "1"
+          ],
+          [
+            1796110601,
+            "1"
+          ],
+          [
+            1796110616,
+            "1"
+          ],
+          [
+            1796110631,
+            "1"
+          ],
+          [
+            1796110646,
+            "1"
+          ],
+          [
+            1796110661,
+            "1"
+          ]
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kube_node_status_allocatable",
+          "container": "kube-state-metrics",
+          "endpoint": "http",
+          "instance": "10.42.11.26:8080",
+          "job": "kube-state-metrics",
+          "namespace": "monitoring",
+          "node": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+          "pod": "mon-kube-state-metrics-7db46996cd-qsl9g",
+          "resource": "nvidia_com_gpu",
+          "service": "mon-kube-state-metrics",
+          "unit": "integer"
+        },
+        "values": [
+          [
+            1796110421,
+            "1"
+          ],
+          [
+            1796110436,
+            "1"
+          ],
+          [
+            1796110451,
+            "1"
+          ],
+          [
+            1796110466,
+            "1"
+          ],
+          [
+            1796110481,
+            "1"
+          ],
+          [
+            1796110496,
+            "1"
+          ],
+          [
+            1796110511,
+            "1"
+          ],
+          [
+            1796110526,
+            "1"
+          ],
+          [
+            1796110541,
+            "1"
+          ],
+          [
+            1796110556,
+            "1"
+          ],
+          [
+            1796110571,
+            "1"
+          ],
+          [
+            1796110586,
+            "1"
+          ],
+          [
+            1796110601,
+            "1"
+          ],
+          [
+            1796110616,
+            "1"
+          ],
+          [
+            1796110631,
+            "1"
+          ],
+          [
+            1796110646,
+            "1"
+          ],
+          [
+            1796110661,
+            "1"
+          ]
+        ]
+      }
+    ]
+  }
+}

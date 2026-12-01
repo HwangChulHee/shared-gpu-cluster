@@ -1,0 +1,334 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "matrix",
+    "result": [
+      {
+        "metric": {
+          "UUID": "GPU-55602149-083e-f28d-2eef-6469b52c974b",
+          "__name__": "DCGM_FI_DEV_FB_USED",
+          "container": "exporter",
+          "device": "nvidia0",
+          "endpoint": "metrics",
+          "exported_container": "yolo",
+          "exported_namespace": "gpu-training",
+          "exported_pod": "e04-pod-loss-20261201074543-k2jhg",
+          "gpu": "0",
+          "hostname": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+          "instance": "10.42.11.217:9400",
+          "job": "dcgm-dcgm-exporter",
+          "modelName": "NVIDIA L4",
+          "namespace": "monitoring",
+          "pci_bus_id": "00000000:31:00.0",
+          "pod": "dcgm-dcgm-exporter-b5tsq",
+          "service": "dcgm-dcgm-exporter"
+        },
+        "values": [
+          [
+            1796111158,
+            "0"
+          ],
+          [
+            1796111173,
+            "28"
+          ],
+          [
+            1796111188,
+            "28"
+          ],
+          [
+            1796111203,
+            "5266"
+          ],
+          [
+            1796111218,
+            "5266"
+          ],
+          [
+            1796111233,
+            "6696"
+          ],
+          [
+            1796111248,
+            "6696"
+          ],
+          [
+            1796111263,
+            "6730"
+          ],
+          [
+            1796111278,
+            "6730"
+          ],
+          [
+            1796111293,
+            "6742"
+          ]
+        ]
+      },
+      {
+        "metric": {
+          "UUID": "GPU-55602149-083e-f28d-2eef-6469b52c974b",
+          "__name__": "DCGM_FI_DEV_FB_USED",
+          "container": "exporter",
+          "device": "nvidia0",
+          "endpoint": "metrics",
+          "gpu": "0",
+          "hostname": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+          "instance": "10.42.11.217:9400",
+          "job": "dcgm-dcgm-exporter",
+          "modelName": "NVIDIA L4",
+          "namespace": "monitoring",
+          "pci_bus_id": "00000000:31:00.0",
+          "pod": "dcgm-dcgm-exporter-b5tsq",
+          "service": "dcgm-dcgm-exporter"
+        },
+        "values": [
+          [
+            1796111143,
+            "0"
+          ],
+          [
+            1796111308,
+            "6742"
+          ],
+          [
+            1796111323,
+            "0"
+          ],
+          [
+            1796111338,
+            "0"
+          ],
+          [
+            1796111353,
+            "0"
+          ],
+          [
+            1796111368,
+            "0"
+          ],
+          [
+            1796111383,
+            "0"
+          ],
+          [
+            1796111398,
+            "0"
+          ],
+          [
+            1796111413,
+            "0"
+          ],
+          [
+            1796111428,
+            "0"
+          ],
+          [
+            1796111443,
+            "0"
+          ],
+          [
+            1796111458,
+            "0"
+          ],
+          [
+            1796111473,
+            "0"
+          ],
+          [
+            1796111488,
+            "0"
+          ],
+          [
+            1796111503,
+            "0"
+          ],
+          [
+            1796111518,
+            "0"
+          ],
+          [
+            1796111533,
+            "0"
+          ],
+          [
+            1796111548,
+            "0"
+          ],
+          [
+            1796111563,
+            "0"
+          ],
+          [
+            1796111578,
+            "0"
+          ]
+        ]
+      },
+      {
+        "metric": {
+          "UUID": "GPU-6c96d81c-fed3-dc26-4f1a-b86ebb0444c6",
+          "__name__": "DCGM_FI_DEV_FB_USED",
+          "container": "exporter",
+          "device": "nvidia0",
+          "endpoint": "metrics",
+          "exported_container": "yolo",
+          "exported_namespace": "gpu-training",
+          "exported_pod": "e04-pod-loss-20261201074543-d96qx",
+          "gpu": "0",
+          "hostname": "ip-10-42-10-33.ap-northeast-2.compute.internal",
+          "instance": "10.42.10.41:9400",
+          "job": "dcgm-dcgm-exporter",
+          "modelName": "NVIDIA L4",
+          "namespace": "monitoring",
+          "pci_bus_id": "00000000:31:00.0",
+          "pod": "dcgm-dcgm-exporter-m2s7l",
+          "service": "dcgm-dcgm-exporter"
+        },
+        "values": [
+          [
+            1796111293,
+            "0"
+          ],
+          [
+            1796111308,
+            "4182"
+          ],
+          [
+            1796111323,
+            "4182"
+          ],
+          [
+            1796111338,
+            "5312"
+          ],
+          [
+            1796111353,
+            "5312"
+          ],
+          [
+            1796111368,
+            "6696"
+          ],
+          [
+            1796111383,
+            "6696"
+          ],
+          [
+            1796111398,
+            "6696"
+          ],
+          [
+            1796111413,
+            "6696"
+          ],
+          [
+            1796111428,
+            "6722"
+          ],
+          [
+            1796111443,
+            "6722"
+          ],
+          [
+            1796111458,
+            "6744"
+          ],
+          [
+            1796111473,
+            "6744"
+          ],
+          [
+            1796111488,
+            "6744"
+          ]
+        ]
+      },
+      {
+        "metric": {
+          "UUID": "GPU-6c96d81c-fed3-dc26-4f1a-b86ebb0444c6",
+          "__name__": "DCGM_FI_DEV_FB_USED",
+          "container": "exporter",
+          "device": "nvidia0",
+          "endpoint": "metrics",
+          "gpu": "0",
+          "hostname": "ip-10-42-10-33.ap-northeast-2.compute.internal",
+          "instance": "10.42.10.41:9400",
+          "job": "dcgm-dcgm-exporter",
+          "modelName": "NVIDIA L4",
+          "namespace": "monitoring",
+          "pci_bus_id": "00000000:31:00.0",
+          "pod": "dcgm-dcgm-exporter-m2s7l",
+          "service": "dcgm-dcgm-exporter"
+        },
+        "values": [
+          [
+            1796111143,
+            "0"
+          ],
+          [
+            1796111158,
+            "0"
+          ],
+          [
+            1796111173,
+            "0"
+          ],
+          [
+            1796111188,
+            "0"
+          ],
+          [
+            1796111203,
+            "0"
+          ],
+          [
+            1796111218,
+            "0"
+          ],
+          [
+            1796111233,
+            "0"
+          ],
+          [
+            1796111248,
+            "0"
+          ],
+          [
+            1796111263,
+            "0"
+          ],
+          [
+            1796111278,
+            "0"
+          ],
+          [
+            1796111503,
+            "6744"
+          ],
+          [
+            1796111518,
+            "0"
+          ],
+          [
+            1796111533,
+            "0"
+          ],
+          [
+            1796111548,
+            "0"
+          ],
+          [
+            1796111563,
+            "0"
+          ],
+          [
+            1796111578,
+            "0"
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1124 @@
+[
+  {
+    "path": "20261201T072539Z-50960/e02-b32-20261201071223-8m7lp.log",
+    "source_sha256": "8603ca0016cbf62009a326ce6a49e46b3447b4c31cb71c999b05654d5ef79e93",
+    "published_sha256": "8603ca0016cbf62009a326ce6a49e46b3447b4c31cb71c999b05654d5ef79e93",
+    "redacted": false
+  },
+  {
+    "path": "20261201T072539Z-50960/e02-b32-20261201072219-7zbkc.log",
+    "source_sha256": "2bd9d1d2edbd8844039da1ee3a02c048fd3a3d224fd386478f3805a4ad68eed4",
+    "published_sha256": "2bd9d1d2edbd8844039da1ee3a02c048fd3a3d224fd386478f3805a4ad68eed4",
+    "redacted": false
+  },
+  {
+    "path": "20261201T072539Z-50960/events.json",
+    "source_sha256": "f0e4b9c9c6ba43ca5954a1d304ee8442b463d2504f210de1fbce0138d7b83650",
+    "published_sha256": "ca220652d499fb1b7d9b0c8f314df3eee54b0da01cbe99069c899ebf090e1556",
+    "redacted": true
+  },
+  {
+    "path": "20261201T072539Z-50960/gpu-allocatable.json",
+    "source_sha256": "63ee500ed8d2e80680948873597c97b08dd8c1089f8034f9d5d32ff451288b12",
+    "published_sha256": "63ee500ed8d2e80680948873597c97b08dd8c1089f8034f9d5d32ff451288b12",
+    "redacted": false
+  },
+  {
+    "path": "20261201T072539Z-50960/gpu-power.json",
+    "source_sha256": "d0089a6809781e2c3966b31db18d15e32308b23c013d949e338ee1ce49e1ef6f",
+    "published_sha256": "d0089a6809781e2c3966b31db18d15e32308b23c013d949e338ee1ce49e1ef6f",
+    "redacted": false
+  },
+  {
+    "path": "20261201T072539Z-50960/gpu-temp.json",
+    "source_sha256": "4f8d6404e4000bf1ce30828a7c871118e3a6f9a33079892993201cab215cbb29",
+    "published_sha256": "4f8d6404e4000bf1ce30828a7c871118e3a6f9a33079892993201cab215cbb29",
+    "redacted": false
+  },
+  {
+    "path": "20261201T072539Z-50960/gpu-util.json",
+    "source_sha256": "0e91ecbb7a7a13b16644614bd5ddb21f54cca3e09aa2d114de2941ba42e260d0",
+    "published_sha256": "0e91ecbb7a7a13b16644614bd5ddb21f54cca3e09aa2d114de2941ba42e260d0",
+    "redacted": false
+  },
+  {
+    "path": "20261201T072539Z-50960/gpu-vram.json",
+    "source_sha256": "8ad15a3122e2fb0b262f80facf20e4d691aac1e71445bdc41e9dcad081f004b9",
+    "published_sha256": "8ad15a3122e2fb0b262f80facf20e4d691aac1e71445bdc41e9dcad081f004b9",
+    "redacted": false
+  },
+  {
+    "path": "20261201T072539Z-50960/job-failed.json",
+    "source_sha256": "a6a79c5c66214b284469acff9743b131bbf5b93b79525824b38d8eeefe636e04",
+    "published_sha256": "a6a79c5c66214b284469acff9743b131bbf5b93b79525824b38d8eeefe636e04",
+    "redacted": false
+  },
+  {
+    "path": "20261201T072539Z-50960/job-success.json",
+    "source_sha256": "bed462a89f7015999848e9e33912e1de6cb27694d551118ca074b5cf93a1d177",
+    "published_sha256": "bed462a89f7015999848e9e33912e1de6cb27694d551118ca074b5cf93a1d177",
+    "redacted": false
+  },
+  {
+    "path": "20261201T072539Z-50960/monitoring.txt",
+    "source_sha256": "deffe84e37a4f507b0193c7edab71789b2a999959121993d29e78e6ab57a16d0",
+    "published_sha256": "deffe84e37a4f507b0193c7edab71789b2a999959121993d29e78e6ab57a16d0",
+    "redacted": false
+  },
+  {
+    "path": "20261201T072539Z-50960/node-cpu.json",
+    "source_sha256": "0dcc649603b52d99c4df2e825025dfd22f9d9437db2b5f8cfcfea6e4d0c5469f",
+    "published_sha256": "0dcc649603b52d99c4df2e825025dfd22f9d9437db2b5f8cfcfea6e4d0c5469f",
+    "redacted": false
+  },
+  {
+    "path": "20261201T072539Z-50960/node-memory.json",
+    "source_sha256": "80cb86efaf42e41a88e78ad700e41dcf2908a037588b4bdde305f792e6c9de67",
+    "published_sha256": "80cb86efaf42e41a88e78ad700e41dcf2908a037588b4bdde305f792e6c9de67",
+    "redacted": false
+  },
+  {
+    "path": "20261201T072539Z-50960/nodes.json",
+    "source_sha256": "65bb389abb3431fc577fdc7c832196525843605a023fedf3bc474ab48f4444a0",
+    "published_sha256": "2a95a90185c013aeb2777057b1e927047392168aa973454ca9d0a33e4536ee29",
+    "redacted": true
+  },
+  {
+    "path": "20261201T072539Z-50960/pod-phase.json",
+    "source_sha256": "a2c201eccec6c5146205687204e8f0bc7b6570ce46f3aee8fbfa6d3da4c24983",
+    "published_sha256": "a2c201eccec6c5146205687204e8f0bc7b6570ce46f3aee8fbfa6d3da4c24983",
+    "redacted": false
+  },
+  {
+    "path": "20261201T072539Z-50960/targets-up.json",
+    "source_sha256": "1a9bcafee5f83a8950daeb9003925d2e3480618cbd72410354d515ee482ab6de",
+    "published_sha256": "1a9bcafee5f83a8950daeb9003925d2e3480618cbd72410354d515ee482ab6de",
+    "redacted": false
+  },
+  {
+    "path": "20261201T072539Z-50960/workloads.json",
+    "source_sha256": "5f68037ce0bbe10ad2ce660f3af83d372140c6668befea5496360b977026bc2a",
+    "published_sha256": "c538bb84add7f78a5169d682bcf0bea1c9091594fa738bcb2d74826e3294f34c",
+    "redacted": true
+  },
+  {
+    "path": "20261201T073004Z-52551/e02-b32-20261201071223-8m7lp.log",
+    "source_sha256": "8603ca0016cbf62009a326ce6a49e46b3447b4c31cb71c999b05654d5ef79e93",
+    "published_sha256": "8603ca0016cbf62009a326ce6a49e46b3447b4c31cb71c999b05654d5ef79e93",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073004Z-52551/e02-b32-20261201072219-7zbkc.log",
+    "source_sha256": "2bd9d1d2edbd8844039da1ee3a02c048fd3a3d224fd386478f3805a4ad68eed4",
+    "published_sha256": "2bd9d1d2edbd8844039da1ee3a02c048fd3a3d224fd386478f3805a4ad68eed4",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073004Z-52551/e02-b64-20261201072553-w98hc.log",
+    "source_sha256": "44e4297d3c6a35ed58d9a1f3d5cdd38bdf3180d8645acee8ba16677f20a43374",
+    "published_sha256": "44e4297d3c6a35ed58d9a1f3d5cdd38bdf3180d8645acee8ba16677f20a43374",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073004Z-52551/events.json",
+    "source_sha256": "791bdf91f8baeb3f2d5a40e36b25c2278100252291f7daa99cfde406f16d8bdf",
+    "published_sha256": "a281374ac6da2e70de8fd4d8997acab0fab4b6d56605d5a9fdbac45c8b583e2b",
+    "redacted": true
+  },
+  {
+    "path": "20261201T073004Z-52551/gpu-allocatable.json",
+    "source_sha256": "c36e2ba762f9a8334fe5d964d43d91fff68c4e685e71c4b5a3d9fbb07feb101e",
+    "published_sha256": "c36e2ba762f9a8334fe5d964d43d91fff68c4e685e71c4b5a3d9fbb07feb101e",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073004Z-52551/gpu-power.json",
+    "source_sha256": "7fbd81a0579c73206de831523301ece3509824dfdb8222a1403bdcdc3811e61a",
+    "published_sha256": "7fbd81a0579c73206de831523301ece3509824dfdb8222a1403bdcdc3811e61a",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073004Z-52551/gpu-temp.json",
+    "source_sha256": "4782146aeb08340b3b0f4e9f5d973674cdba6ac3eb3963db4401baa2dbcd927e",
+    "published_sha256": "4782146aeb08340b3b0f4e9f5d973674cdba6ac3eb3963db4401baa2dbcd927e",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073004Z-52551/gpu-util.json",
+    "source_sha256": "8e1f7f8a242577d1b80efdb73fa410da7f0e070ffdbf3f18f1b706b5f2af019b",
+    "published_sha256": "8e1f7f8a242577d1b80efdb73fa410da7f0e070ffdbf3f18f1b706b5f2af019b",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073004Z-52551/gpu-vram.json",
+    "source_sha256": "994d4e0201c84dd4da17e21ebfdce1eb9908d66337d0c40cc7ad176297814cd2",
+    "published_sha256": "994d4e0201c84dd4da17e21ebfdce1eb9908d66337d0c40cc7ad176297814cd2",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073004Z-52551/job-failed.json",
+    "source_sha256": "5cbc24cad9925e968b9ba5410a2ccfd92559f2bef0d5c3cc0c6972eb9772b69d",
+    "published_sha256": "5cbc24cad9925e968b9ba5410a2ccfd92559f2bef0d5c3cc0c6972eb9772b69d",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073004Z-52551/job-success.json",
+    "source_sha256": "4f7daa16f02cddcc8275d972a3fb921770d7563335cf40d796992b673711715c",
+    "published_sha256": "4f7daa16f02cddcc8275d972a3fb921770d7563335cf40d796992b673711715c",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073004Z-52551/monitoring.txt",
+    "source_sha256": "2cfe0e6006376ea2fa2b840072d0eaeab59e7aef35acc459d40606db11b13ce7",
+    "published_sha256": "2cfe0e6006376ea2fa2b840072d0eaeab59e7aef35acc459d40606db11b13ce7",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073004Z-52551/node-cpu.json",
+    "source_sha256": "9afc2ddb779d69abf5b2d555dc73968c986a48459d2f0d92f8e7b3d0da3d9d47",
+    "published_sha256": "9afc2ddb779d69abf5b2d555dc73968c986a48459d2f0d92f8e7b3d0da3d9d47",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073004Z-52551/node-memory.json",
+    "source_sha256": "fc8d32f76c72d635c8fcf126fd4e0cee32420b629ef3307a09d472fccd1e6e66",
+    "published_sha256": "fc8d32f76c72d635c8fcf126fd4e0cee32420b629ef3307a09d472fccd1e6e66",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073004Z-52551/nodes.json",
+    "source_sha256": "cb2337e9cc7f61ec65bd9175f775f85facce00a3acfe9c2bccdfeb03cffbb393",
+    "published_sha256": "bd32010ad1eade1eb8f3907cfca8d3ba5d6356c782501c4204e45b971d9c10a8",
+    "redacted": true
+  },
+  {
+    "path": "20261201T073004Z-52551/pod-phase.json",
+    "source_sha256": "7d29cfcc92c063567385f0a8beba2aa0901e0376c493ef57d9bed678e757c27c",
+    "published_sha256": "7d29cfcc92c063567385f0a8beba2aa0901e0376c493ef57d9bed678e757c27c",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073004Z-52551/targets-up.json",
+    "source_sha256": "a0eae747f9d3a4b0d583eb5bf81dc7b1121fe1668525e5e12cbafb94a9b683a0",
+    "published_sha256": "a0eae747f9d3a4b0d583eb5bf81dc7b1121fe1668525e5e12cbafb94a9b683a0",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073004Z-52551/workloads.json",
+    "source_sha256": "f91f13672fa293431172446caa1bb9d2a8779cabd6984b6ba727f8979e143a50",
+    "published_sha256": "bd2463edddc1caa0db8c4b480b149dbb6b623a710e1064907785aae1c8eee739",
+    "redacted": true
+  },
+  {
+    "path": "20261201T073326Z-54041/e02-b128-20261201073018-mhsxm.log",
+    "source_sha256": "68052a6279b3e1f65cefc9211d0b7f585879a4d64eb5a5d0bbc5a5c3602570a5",
+    "published_sha256": "68052a6279b3e1f65cefc9211d0b7f585879a4d64eb5a5d0bbc5a5c3602570a5",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073326Z-54041/e02-b32-20261201071223-8m7lp.log",
+    "source_sha256": "8603ca0016cbf62009a326ce6a49e46b3447b4c31cb71c999b05654d5ef79e93",
+    "published_sha256": "8603ca0016cbf62009a326ce6a49e46b3447b4c31cb71c999b05654d5ef79e93",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073326Z-54041/e02-b32-20261201072219-7zbkc.log",
+    "source_sha256": "2bd9d1d2edbd8844039da1ee3a02c048fd3a3d224fd386478f3805a4ad68eed4",
+    "published_sha256": "2bd9d1d2edbd8844039da1ee3a02c048fd3a3d224fd386478f3805a4ad68eed4",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073326Z-54041/e02-b64-20261201072553-w98hc.log",
+    "source_sha256": "44e4297d3c6a35ed58d9a1f3d5cdd38bdf3180d8645acee8ba16677f20a43374",
+    "published_sha256": "44e4297d3c6a35ed58d9a1f3d5cdd38bdf3180d8645acee8ba16677f20a43374",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073326Z-54041/events.json",
+    "source_sha256": "fce9a12a25a18c4ba1d78e147b84151508a24328dfc6fc17f035057dc875bfd6",
+    "published_sha256": "71bb8b19a70422558bf48b7890f05284efff6b235b9d2f2dbbdcda3723985199",
+    "redacted": true
+  },
+  {
+    "path": "20261201T073326Z-54041/gpu-allocatable.json",
+    "source_sha256": "009f49c47284e4a4bbf8d8fa25387f96e8be2e8f32a0523d47fa97d92a27c3bb",
+    "published_sha256": "009f49c47284e4a4bbf8d8fa25387f96e8be2e8f32a0523d47fa97d92a27c3bb",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073326Z-54041/gpu-power.json",
+    "source_sha256": "6a0b0cd1ad5c73a28da34eb39b97cc0226b6d256eff0cc993e18da02f554ef83",
+    "published_sha256": "6a0b0cd1ad5c73a28da34eb39b97cc0226b6d256eff0cc993e18da02f554ef83",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073326Z-54041/gpu-temp.json",
+    "source_sha256": "0fbe6d1bda2f180998a2231cd3a767321b165a3081a6c429057f14bec3ae4e6d",
+    "published_sha256": "0fbe6d1bda2f180998a2231cd3a767321b165a3081a6c429057f14bec3ae4e6d",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073326Z-54041/gpu-util.json",
+    "source_sha256": "00f69bf7286dd9bcaa9a409eafec985c174c934e72a426d92530ddec986001fd",
+    "published_sha256": "00f69bf7286dd9bcaa9a409eafec985c174c934e72a426d92530ddec986001fd",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073326Z-54041/gpu-vram.json",
+    "source_sha256": "20177e75f76bd7e7361a60df3f303242b576202a450893a44001f792664eb992",
+    "published_sha256": "20177e75f76bd7e7361a60df3f303242b576202a450893a44001f792664eb992",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073326Z-54041/job-failed.json",
+    "source_sha256": "648344ef428cefbe1bc9cae7441045d97ca7026e9818c8f013bd920a4cf19c50",
+    "published_sha256": "648344ef428cefbe1bc9cae7441045d97ca7026e9818c8f013bd920a4cf19c50",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073326Z-54041/job-success.json",
+    "source_sha256": "23d76faf5e47d4428d0c97187f731f93f83e84889180fcaa360f477da3b892c6",
+    "published_sha256": "23d76faf5e47d4428d0c97187f731f93f83e84889180fcaa360f477da3b892c6",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073326Z-54041/monitoring.txt",
+    "source_sha256": "83880deb700a404242cf626e455b74a586d008bfc5301cc431bb504dd3fd4ef9",
+    "published_sha256": "83880deb700a404242cf626e455b74a586d008bfc5301cc431bb504dd3fd4ef9",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073326Z-54041/node-cpu.json",
+    "source_sha256": "c81b48c16a927e165750829bb4caf3907d9bdbe61abb063304cc378fa33a6829",
+    "published_sha256": "c81b48c16a927e165750829bb4caf3907d9bdbe61abb063304cc378fa33a6829",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073326Z-54041/node-memory.json",
+    "source_sha256": "9ec838512052b2f8f3f80b5242192eda48c4bb57a4d589e2e26db4e8386c8b18",
+    "published_sha256": "9ec838512052b2f8f3f80b5242192eda48c4bb57a4d589e2e26db4e8386c8b18",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073326Z-54041/nodes.json",
+    "source_sha256": "80538900d881261d9447f4286d2c0edb214fffd8effb8095cea3f07a0a4bbfec",
+    "published_sha256": "f69273cd3335971c2f78ffbd6746eca133bdcda1cfdde4d78518806f6bd8dbc4",
+    "redacted": true
+  },
+  {
+    "path": "20261201T073326Z-54041/pod-phase.json",
+    "source_sha256": "775a9f63adeece233549cc5e9914e89741fc5ecfda2e94efceb4390d207586ba",
+    "published_sha256": "775a9f63adeece233549cc5e9914e89741fc5ecfda2e94efceb4390d207586ba",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073326Z-54041/targets-up.json",
+    "source_sha256": "b7a48f27725093f64460020a238360cc4cd027eb1ee9dc3b7663af3ba67269a9",
+    "published_sha256": "b7a48f27725093f64460020a238360cc4cd027eb1ee9dc3b7663af3ba67269a9",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073326Z-54041/workloads.json",
+    "source_sha256": "1e71c49f8be470f5bb19797b6c2d8113098f34db287fb2ad28dce2ca3ba64010",
+    "published_sha256": "b2905483091b64abb9e3b844a8f72315d54e98881bd23dbf583a128e72bdd054",
+    "redacted": true
+  },
+  {
+    "path": "20261201T073741Z-55737/e02-b128-20261201073018-mhsxm.log",
+    "source_sha256": "68052a6279b3e1f65cefc9211d0b7f585879a4d64eb5a5d0bbc5a5c3602570a5",
+    "published_sha256": "68052a6279b3e1f65cefc9211d0b7f585879a4d64eb5a5d0bbc5a5c3602570a5",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/e02-b256-20261201073341-jb5dn.log",
+    "source_sha256": "4d18c4ab237d9b2cffa0e513c84250a780c2c0171324ad31f178e2c5d2b68b07",
+    "published_sha256": "4d18c4ab237d9b2cffa0e513c84250a780c2c0171324ad31f178e2c5d2b68b07",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/e02-b32-20261201071223-8m7lp.log",
+    "source_sha256": "8603ca0016cbf62009a326ce6a49e46b3447b4c31cb71c999b05654d5ef79e93",
+    "published_sha256": "8603ca0016cbf62009a326ce6a49e46b3447b4c31cb71c999b05654d5ef79e93",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/e02-b32-20261201072219-7zbkc.log",
+    "source_sha256": "2bd9d1d2edbd8844039da1ee3a02c048fd3a3d224fd386478f3805a4ad68eed4",
+    "published_sha256": "2bd9d1d2edbd8844039da1ee3a02c048fd3a3d224fd386478f3805a4ad68eed4",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/e02-b64-20261201072553-w98hc.log",
+    "source_sha256": "44e4297d3c6a35ed58d9a1f3d5cdd38bdf3180d8645acee8ba16677f20a43374",
+    "published_sha256": "44e4297d3c6a35ed58d9a1f3d5cdd38bdf3180d8645acee8ba16677f20a43374",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/events.json",
+    "source_sha256": "e9cfecf2a9f6fe2d1acd227252158701942b6027abbfab5a0087fd021dbc0c06",
+    "published_sha256": "d4624de2f56d0b838f39849e5afadb9a5d5e8024ba00e3d3e1108f87f5e79f24",
+    "redacted": true
+  },
+  {
+    "path": "20261201T073741Z-55737/gpu-allocatable.json",
+    "source_sha256": "e2cd1d5010d286dacf0c7c5b2915b102641352db987da721ca3b8d45ed086b24",
+    "published_sha256": "e2cd1d5010d286dacf0c7c5b2915b102641352db987da721ca3b8d45ed086b24",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/gpu-power.json",
+    "source_sha256": "b6a510aa5e3b551e070222959309bc8f4d0effe333f09926f88e64d33a135204",
+    "published_sha256": "b6a510aa5e3b551e070222959309bc8f4d0effe333f09926f88e64d33a135204",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/gpu-temp.json",
+    "source_sha256": "2a79ca1f41971fa0e37dd0644fe1b12346243a023fec10f2feb54397e92de566",
+    "published_sha256": "2a79ca1f41971fa0e37dd0644fe1b12346243a023fec10f2feb54397e92de566",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/gpu-util.json",
+    "source_sha256": "a9d7da570e5015795510e9b7797a45cd24663a2afd19e615c5dafeeca19e5125",
+    "published_sha256": "a9d7da570e5015795510e9b7797a45cd24663a2afd19e615c5dafeeca19e5125",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/gpu-vram.json",
+    "source_sha256": "2b9e8931b2bf602263c35d161edff256e261234de30a1c5cec5fa6e584e57d1c",
+    "published_sha256": "2b9e8931b2bf602263c35d161edff256e261234de30a1c5cec5fa6e584e57d1c",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/job-failed.json",
+    "source_sha256": "0d2295117a38b5ffb99f9203b0b396a30ef6e7e291ffe80bb4ccbc091c26c78f",
+    "published_sha256": "0d2295117a38b5ffb99f9203b0b396a30ef6e7e291ffe80bb4ccbc091c26c78f",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/job-success.json",
+    "source_sha256": "ba7f78cf4b0e3f3a9227df917b9037d2d2cdc54628f99ac82a33f78ab665ddb6",
+    "published_sha256": "ba7f78cf4b0e3f3a9227df917b9037d2d2cdc54628f99ac82a33f78ab665ddb6",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/monitoring.txt",
+    "source_sha256": "b989ed2bcff81beeb162727ada2d06dbd3ab9df811fb7be326a43c9a019b6be1",
+    "published_sha256": "b989ed2bcff81beeb162727ada2d06dbd3ab9df811fb7be326a43c9a019b6be1",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/node-cpu.json",
+    "source_sha256": "7dd7f3d91940b63638987468201971425e136db5d20bec798df54bbddfdcf6da",
+    "published_sha256": "7dd7f3d91940b63638987468201971425e136db5d20bec798df54bbddfdcf6da",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/node-memory.json",
+    "source_sha256": "dc6e4835a85ff42ce99283a055237152990115933ee2299dee9ec02b232d94e7",
+    "published_sha256": "dc6e4835a85ff42ce99283a055237152990115933ee2299dee9ec02b232d94e7",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/nodes.json",
+    "source_sha256": "b315b35b9d34ea5ff9ece768b615007970b50671034f1c1a3e850c83aa1554aa",
+    "published_sha256": "969b6e70b82ad7fb7d6ac47caf91d71f00dd5ddd5709cd41e23212a3ed7893f0",
+    "redacted": true
+  },
+  {
+    "path": "20261201T073741Z-55737/pod-phase.json",
+    "source_sha256": "7e9ee1c8c8d70129cd684d0e45dbb84fbf8ca1c88d1d9ce79b73a5df71856428",
+    "published_sha256": "7e9ee1c8c8d70129cd684d0e45dbb84fbf8ca1c88d1d9ce79b73a5df71856428",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/targets-up.json",
+    "source_sha256": "22e6d5f978b2ceac45ad2fea992d3d1ac413173416ff7bafe51f77b47def6181",
+    "published_sha256": "22e6d5f978b2ceac45ad2fea992d3d1ac413173416ff7bafe51f77b47def6181",
+    "redacted": false
+  },
+  {
+    "path": "20261201T073741Z-55737/workloads.json",
+    "source_sha256": "6b95a69df4a8b62007a58b687118fffbb7d7051e7bdab44fec6722babee62d72",
+    "published_sha256": "f25768c3ab1a5986da418a7040ed2c4777744ec6bdb924975b59c729cb47d141",
+    "redacted": true
+  },
+  {
+    "path": "20261201T074433Z-59311/e02-b128-20261201073018-mhsxm.log",
+    "source_sha256": "68052a6279b3e1f65cefc9211d0b7f585879a4d64eb5a5d0bbc5a5c3602570a5",
+    "published_sha256": "68052a6279b3e1f65cefc9211d0b7f585879a4d64eb5a5d0bbc5a5c3602570a5",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/e02-b256-20261201073341-jb5dn.log",
+    "source_sha256": "4d18c4ab237d9b2cffa0e513c84250a780c2c0171324ad31f178e2c5d2b68b07",
+    "published_sha256": "4d18c4ab237d9b2cffa0e513c84250a780c2c0171324ad31f178e2c5d2b68b07",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/e02-b32-20261201071223-8m7lp.log",
+    "source_sha256": "8603ca0016cbf62009a326ce6a49e46b3447b4c31cb71c999b05654d5ef79e93",
+    "published_sha256": "8603ca0016cbf62009a326ce6a49e46b3447b4c31cb71c999b05654d5ef79e93",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/e02-b32-20261201072219-7zbkc.log",
+    "source_sha256": "2bd9d1d2edbd8844039da1ee3a02c048fd3a3d224fd386478f3805a4ad68eed4",
+    "published_sha256": "2bd9d1d2edbd8844039da1ee3a02c048fd3a3d224fd386478f3805a4ad68eed4",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/e02-b64-20261201072553-w98hc.log",
+    "source_sha256": "44e4297d3c6a35ed58d9a1f3d5cdd38bdf3180d8645acee8ba16677f20a43374",
+    "published_sha256": "44e4297d3c6a35ed58d9a1f3d5cdd38bdf3180d8645acee8ba16677f20a43374",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/e03-a-20261201073811-wvg5q.log",
+    "source_sha256": "49b373e2847ee6d8f8c5829b59de87be3e6f99867e5535b1599ec8751958f890",
+    "published_sha256": "49b373e2847ee6d8f8c5829b59de87be3e6f99867e5535b1599ec8751958f890",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/e03-b-20261201073811-m72km.log",
+    "source_sha256": "3b9d9d9a370beb32c398de89c6258f92242080830c34360e3c893b48463de525",
+    "published_sha256": "3b9d9d9a370beb32c398de89c6258f92242080830c34360e3c893b48463de525",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/e03-c-20261201073811-lztg6.log",
+    "source_sha256": "7eaf71f948c8a469c37868ce3821bf6f7bb67b961f9bcf07b58e481e1ec9d9ef",
+    "published_sha256": "7eaf71f948c8a469c37868ce3821bf6f7bb67b961f9bcf07b58e481e1ec9d9ef",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/events.json",
+    "source_sha256": "60d186cfeab688d6fed45fc23669ab04a974d064412436ec41914b97fed67019",
+    "published_sha256": "fcdc3ee12e370b0b04f48ab31fe9094ceba7de6f783639858386d74dc4ba55f9",
+    "redacted": true
+  },
+  {
+    "path": "20261201T074433Z-59311/gpu-allocatable.json",
+    "source_sha256": "89420de0ba3ca6886d5c9fd3948b1754cd306bc9d7265cca9a993c8f4af9eecc",
+    "published_sha256": "89420de0ba3ca6886d5c9fd3948b1754cd306bc9d7265cca9a993c8f4af9eecc",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/gpu-power.json",
+    "source_sha256": "6ac9af03c6cadfcae1c7e270c0602547aa9ff1b7e73f0b3d1f75b1e5ef98d516",
+    "published_sha256": "6ac9af03c6cadfcae1c7e270c0602547aa9ff1b7e73f0b3d1f75b1e5ef98d516",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/gpu-temp.json",
+    "source_sha256": "b7a3c7e147105eae803878a4d73c2a29091ed562931050d14e70cfcecba650bd",
+    "published_sha256": "b7a3c7e147105eae803878a4d73c2a29091ed562931050d14e70cfcecba650bd",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/gpu-util.json",
+    "source_sha256": "a469bcd4ec58d523d9a6542b9980abf57764d83d8cf7445ab5c258225ec55105",
+    "published_sha256": "a469bcd4ec58d523d9a6542b9980abf57764d83d8cf7445ab5c258225ec55105",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/gpu-vram.json",
+    "source_sha256": "5a4d734482ced498ea512573e2d1c29e729496da8c787640c71932c62ba010a6",
+    "published_sha256": "5a4d734482ced498ea512573e2d1c29e729496da8c787640c71932c62ba010a6",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/job-failed.json",
+    "source_sha256": "706e4a5c57960212dddef19848d1f39a49417d8d61c4305053a4469515be30f0",
+    "published_sha256": "706e4a5c57960212dddef19848d1f39a49417d8d61c4305053a4469515be30f0",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/job-success.json",
+    "source_sha256": "e0b4357bf3a3bd5c5e0adbb22c7bdef51515616e58ef79cf64c144690a4ac7ff",
+    "published_sha256": "e0b4357bf3a3bd5c5e0adbb22c7bdef51515616e58ef79cf64c144690a4ac7ff",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/monitoring.txt",
+    "source_sha256": "f7e3d6b6ca88ecd99403067958be0fd817a3d6b9910eed1cc2aee22959eb8f7a",
+    "published_sha256": "f7e3d6b6ca88ecd99403067958be0fd817a3d6b9910eed1cc2aee22959eb8f7a",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/node-cpu.json",
+    "source_sha256": "398d8352fedf97723c37d81ef98825975f4dadcdc8d7b053976ba4645d15eeba",
+    "published_sha256": "398d8352fedf97723c37d81ef98825975f4dadcdc8d7b053976ba4645d15eeba",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/node-memory.json",
+    "source_sha256": "01ca4a62243f49cb9048d6510a853d2fa425467af0eb99d26650aed4e1ea6e24",
+    "published_sha256": "01ca4a62243f49cb9048d6510a853d2fa425467af0eb99d26650aed4e1ea6e24",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/nodes.json",
+    "source_sha256": "25383fa65ce3335473cda7c252344f1c6904564e81b1eef3703461e2f096b313",
+    "published_sha256": "6cd90f545ea99da96c07b0366c6daab27615e9e2d602c128b7c15a481bebfa7e",
+    "redacted": true
+  },
+  {
+    "path": "20261201T074433Z-59311/pod-phase.json",
+    "source_sha256": "e854414dcf79a8afdfdcbbf78b0f4e38cd7b36670c4f7004abf39c47ee729138",
+    "published_sha256": "e854414dcf79a8afdfdcbbf78b0f4e38cd7b36670c4f7004abf39c47ee729138",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/targets-up.json",
+    "source_sha256": "12ce0347598444eb0e6d7813f0f14730dac2d2945fb1877a31488df2354d91f3",
+    "published_sha256": "12ce0347598444eb0e6d7813f0f14730dac2d2945fb1877a31488df2354d91f3",
+    "redacted": false
+  },
+  {
+    "path": "20261201T074433Z-59311/workloads.json",
+    "source_sha256": "93f3b3cd4f9dec6877533dcc039dcadf9fd21fa9914badccc5e54967e82e7ead",
+    "published_sha256": "18106b1dd84b481362ab9997a33baf925ab2544d39e4af222c19d6eab5dd6059",
+    "redacted": true
+  },
+  {
+    "path": "20261201T075306Z-63521/e02-b128-20261201073018-mhsxm.log",
+    "source_sha256": "68052a6279b3e1f65cefc9211d0b7f585879a4d64eb5a5d0bbc5a5c3602570a5",
+    "published_sha256": "68052a6279b3e1f65cefc9211d0b7f585879a4d64eb5a5d0bbc5a5c3602570a5",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/e02-b256-20261201073341-jb5dn.log",
+    "source_sha256": "4d18c4ab237d9b2cffa0e513c84250a780c2c0171324ad31f178e2c5d2b68b07",
+    "published_sha256": "4d18c4ab237d9b2cffa0e513c84250a780c2c0171324ad31f178e2c5d2b68b07",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/e02-b32-20261201071223-8m7lp.log",
+    "source_sha256": "8603ca0016cbf62009a326ce6a49e46b3447b4c31cb71c999b05654d5ef79e93",
+    "published_sha256": "8603ca0016cbf62009a326ce6a49e46b3447b4c31cb71c999b05654d5ef79e93",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/e02-b32-20261201072219-7zbkc.log",
+    "source_sha256": "2bd9d1d2edbd8844039da1ee3a02c048fd3a3d224fd386478f3805a4ad68eed4",
+    "published_sha256": "2bd9d1d2edbd8844039da1ee3a02c048fd3a3d224fd386478f3805a4ad68eed4",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/e02-b64-20261201072553-w98hc.log",
+    "source_sha256": "44e4297d3c6a35ed58d9a1f3d5cdd38bdf3180d8645acee8ba16677f20a43374",
+    "published_sha256": "44e4297d3c6a35ed58d9a1f3d5cdd38bdf3180d8645acee8ba16677f20a43374",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/e03-a-20261201073811-wvg5q.log",
+    "source_sha256": "49b373e2847ee6d8f8c5829b59de87be3e6f99867e5535b1599ec8751958f890",
+    "published_sha256": "49b373e2847ee6d8f8c5829b59de87be3e6f99867e5535b1599ec8751958f890",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/e03-b-20261201073811-m72km.log",
+    "source_sha256": "3b9d9d9a370beb32c398de89c6258f92242080830c34360e3c893b48463de525",
+    "published_sha256": "3b9d9d9a370beb32c398de89c6258f92242080830c34360e3c893b48463de525",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/e03-c-20261201073811-lztg6.log",
+    "source_sha256": "7eaf71f948c8a469c37868ce3821bf6f7bb67b961f9bcf07b58e481e1ec9d9ef",
+    "published_sha256": "7eaf71f948c8a469c37868ce3821bf6f7bb67b961f9bcf07b58e481e1ec9d9ef",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/e04-pod-loss-20261201074543-d96qx.log",
+    "source_sha256": "51434a5610580715a3dc61b249b724c3a52f80bb556500c8a6b2cd6f158c615f",
+    "published_sha256": "51434a5610580715a3dc61b249b724c3a52f80bb556500c8a6b2cd6f158c615f",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/events.json",
+    "source_sha256": "33ac482b56b42fffa55db155fb61f31ff16111e76d9a12c6f3f5e26179a75505",
+    "published_sha256": "b0045679ef23beb129bdb223709b69bc0bc878df89d00ad085fd482cb6aa26bd",
+    "redacted": true
+  },
+  {
+    "path": "20261201T075306Z-63521/gpu-allocatable.json",
+    "source_sha256": "6fec1579b693560c7e9cd9727421bcffcb7f990d5e8c81c6a8d2174ce5ba51ec",
+    "published_sha256": "6fec1579b693560c7e9cd9727421bcffcb7f990d5e8c81c6a8d2174ce5ba51ec",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/gpu-power.json",
+    "source_sha256": "86c276cbec9b3b5def929f323e396066415e6efecfe171c732e23c1bb9540b36",
+    "published_sha256": "86c276cbec9b3b5def929f323e396066415e6efecfe171c732e23c1bb9540b36",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/gpu-temp.json",
+    "source_sha256": "ebf6d2b96f0293ef742b88232fadbcc4b7dbee9707640d75dc7656e011aa6063",
+    "published_sha256": "ebf6d2b96f0293ef742b88232fadbcc4b7dbee9707640d75dc7656e011aa6063",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/gpu-util.json",
+    "source_sha256": "f7f7f829994f3b013173b7d2231c9dcbd163216aeaa51c118fe4a65577ee2d8a",
+    "published_sha256": "f7f7f829994f3b013173b7d2231c9dcbd163216aeaa51c118fe4a65577ee2d8a",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/gpu-vram.json",
+    "source_sha256": "80ae7ce551b7c877ff223266e991cee11177b0c126c9f8e295a9edd947c31803",
+    "published_sha256": "80ae7ce551b7c877ff223266e991cee11177b0c126c9f8e295a9edd947c31803",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/job-failed.json",
+    "source_sha256": "f493ed40ea5a54d497bd25a509f20704b55383b46c901b27fc13da57d548881f",
+    "published_sha256": "f493ed40ea5a54d497bd25a509f20704b55383b46c901b27fc13da57d548881f",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/job-success.json",
+    "source_sha256": "352c775301bfcd4455e445b8dffc47fd25f2dd03ab04b2c86bbaeba64677aec5",
+    "published_sha256": "352c775301bfcd4455e445b8dffc47fd25f2dd03ab04b2c86bbaeba64677aec5",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/monitoring.txt",
+    "source_sha256": "d8ab3127b06d347f72c4d630cf8c230eafaef5ced47266c0e822aa63b9ab35b2",
+    "published_sha256": "d8ab3127b06d347f72c4d630cf8c230eafaef5ced47266c0e822aa63b9ab35b2",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/node-cpu.json",
+    "source_sha256": "db8473b75673173b3afe0ce49c4e4adb61e5e1786f5ef48b6d843257ee0916e8",
+    "published_sha256": "db8473b75673173b3afe0ce49c4e4adb61e5e1786f5ef48b6d843257ee0916e8",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/node-memory.json",
+    "source_sha256": "2cc0840ee56dc71fb7c7f3533141b67cb3a599d13fb3e02d3d7a4c81d5cc661f",
+    "published_sha256": "2cc0840ee56dc71fb7c7f3533141b67cb3a599d13fb3e02d3d7a4c81d5cc661f",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/nodes.json",
+    "source_sha256": "f927fb50f420c6a1de4908d8ff865cb5494be1e87fc7187c32f2a6162cf049df",
+    "published_sha256": "940f4ab57130a2df0d65f4fe4669fe43ce30c959876e5db9130bd54a63e96e63",
+    "redacted": true
+  },
+  {
+    "path": "20261201T075306Z-63521/pod-phase.json",
+    "source_sha256": "81b0d91da195f727f25b0bac2a7afda37e12390470324420eccc607df83bee29",
+    "published_sha256": "81b0d91da195f727f25b0bac2a7afda37e12390470324420eccc607df83bee29",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/targets-up.json",
+    "source_sha256": "b4c00ec845e8c244c3572ac401f86c8f2c4b36da8893d6a235e6fab42affca66",
+    "published_sha256": "b4c00ec845e8c244c3572ac401f86c8f2c4b36da8893d6a235e6fab42affca66",
+    "redacted": false
+  },
+  {
+    "path": "20261201T075306Z-63521/workloads.json",
+    "source_sha256": "27d399a65f23ef1fefb1b0447a3c66dab1d2b376d43cfdea62f59baebc4fbd90",
+    "published_sha256": "2b5772de874ef8a5014fb80748bc878960ec94b0220fe919b56b0aef660511cd",
+    "redacted": true
+  },
+  {
+    "path": "20261201T080049Z-68088/e03-b-20261201073811-m72km.log",
+    "source_sha256": "3b9d9d9a370beb32c398de89c6258f92242080830c34360e3c893b48463de525",
+    "published_sha256": "3b9d9d9a370beb32c398de89c6258f92242080830c34360e3c893b48463de525",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080049Z-68088/e04-pod-loss-20261201074543-d96qx.log",
+    "source_sha256": "51434a5610580715a3dc61b249b724c3a52f80bb556500c8a6b2cd6f158c615f",
+    "published_sha256": "51434a5610580715a3dc61b249b724c3a52f80bb556500c8a6b2cd6f158c615f",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080049Z-68088/e05-node-loss-20261201075325-7vlhn.log",
+    "source_sha256": "f368cf031df0cd1e935c8c31d698cb1468fc266f8777b668374160490f909fb2",
+    "published_sha256": "f368cf031df0cd1e935c8c31d698cb1468fc266f8777b668374160490f909fb2",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080049Z-68088/e05-node-loss-20261201075325-trxtp.log",
+    "source_sha256": "05c6e11a6391d7ab7dcc1d688700b7627ba148b49e61b3db65c66de4461a44c8",
+    "published_sha256": "05c6e11a6391d7ab7dcc1d688700b7627ba148b49e61b3db65c66de4461a44c8",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080049Z-68088/events.json",
+    "source_sha256": "367ac385cde9bb0ff7c157c582443dbe6fcf6dad825fabf844e68496c538a019",
+    "published_sha256": "f2fc347fa49950f4dd5ecf5a00088de478b484af67528c7c0a6abf03d5f2a40f",
+    "redacted": true
+  },
+  {
+    "path": "20261201T080049Z-68088/gpu-allocatable.json",
+    "source_sha256": "abcd4178f509583e2d5171dfa28c214ca30f8221d0c69289ae9e0fdc847b8a1e",
+    "published_sha256": "abcd4178f509583e2d5171dfa28c214ca30f8221d0c69289ae9e0fdc847b8a1e",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080049Z-68088/gpu-power.json",
+    "source_sha256": "506b33e63752919d86c279c66390bcfcefb20a6cf5f78464342924c62e8e67b8",
+    "published_sha256": "506b33e63752919d86c279c66390bcfcefb20a6cf5f78464342924c62e8e67b8",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080049Z-68088/gpu-temp.json",
+    "source_sha256": "8af4448945a959a88ff564fc16ba4016f4bcad789e36e07205490c7e8f545564",
+    "published_sha256": "8af4448945a959a88ff564fc16ba4016f4bcad789e36e07205490c7e8f545564",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080049Z-68088/gpu-util.json",
+    "source_sha256": "41290c4411ec3be409e70e60e85725e5de3e663276143625fe7a67be77f243d9",
+    "published_sha256": "41290c4411ec3be409e70e60e85725e5de3e663276143625fe7a67be77f243d9",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080049Z-68088/gpu-vram.json",
+    "source_sha256": "6b6b45e9927d9f6b37f0d098da20395c4b65fbb60cd9f9d0d34fc2b4730f286c",
+    "published_sha256": "6b6b45e9927d9f6b37f0d098da20395c4b65fbb60cd9f9d0d34fc2b4730f286c",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080049Z-68088/job-failed.json",
+    "source_sha256": "97125a07376702b6c809bed28ffdd35eb2392c7c6639749bfc7391579bbfeeba",
+    "published_sha256": "97125a07376702b6c809bed28ffdd35eb2392c7c6639749bfc7391579bbfeeba",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080049Z-68088/job-success.json",
+    "source_sha256": "766a3d8032b7cee4bdb28ee157e8afb70bf0d8401d28a23132b64b6802b7e348",
+    "published_sha256": "766a3d8032b7cee4bdb28ee157e8afb70bf0d8401d28a23132b64b6802b7e348",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080049Z-68088/monitoring.txt",
+    "source_sha256": "d51acfc07b5515e77034648b825833d31aa2946de685bab7faffc1fea2fa945c",
+    "published_sha256": "d51acfc07b5515e77034648b825833d31aa2946de685bab7faffc1fea2fa945c",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080049Z-68088/node-cpu.json",
+    "source_sha256": "7bd96e7e5af067602684f2f2453b32c23473431ba5ef6725d9f7d8b1f91b1ffd",
+    "published_sha256": "7bd96e7e5af067602684f2f2453b32c23473431ba5ef6725d9f7d8b1f91b1ffd",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080049Z-68088/node-memory.json",
+    "source_sha256": "4087dfe96cd0f0faf706b1bc2dc46539f566953bae148a687fbb5b082468d046",
+    "published_sha256": "4087dfe96cd0f0faf706b1bc2dc46539f566953bae148a687fbb5b082468d046",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080049Z-68088/nodes.json",
+    "source_sha256": "3fd3fe1034da35ccce78b36298444c7d840fed1efd4e781232ba956e665f5dec",
+    "published_sha256": "e6aa7370b68c712753529ec426076d95d6c2b142408439b3728f2f6498bdbc51",
+    "redacted": true
+  },
+  {
+    "path": "20261201T080049Z-68088/pod-phase.json",
+    "source_sha256": "35371f2456e2564bbf1cd494336d83ed647b0eb3dc44ac6b508450c6d0984c03",
+    "published_sha256": "35371f2456e2564bbf1cd494336d83ed647b0eb3dc44ac6b508450c6d0984c03",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080049Z-68088/targets-up.json",
+    "source_sha256": "272799ab57ae9d365db9792cd0ed9efbebd329047a64cca8ea2ceaa14eb79fbf",
+    "published_sha256": "272799ab57ae9d365db9792cd0ed9efbebd329047a64cca8ea2ceaa14eb79fbf",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080049Z-68088/workloads.json",
+    "source_sha256": "55a56291ced54537722292d24ad6d35fd7f012c8ef2b4e52007061f54c11e45f",
+    "published_sha256": "e0d9558ae6a7de17b36dd7abd129961764f44a27f58b0dd038ab66e97d33ef6f",
+    "redacted": true
+  },
+  {
+    "path": "20261201T080710Z-71100/e03-b-20261201073811-m72km.log",
+    "source_sha256": "3b9d9d9a370beb32c398de89c6258f92242080830c34360e3c893b48463de525",
+    "published_sha256": "3b9d9d9a370beb32c398de89c6258f92242080830c34360e3c893b48463de525",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080710Z-71100/e04-pod-loss-20261201074543-d96qx.log",
+    "source_sha256": "51434a5610580715a3dc61b249b724c3a52f80bb556500c8a6b2cd6f158c615f",
+    "published_sha256": "51434a5610580715a3dc61b249b724c3a52f80bb556500c8a6b2cd6f158c615f",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080710Z-71100/e05-node-loss-20261201075325-trxtp.log",
+    "source_sha256": "05c6e11a6391d7ab7dcc1d688700b7627ba148b49e61b3db65c66de4461a44c8",
+    "published_sha256": "05c6e11a6391d7ab7dcc1d688700b7627ba148b49e61b3db65c66de4461a44c8",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080710Z-71100/events.json",
+    "source_sha256": "9b6689e5a726529b2e679ac087925de8dfb3ffa6e51abbc22c5ca9dcb9199563",
+    "published_sha256": "5e0f0d637c001854906772187f13401e6d63c9eb1714ad7826e1f2eb90b7a888",
+    "redacted": true
+  },
+  {
+    "path": "20261201T080710Z-71100/gpu-allocatable.json",
+    "source_sha256": "351d388958af35f372aedb932e75a18fd0911ce8ba168fda05ec885e3aa59259",
+    "published_sha256": "351d388958af35f372aedb932e75a18fd0911ce8ba168fda05ec885e3aa59259",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080710Z-71100/gpu-power.json",
+    "source_sha256": "eedf10b62d488659de0e1bf638eaea409a8ace702311d04a713fde904ffe210f",
+    "published_sha256": "eedf10b62d488659de0e1bf638eaea409a8ace702311d04a713fde904ffe210f",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080710Z-71100/gpu-temp.json",
+    "source_sha256": "1653630cd420e098d702550d73ce54b4aca27e6e21f10bc6d699f429d9a36a75",
+    "published_sha256": "1653630cd420e098d702550d73ce54b4aca27e6e21f10bc6d699f429d9a36a75",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080710Z-71100/gpu-util.json",
+    "source_sha256": "576553943bcdb42465dbf65a0274be3ccfceb6ebb86bac42021468354baaba34",
+    "published_sha256": "576553943bcdb42465dbf65a0274be3ccfceb6ebb86bac42021468354baaba34",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080710Z-71100/gpu-vram.json",
+    "source_sha256": "8d5a008362415c02b1b41e3d2890931c181c6ef081c0b652a086056c04c18ccf",
+    "published_sha256": "8d5a008362415c02b1b41e3d2890931c181c6ef081c0b652a086056c04c18ccf",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080710Z-71100/job-failed.json",
+    "source_sha256": "ee1fde5f0923d4c038fa28e4137256c6ff74dab7b592883db5dc437f24ace656",
+    "published_sha256": "ee1fde5f0923d4c038fa28e4137256c6ff74dab7b592883db5dc437f24ace656",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080710Z-71100/job-success.json",
+    "source_sha256": "b8e84bfa07249fc1c8d382a8413bf0318569b387872c662670bb5fa7e8291534",
+    "published_sha256": "b8e84bfa07249fc1c8d382a8413bf0318569b387872c662670bb5fa7e8291534",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080710Z-71100/monitoring.txt",
+    "source_sha256": "9600fde6c04e8d6d5de88467a8423eaaee8ddc5a24852589d064c8f21aa03047",
+    "published_sha256": "9600fde6c04e8d6d5de88467a8423eaaee8ddc5a24852589d064c8f21aa03047",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080710Z-71100/node-cpu.json",
+    "source_sha256": "c5bc134726fdd4d282328479c5d23db5e42be268ca549a36a688ca63d7199ef0",
+    "published_sha256": "c5bc134726fdd4d282328479c5d23db5e42be268ca549a36a688ca63d7199ef0",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080710Z-71100/node-memory.json",
+    "source_sha256": "ca30afbee3c6288b2678e8f8e477cc0e2c717809616d55435dbddca06be8a4c6",
+    "published_sha256": "ca30afbee3c6288b2678e8f8e477cc0e2c717809616d55435dbddca06be8a4c6",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080710Z-71100/nodes.json",
+    "source_sha256": "958963e41eaaf0939fc7555f36949f049f1c89f2fa0e9e013e2330733a163810",
+    "published_sha256": "b16118269f6f8b94e8e5f8eaf128dfcf8148950b07e61597c4b5e6a3f6f7f659",
+    "redacted": true
+  },
+  {
+    "path": "20261201T080710Z-71100/pod-phase.json",
+    "source_sha256": "896a5a07cd27e695f0d52f9d260c736da3ebb85fe27417e11d2edbda20256952",
+    "published_sha256": "896a5a07cd27e695f0d52f9d260c736da3ebb85fe27417e11d2edbda20256952",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080710Z-71100/targets-up.json",
+    "source_sha256": "9d98472cc184969e58d02a9e823fd3197d60f546cb5a8219f154ad85cf42f329",
+    "published_sha256": "9d98472cc184969e58d02a9e823fd3197d60f546cb5a8219f154ad85cf42f329",
+    "redacted": false
+  },
+  {
+    "path": "20261201T080710Z-71100/workloads.json",
+    "source_sha256": "a0e4711c114ac3f3dbc72066c9cc0a3ac160e5447c6841be59644356826a4882",
+    "published_sha256": "84c5cc2fcde80fbec81afdea235a940a3158938fc90bef1c2102cbb9776349d8",
+    "redacted": true
+  },
+  {
+    "path": "e03-scheduling/pending-describe.txt",
+    "source_sha256": "dcc7a3cd3d24a9b7808fe29f8c6554cd6929621d7393a5e318e81d3935a27b57",
+    "published_sha256": "05810b8f2d123d774505f9f82027df0a3c6f60200fc461e4171af1718f4bc6be",
+    "redacted": true
+  },
+  {
+    "path": "e03-scheduling/pending-events.json",
+    "source_sha256": "6bf889c9bbc9272e9d0dccd299b2d7646cdc1a9d1ad146713e1db4d73f6f1a0c",
+    "published_sha256": "d44d33f3a1116e7b5b10b3cdb0bf32f54ca00d95dcc3d1e120d2d28e3864af12",
+    "redacted": true
+  },
+  {
+    "path": "e03-scheduling/pending-pods.txt",
+    "source_sha256": "7e30066baacd0f7361dee4ed2ee3e3a56604e32bc37ffb8336062ec4b5330778",
+    "published_sha256": "7e30066baacd0f7361dee4ed2ee3e3a56604e32bc37ffb8336062ec4b5330778",
+    "redacted": false
+  },
+  {
+    "path": "e03-scheduling/rescheduled-describe.txt",
+    "source_sha256": "692f7553c032695f6823a9f0e01086deb89f536fd26f37c750800439960fb445",
+    "published_sha256": "aeaaa1d15125b154c5d4f43b607f4a34db517937caf233c928ad97be3d340874",
+    "redacted": true
+  },
+  {
+    "path": "e03-scheduling/rescheduled-pods.txt",
+    "source_sha256": "5c56060f92d0ea34de37ece27024984e5ac7fb66450405c1de16204ad3edd381",
+    "published_sha256": "5c56060f92d0ea34de37ece27024984e5ac7fb66450405c1de16204ad3edd381",
+    "redacted": false
+  },
+  {
+    "path": "e04-pod-loss/after-pod.json",
+    "source_sha256": "8077b4b984422cb5219e7c23263fa75b6be271aa7442775b66fd1f7edfcb5173",
+    "published_sha256": "76b4415ff936185238833fa7f20ac7259d8c41af73252c654db56ad83c36e9ad",
+    "redacted": true
+  },
+  {
+    "path": "e04-pod-loss/before-pod.json",
+    "source_sha256": "ef2db8648b8d0f110add2913078c9afd461be492a9f54649f4b5a49ded59947f",
+    "published_sha256": "9bcfd5359f1b45cc21871f03aef02c10dcda01c26f655bb0ad3332cabc8fdf10",
+    "redacted": true
+  },
+  {
+    "path": "e04-pod-loss/before-s3.txt",
+    "source_sha256": "90320513bd348f7d3542354422612bca97c82d7f390c88b89bfd7fc589bac564",
+    "published_sha256": "90320513bd348f7d3542354422612bca97c82d7f390c88b89bfd7fc589bac564",
+    "redacted": false
+  },
+  {
+    "path": "e04-pod-loss/before-training.log",
+    "source_sha256": "d568e5476508a5d8e474b618d1d8c22b8d1c9817768e43335bcb7408b28cfee5",
+    "published_sha256": "d568e5476508a5d8e474b618d1d8c22b8d1c9817768e43335bcb7408b28cfee5",
+    "redacted": false
+  },
+  {
+    "path": "e04-pod-loss/deletion-time.txt",
+    "source_sha256": "4cc33936a769f448c8025a48d93a678e7293e8b1b008440d3bf7a1fcd5af444b",
+    "published_sha256": "4cc33936a769f448c8025a48d93a678e7293e8b1b008440d3bf7a1fcd5af444b",
+    "redacted": false
+  },
+  {
+    "path": "e04-pod-loss/results.csv",
+    "source_sha256": "967bb57249872c43f05cbd45228171e05219e13d5209676d332b41ad5a87d12d",
+    "published_sha256": "967bb57249872c43f05cbd45228171e05219e13d5209676d332b41ad5a87d12d",
+    "redacted": false
+  },
+  {
+    "path": "e05-node-loss/after-events.json",
+    "source_sha256": "6eb7d27d216bdd65c24d8308fde7d746f6c333e37f539b3e3fecb9ccdfd49118",
+    "published_sha256": "2c2e11edd69bb5a2601b12c45985616a50333dc34d16e30f49a66f0ba2e58fd7",
+    "redacted": true
+  },
+  {
+    "path": "e05-node-loss/after-nodes.json",
+    "source_sha256": "3fd3fe1034da35ccce78b36298444c7d840fed1efd4e781232ba956e665f5dec",
+    "published_sha256": "e6aa7370b68c712753529ec426076d95d6c2b142408439b3728f2f6498bdbc51",
+    "redacted": true
+  },
+  {
+    "path": "e05-node-loss/after-pods.json",
+    "source_sha256": "83dd546c2290352be1cadb31aa0ce735b490c59c5cba2f979c28539a1eac106d",
+    "published_sha256": "2c1995a5c18f01ffa38e2b5b9c0db222958edf0d6ad527d6bbd006fdecd5b700",
+    "redacted": true
+  },
+  {
+    "path": "e05-node-loss/asg-activities.json",
+    "source_sha256": "553666232e1a689461e34caa3917432997128c44b923f04a5e93835d468c4f18",
+    "published_sha256": "60aa7baff403d511774b13120afe889468140c71be3058ef752a84a34e9991a8",
+    "redacted": true
+  },
+  {
+    "path": "e05-node-loss/before-nodes.json",
+    "source_sha256": "f927fb50f420c6a1de4908d8ff865cb5494be1e87fc7187c32f2a6162cf049df",
+    "published_sha256": "940f4ab57130a2df0d65f4fe4669fe43ce30c959876e5db9130bd54a63e96e63",
+    "redacted": true
+  },
+  {
+    "path": "e05-node-loss/before-pod.json",
+    "source_sha256": "0dfe6667f8012fcf004a23311988098ddc28bf281d8245e51068a60d5ac2565e",
+    "published_sha256": "c26c1adcd36365cda40311dabceab5f976a547c18ed5b4264559f36e844b0356",
+    "redacted": true
+  },
+  {
+    "path": "e05-node-loss/before-s3.txt",
+    "source_sha256": "d1486cd0c650e0770caca69b653a5581c88a84cd236fad655d3dffcb714070c6",
+    "published_sha256": "d1486cd0c650e0770caca69b653a5581c88a84cd236fad655d3dffcb714070c6",
+    "redacted": false
+  },
+  {
+    "path": "e05-node-loss/before-training.log",
+    "source_sha256": "1fff29a57eedbde600f1d6d22bc4cbc715d97a22de0695860207b6764d9c2af6",
+    "published_sha256": "1fff29a57eedbde600f1d6d22bc4cbc715d97a22de0695860207b6764d9c2af6",
+    "redacted": false
+  },
+  {
+    "path": "e05-node-loss/recovered-nodes.json",
+    "source_sha256": "77cdf1c653aed62cfe7eb368b5f7ecfd1ef3c93949982ff9de862cd88f361a1e",
+    "published_sha256": "92057b56786e7b10520ed1c7ad5efd9df1c92f05843e8be6df380b743d63bf70",
+    "redacted": true
+  },
+  {
+    "path": "e05-node-loss/results.csv",
+    "source_sha256": "d4b16c034b2e9b51153746dab3b6b219dfd66e15bb0fee961ed98e162838a49a",
+    "published_sha256": "d4b16c034b2e9b51153746dab3b6b219dfd66e15bb0fee961ed98e162838a49a",
+    "redacted": false
+  },
+  {
+    "path": "e05-node-loss/terminated-instance.json",
+    "source_sha256": "61baba54ff7341eeeefac0eb21df6ef75a8b62d299a979fe2f559d5d03711d16",
+    "published_sha256": "d964f3666321ffa6032a1247025ac7d8903f30712714e798ef94e8ccb3a9021b",
+    "redacted": true
+  },
+  {
+    "path": "e05-node-loss/termination-time.txt",
+    "source_sha256": "aa1044f69d77b0d36e05b03063d8b0feb2fd5c672036a267bc6ca5d299102852",
+    "published_sha256": "aa1044f69d77b0d36e05b03063d8b0feb2fd5c672036a267bc6ca5d299102852",
+    "redacted": false
+  },
+  {
+    "path": "e05-node-loss/termination.json",
+    "source_sha256": "4b1d7790d1fea5b53a13fcba638e44b60d0736ea893bf318294e2023c6aff585",
+    "published_sha256": "4b1d7790d1fea5b53a13fcba638e44b60d0736ea893bf318294e2023c6aff585",
+    "redacted": false
+  },
+  {
+    "path": "final-events.json",
+    "source_sha256": "e652f62600894bc8edc23759a5e4dd8c8f26161d6ede95817b6be809cb5490af",
+    "published_sha256": "935e4fd175b93594727150e7b5f44a8dd926b8bf212204894c44684921e550a8",
+    "redacted": true
+  },
+  {
+    "path": "final-jobs.txt",
+    "source_sha256": "435ed06cffbd5718b21e87f7254418c60bdd8c2898eaf843139b1ec2b3bdf781",
+    "published_sha256": "435ed06cffbd5718b21e87f7254418c60bdd8c2898eaf843139b1ec2b3bdf781",
+    "redacted": false
+  },
+  {
+    "path": "final-nodes.txt",
+    "source_sha256": "969c1bd0d2f6f262cd60bb77907738bc6f029eb15612fc79d4e9d97a5eb833c0",
+    "published_sha256": "969c1bd0d2f6f262cd60bb77907738bc6f029eb15612fc79d4e9d97a5eb833c0",
+    "redacted": false
+  },
+  {
+    "path": "smoke-test/torch-pod.txt",
+    "source_sha256": "5574e0335a22605ae9e7c0fae4ea03b4863260d1c583c58cf4fa51848b9646cb",
+    "published_sha256": "39972127c203312d41a72dc48590b6f302e32a3d19bd0b667fe76189b20a41a4",
+    "redacted": true
+  },
+  {
+    "path": "smoke-test/torch.log",
+    "source_sha256": "ef2dfb2a61f51ad02c6bd0c31d5c86bbb4c88b887855160639ae4e7bdcc941f3",
+    "published_sha256": "ef2dfb2a61f51ad02c6bd0c31d5c86bbb4c88b887855160639ae4e7bdcc941f3",
+    "redacted": false
+  }
+]

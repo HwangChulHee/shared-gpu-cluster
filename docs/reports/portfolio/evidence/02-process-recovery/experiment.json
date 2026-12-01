@@ -1,0 +1,17 @@
+{
+  "session": "g1-resume-20261125-a",
+  "started_utc": "2026-11-25T08:28:44.958259+00:00",
+  "status": "resume_completed",
+  "dataset": "/home/ubuntu/shared-gpu-cluster/datasets/coco2017-perf-5k",
+  "s3_checkpoint": "s3://shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an/results/g1-resume/g1-resume-20261125-a/last.pt",
+  "uploaded_checkpoint_sha256": "9c8c35cd887da64e04626a2c0037d0ef3eb7a829cd4a90fd22fed33dd309f26d",
+  "s3_uploaded_utc": "2026-11-25T08:30:30.388419+00:00",
+  "saved_epoch_zero_based": 1,
+  "killed_utc": "2026-11-25T08:30:30.392052+00:00",
+  "restored_checkpoint_sha256": "9c8c35cd887da64e04626a2c0037d0ef3eb7a829cd4a90fd22fed33dd309f26d",
+  "restored_utc": "2026-11-25T08:30:31.362524+00:00",
+  "resume_exit_code": 0,
+  "results_epoch_rows": 5,
+  "completed_utc": "2026-11-25T08:33:18.201358+00:00",
+  "finished_utc": "2026-11-25T08:33:18.201408+00:00"
+}

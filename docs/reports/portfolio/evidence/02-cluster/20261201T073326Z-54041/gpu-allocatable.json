@@ -1,0 +1,146 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "matrix",
+    "result": [
+      {
+        "metric": {
+          "__name__": "kube_node_status_allocatable",
+          "container": "kube-state-metrics",
+          "endpoint": "http",
+          "instance": "10.42.11.26:8080",
+          "job": "kube-state-metrics",
+          "namespace": "monitoring",
+          "node": "ip-10-42-10-33.ap-northeast-2.compute.internal",
+          "pod": "mon-kube-state-metrics-7db46996cd-qsl9g",
+          "resource": "nvidia_com_gpu",
+          "service": "mon-kube-state-metrics",
+          "unit": "integer"
+        },
+        "values": [
+          [
+            1796110218,
+            "1"
+          ],
+          [
+            1796110233,
+            "1"
+          ],
+          [
+            1796110248,
+            "1"
+          ],
+          [
+            1796110263,
+            "1"
+          ],
+          [
+            1796110278,
+            "1"
+          ],
+          [
+            1796110293,
+            "1"
+          ],
+          [
+            1796110308,
+            "1"
+          ],
+          [
+            1796110323,
+            "1"
+          ],
+          [
+            1796110338,
+            "1"
+          ],
+          [
+            1796110353,
+            "1"
+          ],
+          [
+            1796110368,
+            "1"
+          ],
+          [
+            1796110383,
+            "1"
+          ],
+          [
+            1796110398,
+            "1"
+          ]
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "kube_node_status_allocatable",
+          "container": "kube-state-metrics",
+          "endpoint": "http",
+          "instance": "10.42.11.26:8080",
+          "job": "kube-state-metrics",
+          "namespace": "monitoring",
+          "node": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+          "pod": "mon-kube-state-metrics-7db46996cd-qsl9g",
+          "resource": "nvidia_com_gpu",
+          "service": "mon-kube-state-metrics",
+          "unit": "integer"
+        },
+        "values": [
+          [
+            1796110218,
+            "1"
+          ],
+          [
+            1796110233,
+            "1"
+          ],
+          [
+            1796110248,
+            "1"
+          ],
+          [
+            1796110263,
+            "1"
+          ],
+          [
+            1796110278,
+            "1"
+          ],
+          [
+            1796110293,
+            "1"
+          ],
+          [
+            1796110308,
+            "1"
+          ],
+          [
+            1796110323,
+            "1"
+          ],
+          [
+            1796110338,
+            "1"
+          ],
+          [
+            1796110353,
+            "1"
+          ],
+          [
+            1796110368,
+            "1"
+          ],
+          [
+            1796110383,
+            "1"
+          ],
+          [
+            1796110398,
+            "1"
+          ]
+        ]
+      }
+    ]
+  }
+}

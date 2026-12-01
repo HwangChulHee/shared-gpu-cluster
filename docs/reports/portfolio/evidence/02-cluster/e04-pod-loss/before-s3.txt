@@ -1,0 +1,4 @@
+2026-12-01 16:47:42       1678 results/g2/e04-pod-loss-20261201074543/args.yaml
+2026-12-01 16:47:41        562 results/g2/e04-pod-loss-20261201074543/results.csv
+2026-12-01 16:47:42   26764771 results/g2/e04-pod-loss-20261201074543/weights/best.pt
+2026-12-01 16:47:42   26765027 results/g2/e04-pod-loss-20261201074543/weights/last.pt

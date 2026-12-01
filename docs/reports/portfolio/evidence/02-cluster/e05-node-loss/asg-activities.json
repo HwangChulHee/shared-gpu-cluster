@@ -1,0 +1,104 @@
+{
+    "Activities": [
+        {
+            "ActivityId": "222688c2-8dd9-c903-0d06-971fb7293716",
+            "AutoScalingGroupName": "eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15",
+            "Description": "Launching a new EC2 instance.  Status Reason: Could not launch On-Demand Instances. VcpuLimitExceeded - You have requested more vCPU capacity than your current vCPU limit of 8 allows for the instance bucket that the specified instance type belongs to. Please visit http://aws.amazon.com/contact-us/ec2-request to request an adjustment to this limit. Launching EC2 instance failed.",
+            "Cause": "At 2026-12-01T08:05:46Z availability zones  ap-northeast-2a ap-northeast-2c had  2 0 instances respectively. An instance was launched to aid in balancing the group's zones.",
+            "StartTime": "2026-12-01T08:05:48.786000+00:00",
+            "EndTime": "2026-12-01T08:05:48+00:00",
+            "StatusCode": "Failed",
+            "StatusMessage": "Could not launch On-Demand Instances. VcpuLimitExceeded - You have requested more vCPU capacity than your current vCPU limit of 8 allows for the instance bucket that the specified instance type belongs to. Please visit http://aws.amazon.com/contact-us/ec2-request to request an adjustment to this limit. Launching EC2 instance failed.",
+            "Progress": 100,
+            "Details": "{\"Availability Zone ID\":\"apne2-az3\",\"Subnet ID\":\"subnet-03a9f8ea523847e7f\",\"Availability Zone\":\"ap-northeast-2c\"}",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:ap-northeast-2:REDACTED_ACCOUNT:autoScalingGroup:0089c787-82df-427a-a506-70c7c7d27048:autoScalingGroupName/eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15"
+        },
+        {
+            "ActivityId": "38b688c2-8d2c-5434-ee73-70000a00bcd4",
+            "AutoScalingGroupName": "eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15",
+            "Description": "Launching a new EC2 instance: i-0d3747e8327f0008b",
+            "Cause": "At 2026-12-01T08:05:35Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 1 to 2.",
+            "StartTime": "2026-12-01T08:05:37.685000+00:00",
+            "EndTime": "2026-12-01T08:05:45+00:00",
+            "StatusCode": "Successful",
+            "Progress": 100,
+            "Details": "{\"Availability Zone ID\":\"apne2-az1\",\"Subnet ID\":\"subnet-0900d10e8fd93258e\",\"Availability Zone\":\"ap-northeast-2a\"}",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:ap-northeast-2:REDACTED_ACCOUNT:autoScalingGroup:0089c787-82df-427a-a506-70c7c7d27048:autoScalingGroupName/eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15"
+        },
+        {
+            "ActivityId": "56c688c2-7e45-26ae-00b9-1cb3160b7ef1",
+            "AutoScalingGroupName": "eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15",
+            "Description": "Launching a new EC2 instance.  Status Reason: Could not launch On-Demand Instances. VcpuLimitExceeded - You have requested more vCPU capacity than your current vCPU limit of 8 allows for the instance bucket that the specified instance type belongs to. Please visit http://aws.amazon.com/contact-us/ec2-request to request an adjustment to this limit. Launching EC2 instance failed.",
+            "Cause": "At 2026-12-01T08:01:31Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 1 to 2.",
+            "StartTime": "2026-12-01T08:01:33.513000+00:00",
+            "EndTime": "2026-12-01T08:01:33+00:00",
+            "StatusCode": "Failed",
+            "StatusMessage": "Could not launch On-Demand Instances. VcpuLimitExceeded - You have requested more vCPU capacity than your current vCPU limit of 8 allows for the instance bucket that the specified instance type belongs to. Please visit http://aws.amazon.com/contact-us/ec2-request to request an adjustment to this limit. Launching EC2 instance failed.",
+            "Progress": 100,
+            "Details": "{\"Availability Zone ID\":\"apne2-az1\",\"Subnet ID\":\"subnet-0900d10e8fd93258e\",\"Availability Zone\":\"ap-northeast-2a\"}",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:ap-northeast-2:REDACTED_ACCOUNT:autoScalingGroup:0089c787-82df-427a-a506-70c7c7d27048:autoScalingGroupName/eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15"
+        },
+        {
+            "ActivityId": "43c688c2-76bb-e347-2df7-ca00a050a2aa",
+            "AutoScalingGroupName": "eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15",
+            "Description": "Launching a new EC2 instance.  Status Reason: Could not launch On-Demand Instances. VcpuLimitExceeded - You have requested more vCPU capacity than your current vCPU limit of 8 allows for the instance bucket that the specified instance type belongs to. Please visit http://aws.amazon.com/contact-us/ec2-request to request an adjustment to this limit. Launching EC2 instance failed.",
+            "Cause": "At 2026-12-01T07:59:28Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 1 to 2.",
+            "StartTime": "2026-12-01T07:59:30.040000+00:00",
+            "EndTime": "2026-12-01T07:59:30+00:00",
+            "StatusCode": "Failed",
+            "StatusMessage": "Could not launch On-Demand Instances. VcpuLimitExceeded - You have requested more vCPU capacity than your current vCPU limit of 8 allows for the instance bucket that the specified instance type belongs to. Please visit http://aws.amazon.com/contact-us/ec2-request to request an adjustment to this limit. Launching EC2 instance failed.",
+            "Progress": 100,
+            "Details": "{\"Availability Zone ID\":\"apne2-az3\",\"Subnet ID\":\"subnet-03a9f8ea523847e7f\",\"Availability Zone\":\"ap-northeast-2c\"}",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:ap-northeast-2:REDACTED_ACCOUNT:autoScalingGroup:0089c787-82df-427a-a506-70c7c7d27048:autoScalingGroupName/eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15"
+        },
+        {
+            "ActivityId": "cc1688c2-734f-d9cd-462d-6cdba01ff6d6",
+            "AutoScalingGroupName": "eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15",
+            "Description": "Launching a new EC2 instance.  Status Reason: Could not launch On-Demand Instances. VcpuLimitExceeded - You have requested more vCPU capacity than your current vCPU limit of 8 allows for the instance bucket that the specified instance type belongs to. Please visit http://aws.amazon.com/contact-us/ec2-request to request an adjustment to this limit. Launching EC2 instance failed.",
+            "Cause": "At 2026-12-01T07:58:32Z an instance was launched in response to an unhealthy instance needing to be replaced.",
+            "StartTime": "2026-12-01T07:58:33.974000+00:00",
+            "EndTime": "2026-12-01T07:58:33+00:00",
+            "StatusCode": "Failed",
+            "StatusMessage": "Could not launch On-Demand Instances. VcpuLimitExceeded - You have requested more vCPU capacity than your current vCPU limit of 8 allows for the instance bucket that the specified instance type belongs to. Please visit http://aws.amazon.com/contact-us/ec2-request to request an adjustment to this limit. Launching EC2 instance failed.",
+            "Progress": 100,
+            "Details": "{\"Availability Zone ID\":\"apne2-az3\",\"Subnet ID\":\"subnet-03a9f8ea523847e7f\",\"Availability Zone\":\"ap-northeast-2c\"}",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:ap-northeast-2:REDACTED_ACCOUNT:autoScalingGroup:0089c787-82df-427a-a506-70c7c7d27048:autoScalingGroupName/eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15"
+        },
+        {
+            "ActivityId": "f5f688c2-7331-fd58-6b50-8f8a7336ed50",
+            "AutoScalingGroupName": "eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15",
+            "Description": "Terminating EC2 instance: i-041675eaa81c2d4f6",
+            "Cause": "At 2026-12-01T07:58:31Z an instance was taken out of service in response to an EC2 health check indicating it has been terminated or stopped.",
+            "StartTime": "2026-12-01T07:58:32.063000+00:00",
+            "EndTime": "2026-12-01T08:03:57+00:00",
+            "StatusCode": "Successful",
+            "Progress": 100,
+            "Details": "{\"Availability Zone ID\":\"apne2-az3\",\"Subnet ID\":\"subnet-03a9f8ea523847e7f\",\"Availability Zone\":\"ap-northeast-2c\"}",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:ap-northeast-2:REDACTED_ACCOUNT:autoScalingGroup:0089c787-82df-427a-a506-70c7c7d27048:autoScalingGroupName/eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15"
+        },
+        {
+            "ActivityId": "eb8688c1-afc5-e6a3-9d89-6bea5b2d2277",
+            "AutoScalingGroupName": "eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15",
+            "Description": "Launching a new EC2 instance: i-0a0e51728d5805665",
+            "Cause": "At 2026-12-01T07:05:04Z a user request update of AutoScalingGroup constraints to min: 0, max: 2, desired: 2 changing the desired capacity from 0 to 2.  At 2026-12-01T07:05:07Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 0 to 2.",
+            "StartTime": "2026-12-01T07:05:10.265000+00:00",
+            "EndTime": "2026-12-01T07:05:18+00:00",
+            "StatusCode": "Successful",
+            "Progress": 100,
+            "Details": "{\"Availability Zone ID\":\"apne2-az1\",\"Subnet ID\":\"subnet-0900d10e8fd93258e\",\"Availability Zone\":\"ap-northeast-2a\"}",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:ap-northeast-2:REDACTED_ACCOUNT:autoScalingGroup:0089c787-82df-427a-a506-70c7c7d27048:autoScalingGroupName/eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15"
+        },
+        {
+            "ActivityId": "985688c1-afc1-a508-13f8-31a66f5eaacc",
+            "AutoScalingGroupName": "eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15",
+            "Description": "Launching a new EC2 instance: i-041675eaa81c2d4f6",
+            "Cause": "At 2026-12-01T07:05:04Z a user request update of AutoScalingGroup constraints to min: 0, max: 2, desired: 2 changing the desired capacity from 0 to 2.  At 2026-12-01T07:05:07Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 0 to 2.",
+            "StartTime": "2026-12-01T07:05:09.993000+00:00",
+            "EndTime": "2026-12-01T07:05:17+00:00",
+            "StatusCode": "Successful",
+            "Progress": 100,
+            "Details": "{\"Availability Zone ID\":\"apne2-az3\",\"Subnet ID\":\"subnet-03a9f8ea523847e7f\",\"Availability Zone\":\"ap-northeast-2c\"}",
+            "AutoScalingGroupARN": "arn:aws:autoscaling:ap-northeast-2:REDACTED_ACCOUNT:autoScalingGroup:0089c787-82df-427a-a506-70c7c7d27048:autoScalingGroupName/eks-shared-gpu-g2-gpu-4ed1182c-df70-9602-a555-f6a75f776a15"
+        }
+    ]
+}

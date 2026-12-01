@@ -1,0 +1,9 @@
+NAME                            READY   STATUS      RESTARTS   AGE     IP             NODE                                             NOMINATED NODE   READINESS GATES
+e02-b128-20261201073018-mhsxm   0/1     Completed   0          14m     10.42.11.198   ip-10-42-11-58.ap-northeast-2.compute.internal   <none>           <none>
+e02-b256-20261201073341-jb5dn   0/1     Completed   0          10m     10.42.11.202   ip-10-42-11-58.ap-northeast-2.compute.internal   <none>           <none>
+e02-b32-20261201071223-8m7lp    0/1     Completed   0          32m     10.42.11.95    ip-10-42-11-58.ap-northeast-2.compute.internal   <none>           <none>
+e02-b32-20261201072219-7zbkc    0/1     Completed   0          22m     10.42.11.66    ip-10-42-11-58.ap-northeast-2.compute.internal   <none>           <none>
+e02-b64-20261201072553-w98hc    0/1     Completed   0          18m     10.42.11.202   ip-10-42-11-58.ap-northeast-2.compute.internal   <none>           <none>
+e03-a-20261201073811-wvg5q      0/1     Completed   0          6m20s   10.42.11.184   ip-10-42-11-58.ap-northeast-2.compute.internal   <none>           <none>
+e03-b-20261201073811-m72km      0/1     Completed   0          6m19s   10.42.10.127   ip-10-42-10-33.ap-northeast-2.compute.internal   <none>           <none>
+e03-c-20261201073811-lztg6      0/1     Completed   0          6m17s   10.42.11.93    ip-10-42-11-58.ap-northeast-2.compute.internal   <none>           <none>

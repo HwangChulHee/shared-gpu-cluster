@@ -1,0 +1,4180 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:30:20Z",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "cfaade77-31bf-4bfd-b5ea-947b25c0cbfd",
+                    "batch.kubernetes.io/job-name": "e02-b128-20261201073018",
+                    "controller-uid": "cfaade77-31bf-4bfd-b5ea-947b25c0cbfd",
+                    "job-name": "e02-b128-20261201073018"
+                },
+                "name": "e02-b128-20261201073018",
+                "namespace": "gpu-training",
+                "resourceVersion": "10370",
+                "uid": "cfaade77-31bf-4bfd-b5ea-947b25c0cbfd"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 3600,
+                "backoffLimit": 2,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "cfaade77-31bf-4bfd-b5ea-947b25c0cbfd"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "labels": {
+                            "batch.kubernetes.io/controller-uid": "cfaade77-31bf-4bfd-b5ea-947b25c0cbfd",
+                            "batch.kubernetes.io/job-name": "e02-b128-20261201073018",
+                            "controller-uid": "cfaade77-31bf-4bfd-b5ea-947b25c0cbfd",
+                            "job-name": "e02-b128-20261201073018"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "env": [
+                                    {
+                                        "name": "RUN_ID",
+                                        "value": "e02-b128-20261201073018"
+                                    },
+                                    {
+                                        "name": "DATA_BUCKET",
+                                        "value": "shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an"
+                                    },
+                                    {
+                                        "name": "BATCH_SIZE",
+                                        "value": "128"
+                                    },
+                                    {
+                                        "name": "EPOCHS",
+                                        "value": "3"
+                                    }
+                                ],
+                                "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                                "imagePullPolicy": "IfNotPresent",
+                                "name": "yolo",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "3",
+                                        "memory": "10Gi",
+                                        "nvidia.com/gpu": "1"
+                                    },
+                                    "requests": {
+                                        "cpu": "2",
+                                        "memory": "6Gi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File",
+                                "volumeMounts": [
+                                    {
+                                        "mountPath": "/workspace",
+                                        "name": "workspace"
+                                    },
+                                    {
+                                        "mountPath": "/dev/shm",
+                                        "name": "shm"
+                                    }
+                                ]
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "nodeSelector": {
+                            "workload": "gpu"
+                        },
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "serviceAccount": "yolo",
+                        "serviceAccountName": "yolo",
+                        "terminationGracePeriodSeconds": 30,
+                        "tolerations": [
+                            {
+                                "effect": "NoSchedule",
+                                "key": "nvidia.com/gpu",
+                                "operator": "Equal",
+                                "value": "true"
+                            }
+                        ],
+                        "volumes": [
+                            {
+                                "emptyDir": {
+                                    "sizeLimit": "30Gi"
+                                },
+                                "name": "workspace"
+                            },
+                            {
+                                "emptyDir": {
+                                    "medium": "Memory",
+                                    "sizeLimit": "1Gi"
+                                },
+                                "name": "shm"
+                            }
+                        ]
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-01T07:32:31Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-01T07:32:31Z",
+                        "lastTransitionTime": "2026-12-01T07:32:31Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-01T07:32:31Z",
+                        "lastTransitionTime": "2026-12-01T07:32:31Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-01T07:30:20Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:33:43Z",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "cdd77583-6461-4c43-86f0-247741d6f1f1",
+                    "batch.kubernetes.io/job-name": "e02-b256-20261201073341",
+                    "controller-uid": "cdd77583-6461-4c43-86f0-247741d6f1f1",
+                    "job-name": "e02-b256-20261201073341"
+                },
+                "name": "e02-b256-20261201073341",
+                "namespace": "gpu-training",
+                "resourceVersion": "11070",
+                "uid": "cdd77583-6461-4c43-86f0-247741d6f1f1"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 3600,
+                "backoffLimit": 2,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "cdd77583-6461-4c43-86f0-247741d6f1f1"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "labels": {
+                            "batch.kubernetes.io/controller-uid": "cdd77583-6461-4c43-86f0-247741d6f1f1",
+                            "batch.kubernetes.io/job-name": "e02-b256-20261201073341",
+                            "controller-uid": "cdd77583-6461-4c43-86f0-247741d6f1f1",
+                            "job-name": "e02-b256-20261201073341"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "env": [
+                                    {
+                                        "name": "RUN_ID",
+                                        "value": "e02-b256-20261201073341"
+                                    },
+                                    {
+                                        "name": "DATA_BUCKET",
+                                        "value": "shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an"
+                                    },
+                                    {
+                                        "name": "BATCH_SIZE",
+                                        "value": "256"
+                                    },
+                                    {
+                                        "name": "EPOCHS",
+                                        "value": "3"
+                                    }
+                                ],
+                                "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                                "imagePullPolicy": "IfNotPresent",
+                                "name": "yolo",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "3",
+                                        "memory": "10Gi",
+                                        "nvidia.com/gpu": "1"
+                                    },
+                                    "requests": {
+                                        "cpu": "2",
+                                        "memory": "6Gi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File",
+                                "volumeMounts": [
+                                    {
+                                        "mountPath": "/workspace",
+                                        "name": "workspace"
+                                    },
+                                    {
+                                        "mountPath": "/dev/shm",
+                                        "name": "shm"
+                                    }
+                                ]
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "nodeSelector": {
+                            "workload": "gpu"
+                        },
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "serviceAccount": "yolo",
+                        "serviceAccountName": "yolo",
+                        "terminationGracePeriodSeconds": 30,
+                        "tolerations": [
+                            {
+                                "effect": "NoSchedule",
+                                "key": "nvidia.com/gpu",
+                                "operator": "Equal",
+                                "value": "true"
+                            }
+                        ],
+                        "volumes": [
+                            {
+                                "emptyDir": {
+                                    "sizeLimit": "30Gi"
+                                },
+                                "name": "workspace"
+                            },
+                            {
+                                "emptyDir": {
+                                    "medium": "Memory",
+                                    "sizeLimit": "1Gi"
+                                },
+                                "name": "shm"
+                            }
+                        ]
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-01T07:36:14Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-01T07:36:14Z",
+                        "lastTransitionTime": "2026-12-01T07:36:14Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-01T07:36:14Z",
+                        "lastTransitionTime": "2026-12-01T07:36:14Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-01T07:33:43Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:12:24Z",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "788df7f5-a96a-47e5-ba8a-86ffb0d44e70",
+                    "batch.kubernetes.io/job-name": "e02-b32-20261201071223",
+                    "controller-uid": "788df7f5-a96a-47e5-ba8a-86ffb0d44e70",
+                    "job-name": "e02-b32-20261201071223"
+                },
+                "name": "e02-b32-20261201071223",
+                "namespace": "gpu-training",
+                "resourceVersion": "7037",
+                "uid": "788df7f5-a96a-47e5-ba8a-86ffb0d44e70"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 3600,
+                "backoffLimit": 2,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "788df7f5-a96a-47e5-ba8a-86ffb0d44e70"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "labels": {
+                            "batch.kubernetes.io/controller-uid": "788df7f5-a96a-47e5-ba8a-86ffb0d44e70",
+                            "batch.kubernetes.io/job-name": "e02-b32-20261201071223",
+                            "controller-uid": "788df7f5-a96a-47e5-ba8a-86ffb0d44e70",
+                            "job-name": "e02-b32-20261201071223"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "env": [
+                                    {
+                                        "name": "RUN_ID",
+                                        "value": "e02-b32-20261201071223"
+                                    },
+                                    {
+                                        "name": "DATA_BUCKET",
+                                        "value": "shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an"
+                                    },
+                                    {
+                                        "name": "BATCH_SIZE",
+                                        "value": "32"
+                                    },
+                                    {
+                                        "name": "EPOCHS",
+                                        "value": "3"
+                                    }
+                                ],
+                                "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                                "imagePullPolicy": "IfNotPresent",
+                                "name": "yolo",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "3",
+                                        "memory": "10Gi",
+                                        "nvidia.com/gpu": "1"
+                                    },
+                                    "requests": {
+                                        "cpu": "2",
+                                        "memory": "6Gi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File",
+                                "volumeMounts": [
+                                    {
+                                        "mountPath": "/workspace",
+                                        "name": "workspace"
+                                    },
+                                    {
+                                        "mountPath": "/dev/shm",
+                                        "name": "shm"
+                                    }
+                                ]
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "nodeSelector": {
+                            "workload": "gpu"
+                        },
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "serviceAccount": "yolo",
+                        "serviceAccountName": "yolo",
+                        "terminationGracePeriodSeconds": 30,
+                        "tolerations": [
+                            {
+                                "effect": "NoSchedule",
+                                "key": "nvidia.com/gpu",
+                                "operator": "Equal",
+                                "value": "true"
+                            }
+                        ],
+                        "volumes": [
+                            {
+                                "emptyDir": {
+                                    "sizeLimit": "30Gi"
+                                },
+                                "name": "workspace"
+                            },
+                            {
+                                "emptyDir": {
+                                    "medium": "Memory",
+                                    "sizeLimit": "1Gi"
+                                },
+                                "name": "shm"
+                            }
+                        ]
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-01T07:14:39Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-01T07:14:39Z",
+                        "lastTransitionTime": "2026-12-01T07:14:39Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-01T07:14:39Z",
+                        "lastTransitionTime": "2026-12-01T07:14:39Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-01T07:12:24Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:22:21Z",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "02b3d79b-e187-4570-a167-8fb69f92a3b8",
+                    "batch.kubernetes.io/job-name": "e02-b32-20261201072219",
+                    "controller-uid": "02b3d79b-e187-4570-a167-8fb69f92a3b8",
+                    "job-name": "e02-b32-20261201072219"
+                },
+                "name": "e02-b32-20261201072219",
+                "namespace": "gpu-training",
+                "resourceVersion": "8879",
+                "uid": "02b3d79b-e187-4570-a167-8fb69f92a3b8"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 3600,
+                "backoffLimit": 2,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "02b3d79b-e187-4570-a167-8fb69f92a3b8"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "labels": {
+                            "batch.kubernetes.io/controller-uid": "02b3d79b-e187-4570-a167-8fb69f92a3b8",
+                            "batch.kubernetes.io/job-name": "e02-b32-20261201072219",
+                            "controller-uid": "02b3d79b-e187-4570-a167-8fb69f92a3b8",
+                            "job-name": "e02-b32-20261201072219"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "env": [
+                                    {
+                                        "name": "RUN_ID",
+                                        "value": "e02-b32-20261201072219"
+                                    },
+                                    {
+                                        "name": "DATA_BUCKET",
+                                        "value": "shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an"
+                                    },
+                                    {
+                                        "name": "BATCH_SIZE",
+                                        "value": "32"
+                                    },
+                                    {
+                                        "name": "EPOCHS",
+                                        "value": "3"
+                                    }
+                                ],
+                                "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                                "imagePullPolicy": "IfNotPresent",
+                                "name": "yolo",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "3",
+                                        "memory": "10Gi",
+                                        "nvidia.com/gpu": "1"
+                                    },
+                                    "requests": {
+                                        "cpu": "2",
+                                        "memory": "6Gi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File",
+                                "volumeMounts": [
+                                    {
+                                        "mountPath": "/workspace",
+                                        "name": "workspace"
+                                    },
+                                    {
+                                        "mountPath": "/dev/shm",
+                                        "name": "shm"
+                                    }
+                                ]
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "nodeSelector": {
+                            "workload": "gpu"
+                        },
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "serviceAccount": "yolo",
+                        "serviceAccountName": "yolo",
+                        "terminationGracePeriodSeconds": 30,
+                        "tolerations": [
+                            {
+                                "effect": "NoSchedule",
+                                "key": "nvidia.com/gpu",
+                                "operator": "Equal",
+                                "value": "true"
+                            }
+                        ],
+                        "volumes": [
+                            {
+                                "emptyDir": {
+                                    "sizeLimit": "30Gi"
+                                },
+                                "name": "workspace"
+                            },
+                            {
+                                "emptyDir": {
+                                    "medium": "Memory",
+                                    "sizeLimit": "1Gi"
+                                },
+                                "name": "shm"
+                            }
+                        ]
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-01T07:24:36Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-01T07:24:36Z",
+                        "lastTransitionTime": "2026-12-01T07:24:36Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-01T07:24:36Z",
+                        "lastTransitionTime": "2026-12-01T07:24:36Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-01T07:22:21Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:25:55Z",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "bb11bf36-f7ef-433e-8a61-504c6817337e",
+                    "batch.kubernetes.io/job-name": "e02-b64-20261201072553",
+                    "controller-uid": "bb11bf36-f7ef-433e-8a61-504c6817337e",
+                    "job-name": "e02-b64-20261201072553"
+                },
+                "name": "e02-b64-20261201072553",
+                "namespace": "gpu-training",
+                "resourceVersion": "9561",
+                "uid": "bb11bf36-f7ef-433e-8a61-504c6817337e"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 3600,
+                "backoffLimit": 2,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "bb11bf36-f7ef-433e-8a61-504c6817337e"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "labels": {
+                            "batch.kubernetes.io/controller-uid": "bb11bf36-f7ef-433e-8a61-504c6817337e",
+                            "batch.kubernetes.io/job-name": "e02-b64-20261201072553",
+                            "controller-uid": "bb11bf36-f7ef-433e-8a61-504c6817337e",
+                            "job-name": "e02-b64-20261201072553"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "env": [
+                                    {
+                                        "name": "RUN_ID",
+                                        "value": "e02-b64-20261201072553"
+                                    },
+                                    {
+                                        "name": "DATA_BUCKET",
+                                        "value": "shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an"
+                                    },
+                                    {
+                                        "name": "BATCH_SIZE",
+                                        "value": "64"
+                                    },
+                                    {
+                                        "name": "EPOCHS",
+                                        "value": "3"
+                                    }
+                                ],
+                                "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                                "imagePullPolicy": "IfNotPresent",
+                                "name": "yolo",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "3",
+                                        "memory": "10Gi",
+                                        "nvidia.com/gpu": "1"
+                                    },
+                                    "requests": {
+                                        "cpu": "2",
+                                        "memory": "6Gi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File",
+                                "volumeMounts": [
+                                    {
+                                        "mountPath": "/workspace",
+                                        "name": "workspace"
+                                    },
+                                    {
+                                        "mountPath": "/dev/shm",
+                                        "name": "shm"
+                                    }
+                                ]
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "nodeSelector": {
+                            "workload": "gpu"
+                        },
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "serviceAccount": "yolo",
+                        "serviceAccountName": "yolo",
+                        "terminationGracePeriodSeconds": 30,
+                        "tolerations": [
+                            {
+                                "effect": "NoSchedule",
+                                "key": "nvidia.com/gpu",
+                                "operator": "Equal",
+                                "value": "true"
+                            }
+                        ],
+                        "volumes": [
+                            {
+                                "emptyDir": {
+                                    "sizeLimit": "30Gi"
+                                },
+                                "name": "workspace"
+                            },
+                            {
+                                "emptyDir": {
+                                    "medium": "Memory",
+                                    "sizeLimit": "1Gi"
+                                },
+                                "name": "shm"
+                            }
+                        ]
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-01T07:28:12Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-01T07:28:12Z",
+                        "lastTransitionTime": "2026-12-01T07:28:12Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-01T07:28:12Z",
+                        "lastTransitionTime": "2026-12-01T07:28:12Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-01T07:25:55Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:38:13Z",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "6f570b57-05da-40fb-b291-c658efc1b97e",
+                    "batch.kubernetes.io/job-name": "e03-a-20261201073811",
+                    "controller-uid": "6f570b57-05da-40fb-b291-c658efc1b97e",
+                    "job-name": "e03-a-20261201073811"
+                },
+                "name": "e03-a-20261201073811",
+                "namespace": "gpu-training",
+                "resourceVersion": "12049",
+                "uid": "6f570b57-05da-40fb-b291-c658efc1b97e"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 3600,
+                "backoffLimit": 2,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "6f570b57-05da-40fb-b291-c658efc1b97e"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "labels": {
+                            "batch.kubernetes.io/controller-uid": "6f570b57-05da-40fb-b291-c658efc1b97e",
+                            "batch.kubernetes.io/job-name": "e03-a-20261201073811",
+                            "controller-uid": "6f570b57-05da-40fb-b291-c658efc1b97e",
+                            "job-name": "e03-a-20261201073811"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "env": [
+                                    {
+                                        "name": "RUN_ID",
+                                        "value": "e03-a-20261201073811"
+                                    },
+                                    {
+                                        "name": "DATA_BUCKET",
+                                        "value": "shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an"
+                                    },
+                                    {
+                                        "name": "BATCH_SIZE",
+                                        "value": "32"
+                                    },
+                                    {
+                                        "name": "EPOCHS",
+                                        "value": "5"
+                                    }
+                                ],
+                                "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                                "imagePullPolicy": "IfNotPresent",
+                                "name": "yolo",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "3",
+                                        "memory": "10Gi",
+                                        "nvidia.com/gpu": "1"
+                                    },
+                                    "requests": {
+                                        "cpu": "2",
+                                        "memory": "6Gi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File",
+                                "volumeMounts": [
+                                    {
+                                        "mountPath": "/workspace",
+                                        "name": "workspace"
+                                    },
+                                    {
+                                        "mountPath": "/dev/shm",
+                                        "name": "shm"
+                                    }
+                                ]
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "nodeSelector": {
+                            "workload": "gpu"
+                        },
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "serviceAccount": "yolo",
+                        "serviceAccountName": "yolo",
+                        "terminationGracePeriodSeconds": 30,
+                        "tolerations": [
+                            {
+                                "effect": "NoSchedule",
+                                "key": "nvidia.com/gpu",
+                                "operator": "Equal",
+                                "value": "true"
+                            }
+                        ],
+                        "volumes": [
+                            {
+                                "emptyDir": {
+                                    "sizeLimit": "30Gi"
+                                },
+                                "name": "workspace"
+                            },
+                            {
+                                "emptyDir": {
+                                    "medium": "Memory",
+                                    "sizeLimit": "1Gi"
+                                },
+                                "name": "shm"
+                            }
+                        ]
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-01T07:41:19Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-01T07:41:19Z",
+                        "lastTransitionTime": "2026-12-01T07:41:19Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-01T07:41:19Z",
+                        "lastTransitionTime": "2026-12-01T07:41:19Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-01T07:38:13Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:38:14Z",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "825972a5-94c4-4636-9b32-3a277a070dac",
+                    "batch.kubernetes.io/job-name": "e03-b-20261201073811",
+                    "controller-uid": "825972a5-94c4-4636-9b32-3a277a070dac",
+                    "job-name": "e03-b-20261201073811"
+                },
+                "name": "e03-b-20261201073811",
+                "namespace": "gpu-training",
+                "resourceVersion": "12342",
+                "uid": "825972a5-94c4-4636-9b32-3a277a070dac"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 3600,
+                "backoffLimit": 2,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "825972a5-94c4-4636-9b32-3a277a070dac"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "labels": {
+                            "batch.kubernetes.io/controller-uid": "825972a5-94c4-4636-9b32-3a277a070dac",
+                            "batch.kubernetes.io/job-name": "e03-b-20261201073811",
+                            "controller-uid": "825972a5-94c4-4636-9b32-3a277a070dac",
+                            "job-name": "e03-b-20261201073811"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "env": [
+                                    {
+                                        "name": "RUN_ID",
+                                        "value": "e03-b-20261201073811"
+                                    },
+                                    {
+                                        "name": "DATA_BUCKET",
+                                        "value": "shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an"
+                                    },
+                                    {
+                                        "name": "BATCH_SIZE",
+                                        "value": "32"
+                                    },
+                                    {
+                                        "name": "EPOCHS",
+                                        "value": "5"
+                                    }
+                                ],
+                                "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                                "imagePullPolicy": "IfNotPresent",
+                                "name": "yolo",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "3",
+                                        "memory": "10Gi",
+                                        "nvidia.com/gpu": "1"
+                                    },
+                                    "requests": {
+                                        "cpu": "2",
+                                        "memory": "6Gi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File",
+                                "volumeMounts": [
+                                    {
+                                        "mountPath": "/workspace",
+                                        "name": "workspace"
+                                    },
+                                    {
+                                        "mountPath": "/dev/shm",
+                                        "name": "shm"
+                                    }
+                                ]
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "nodeSelector": {
+                            "workload": "gpu"
+                        },
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "serviceAccount": "yolo",
+                        "serviceAccountName": "yolo",
+                        "terminationGracePeriodSeconds": 30,
+                        "tolerations": [
+                            {
+                                "effect": "NoSchedule",
+                                "key": "nvidia.com/gpu",
+                                "operator": "Equal",
+                                "value": "true"
+                            }
+                        ],
+                        "volumes": [
+                            {
+                                "emptyDir": {
+                                    "sizeLimit": "30Gi"
+                                },
+                                "name": "workspace"
+                            },
+                            {
+                                "emptyDir": {
+                                    "medium": "Memory",
+                                    "sizeLimit": "1Gi"
+                                },
+                                "name": "shm"
+                            }
+                        ]
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-01T07:42:51Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-01T07:42:51Z",
+                        "lastTransitionTime": "2026-12-01T07:42:51Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-01T07:42:51Z",
+                        "lastTransitionTime": "2026-12-01T07:42:51Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-01T07:38:14Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:38:16Z",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "55076a25-81b2-4d42-bc92-364b005e3d78",
+                    "batch.kubernetes.io/job-name": "e03-c-20261201073811",
+                    "controller-uid": "55076a25-81b2-4d42-bc92-364b005e3d78",
+                    "job-name": "e03-c-20261201073811"
+                },
+                "name": "e03-c-20261201073811",
+                "namespace": "gpu-training",
+                "resourceVersion": "12631",
+                "uid": "55076a25-81b2-4d42-bc92-364b005e3d78"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 3600,
+                "backoffLimit": 2,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "55076a25-81b2-4d42-bc92-364b005e3d78"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "labels": {
+                            "batch.kubernetes.io/controller-uid": "55076a25-81b2-4d42-bc92-364b005e3d78",
+                            "batch.kubernetes.io/job-name": "e03-c-20261201073811",
+                            "controller-uid": "55076a25-81b2-4d42-bc92-364b005e3d78",
+                            "job-name": "e03-c-20261201073811"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "env": [
+                                    {
+                                        "name": "RUN_ID",
+                                        "value": "e03-c-20261201073811"
+                                    },
+                                    {
+                                        "name": "DATA_BUCKET",
+                                        "value": "shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an"
+                                    },
+                                    {
+                                        "name": "BATCH_SIZE",
+                                        "value": "32"
+                                    },
+                                    {
+                                        "name": "EPOCHS",
+                                        "value": "5"
+                                    }
+                                ],
+                                "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                                "imagePullPolicy": "IfNotPresent",
+                                "name": "yolo",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "3",
+                                        "memory": "10Gi",
+                                        "nvidia.com/gpu": "1"
+                                    },
+                                    "requests": {
+                                        "cpu": "2",
+                                        "memory": "6Gi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File",
+                                "volumeMounts": [
+                                    {
+                                        "mountPath": "/workspace",
+                                        "name": "workspace"
+                                    },
+                                    {
+                                        "mountPath": "/dev/shm",
+                                        "name": "shm"
+                                    }
+                                ]
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "nodeSelector": {
+                            "workload": "gpu"
+                        },
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "serviceAccount": "yolo",
+                        "serviceAccountName": "yolo",
+                        "terminationGracePeriodSeconds": 30,
+                        "tolerations": [
+                            {
+                                "effect": "NoSchedule",
+                                "key": "nvidia.com/gpu",
+                                "operator": "Equal",
+                                "value": "true"
+                            }
+                        ],
+                        "volumes": [
+                            {
+                                "emptyDir": {
+                                    "sizeLimit": "30Gi"
+                                },
+                                "name": "workspace"
+                            },
+                            {
+                                "emptyDir": {
+                                    "medium": "Memory",
+                                    "sizeLimit": "1Gi"
+                                },
+                                "name": "shm"
+                            }
+                        ]
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-01T07:44:24Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-01T07:44:24Z",
+                        "lastTransitionTime": "2026-12-01T07:44:24Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-01T07:44:24Z",
+                        "lastTransitionTime": "2026-12-01T07:44:24Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-01T07:38:16Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:30:20Z",
+                "generateName": "e02-b128-20261201073018-",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "cfaade77-31bf-4bfd-b5ea-947b25c0cbfd",
+                    "batch.kubernetes.io/job-name": "e02-b128-20261201073018",
+                    "controller-uid": "cfaade77-31bf-4bfd-b5ea-947b25c0cbfd",
+                    "eks.amazonaws.com/pod-identity": "enabled",
+                    "job-name": "e02-b128-20261201073018",
+                    "topology.kubernetes.io/region": "ap-northeast-2",
+                    "topology.kubernetes.io/zone": "ap-northeast-2c"
+                },
+                "name": "e02-b128-20261201073018-mhsxm",
+                "namespace": "gpu-training",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "e02-b128-20261201073018",
+                        "uid": "cfaade77-31bf-4bfd-b5ea-947b25c0cbfd"
+                    }
+                ],
+                "resourceVersion": "10369",
+                "uid": "7ea3c79c-ace0-46c7-8245-660bdf34c931"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "env": [
+                            {
+                                "name": "RUN_ID",
+                                "value": "e02-b128-20261201073018"
+                            },
+                            {
+                                "name": "DATA_BUCKET",
+                                "value": "shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an"
+                            },
+                            {
+                                "name": "BATCH_SIZE",
+                                "value": "128"
+                            },
+                            {
+                                "name": "EPOCHS",
+                                "value": "3"
+                            },
+                            {
+                                "name": "AWS_STS_REGIONAL_ENDPOINTS",
+                                "value": "regional"
+                            },
+                            {
+                                "name": "AWS_DEFAULT_REGION",
+                                "value": "ap-northeast-2"
+                            },
+                            {
+                                "name": "AWS_REGION",
+                                "value": "ap-northeast-2"
+                            },
+                            {
+                                "name": "AWS_CONTAINER_CREDENTIALS_FULL_URI",
+                                "value": "http://169.254.170.23/v1/credentials"
+                            },
+                            {
+                                "name": "AWS_CONTAINER_AUTHORIZATION_TOKEN_FILE",
+                                "value": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount/eks-pod-identity-token"
+                            }
+                        ],
+                        "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "yolo",
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "10Gi",
+                                "nvidia.com/gpu": "1"
+                            },
+                            "requests": {
+                                "cpu": "2",
+                                "memory": "6Gi",
+                                "nvidia.com/gpu": "1"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/workspace",
+                                "name": "workspace"
+                            },
+                            {
+                                "mountPath": "/dev/shm",
+                                "name": "shm"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-jnl67",
+                                "readOnly": true
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount",
+                                "name": "eks-pod-identity-token",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+                "nodeSelector": {
+                    "workload": "gpu"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "yolo",
+                "serviceAccountName": "yolo",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoSchedule",
+                        "key": "nvidia.com/gpu",
+                        "operator": "Equal",
+                        "value": "true"
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoSchedule",
+                        "key": "nvidia.com/gpu",
+                        "operator": "Exists"
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "eks-pod-identity-token",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "audience": "pods.eks.amazonaws.com",
+                                        "expirationSeconds": 82650,
+                                        "path": "eks-pod-identity-token"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "emptyDir": {
+                            "sizeLimit": "30Gi"
+                        },
+                        "name": "workspace"
+                    },
+                    {
+                        "emptyDir": {
+                            "medium": "Memory",
+                            "sizeLimit": "1Gi"
+                        },
+                        "name": "shm"
+                    },
+                    {
+                        "name": "kube-api-access-jnl67",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "allocatedResources": {
+                    "cpu": "2",
+                    "memory": "6Gi",
+                    "nvidia.com/gpu": "1"
+                },
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:32:30Z",
+                        "observedGeneration": 1,
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:30:20Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:32:29Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:32:29Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:30:20Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "allocatedResources": {
+                            "cpu": "2",
+                            "memory": "6Gi",
+                            "nvidia.com/gpu": "1"
+                        },
+                        "allocatedResourcesStatus": [
+                            {
+                                "name": "nvidia.com/gpu",
+                                "resources": [
+                                    {
+                                        "health": "Healthy",
+                                        "resourceID": "GPU-55602149-083e-f28d-2eef-6469b52c974b"
+                                    }
+                                ]
+                            }
+                        ],
+                        "containerID": "containerd://f892a26cb87ed28c4fdbd020bfadecb726d02ad8c4f95d190def6770f04dc415",
+                        "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                        "imageID": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo@sha256:a4663a7117e43efffd3cdd80c54a9498fa869970564cf1c80018d997be1095c1",
+                        "lastState": {},
+                        "name": "yolo",
+                        "ready": false,
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "10Gi",
+                                "nvidia.com/gpu": "1"
+                            },
+                            "requests": {
+                                "cpu": "2",
+                                "memory": "6Gi",
+                                "nvidia.com/gpu": "1"
+                            }
+                        },
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://f892a26cb87ed28c4fdbd020bfadecb726d02ad8c4f95d190def6770f04dc415",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-01T07:32:28Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-01T07:30:21Z"
+                            }
+                        },
+                        "user": {
+                            "linux": {
+                                "gid": 0,
+                                "supplementalGroups": [
+                                    0
+                                ],
+                                "uid": 0
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/workspace",
+                                "name": "workspace"
+                            },
+                            {
+                                "mountPath": "/dev/shm",
+                                "name": "shm"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-jnl67",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount",
+                                "name": "eks-pod-identity-token",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "10.42.11.58",
+                "hostIPs": [
+                    {
+                        "ip": "10.42.11.58"
+                    }
+                ],
+                "observedGeneration": 1,
+                "phase": "Succeeded",
+                "podIP": "10.42.11.198",
+                "podIPs": [
+                    {
+                        "ip": "10.42.11.198"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "resources": {
+                    "limits": {
+                        "cpu": "3",
+                        "memory": "10Gi"
+                    },
+                    "requests": {
+                        "memory": "6Gi"
+                    }
+                },
+                "startTime": "2026-12-01T07:30:20Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:33:43Z",
+                "generateName": "e02-b256-20261201073341-",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "cdd77583-6461-4c43-86f0-247741d6f1f1",
+                    "batch.kubernetes.io/job-name": "e02-b256-20261201073341",
+                    "controller-uid": "cdd77583-6461-4c43-86f0-247741d6f1f1",
+                    "eks.amazonaws.com/pod-identity": "enabled",
+                    "job-name": "e02-b256-20261201073341",
+                    "topology.kubernetes.io/region": "ap-northeast-2",
+                    "topology.kubernetes.io/zone": "ap-northeast-2c"
+                },
+                "name": "e02-b256-20261201073341-jb5dn",
+                "namespace": "gpu-training",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "e02-b256-20261201073341",
+                        "uid": "cdd77583-6461-4c43-86f0-247741d6f1f1"
+                    }
+                ],
+                "resourceVersion": "11069",
+                "uid": "6e8307f8-161a-43e9-9a19-5f8b30810bbe"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "env": [
+                            {
+                                "name": "RUN_ID",
+                                "value": "e02-b256-20261201073341"
+                            },
+                            {
+                                "name": "DATA_BUCKET",
+                                "value": "shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an"
+                            },
+                            {
+                                "name": "BATCH_SIZE",
+                                "value": "256"
+                            },
+                            {
+                                "name": "EPOCHS",
+                                "value": "3"
+                            },
+                            {
+                                "name": "AWS_STS_REGIONAL_ENDPOINTS",
+                                "value": "regional"
+                            },
+                            {
+                                "name": "AWS_DEFAULT_REGION",
+                                "value": "ap-northeast-2"
+                            },
+                            {
+                                "name": "AWS_REGION",
+                                "value": "ap-northeast-2"
+                            },
+                            {
+                                "name": "AWS_CONTAINER_CREDENTIALS_FULL_URI",
+                                "value": "http://169.254.170.23/v1/credentials"
+                            },
+                            {
+                                "name": "AWS_CONTAINER_AUTHORIZATION_TOKEN_FILE",
+                                "value": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount/eks-pod-identity-token"
+                            }
+                        ],
+                        "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "yolo",
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "10Gi",
+                                "nvidia.com/gpu": "1"
+                            },
+                            "requests": {
+                                "cpu": "2",
+                                "memory": "6Gi",
+                                "nvidia.com/gpu": "1"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/workspace",
+                                "name": "workspace"
+                            },
+                            {
+                                "mountPath": "/dev/shm",
+                                "name": "shm"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-snmln",
+                                "readOnly": true
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount",
+                                "name": "eks-pod-identity-token",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+                "nodeSelector": {
+                    "workload": "gpu"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "yolo",
+                "serviceAccountName": "yolo",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoSchedule",
+                        "key": "nvidia.com/gpu",
+                        "operator": "Equal",
+                        "value": "true"
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoSchedule",
+                        "key": "nvidia.com/gpu",
+                        "operator": "Exists"
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "eks-pod-identity-token",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "audience": "pods.eks.amazonaws.com",
+                                        "expirationSeconds": 82608,
+                                        "path": "eks-pod-identity-token"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "emptyDir": {
+                            "sizeLimit": "30Gi"
+                        },
+                        "name": "workspace"
+                    },
+                    {
+                        "emptyDir": {
+                            "medium": "Memory",
+                            "sizeLimit": "1Gi"
+                        },
+                        "name": "shm"
+                    },
+                    {
+                        "name": "kube-api-access-snmln",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "allocatedResources": {
+                    "cpu": "2",
+                    "memory": "6Gi",
+                    "nvidia.com/gpu": "1"
+                },
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:36:13Z",
+                        "observedGeneration": 1,
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:33:43Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:36:12Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:36:12Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:33:43Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "allocatedResources": {
+                            "cpu": "2",
+                            "memory": "6Gi",
+                            "nvidia.com/gpu": "1"
+                        },
+                        "allocatedResourcesStatus": [
+                            {
+                                "name": "nvidia.com/gpu",
+                                "resources": [
+                                    {
+                                        "health": "Healthy",
+                                        "resourceID": "GPU-55602149-083e-f28d-2eef-6469b52c974b"
+                                    }
+                                ]
+                            }
+                        ],
+                        "containerID": "containerd://75ebf3a9525f2c1af7d9c3ed42b6e91826ef729f28b2806f49fe244c012f103e",
+                        "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                        "imageID": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo@sha256:a4663a7117e43efffd3cdd80c54a9498fa869970564cf1c80018d997be1095c1",
+                        "lastState": {},
+                        "name": "yolo",
+                        "ready": false,
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "10Gi",
+                                "nvidia.com/gpu": "1"
+                            },
+                            "requests": {
+                                "cpu": "2",
+                                "memory": "6Gi",
+                                "nvidia.com/gpu": "1"
+                            }
+                        },
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://75ebf3a9525f2c1af7d9c3ed42b6e91826ef729f28b2806f49fe244c012f103e",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-01T07:36:12Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-01T07:33:45Z"
+                            }
+                        },
+                        "user": {
+                            "linux": {
+                                "gid": 0,
+                                "supplementalGroups": [
+                                    0
+                                ],
+                                "uid": 0
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/workspace",
+                                "name": "workspace"
+                            },
+                            {
+                                "mountPath": "/dev/shm",
+                                "name": "shm"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-snmln",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount",
+                                "name": "eks-pod-identity-token",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "10.42.11.58",
+                "hostIPs": [
+                    {
+                        "ip": "10.42.11.58"
+                    }
+                ],
+                "observedGeneration": 1,
+                "phase": "Succeeded",
+                "podIP": "10.42.11.202",
+                "podIPs": [
+                    {
+                        "ip": "10.42.11.202"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "resources": {
+                    "limits": {
+                        "cpu": "3",
+                        "memory": "10Gi"
+                    },
+                    "requests": {
+                        "cpu": "1999m",
+                        "memory": "6Gi"
+                    }
+                },
+                "startTime": "2026-12-01T07:33:43Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:12:24Z",
+                "generateName": "e02-b32-20261201071223-",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "788df7f5-a96a-47e5-ba8a-86ffb0d44e70",
+                    "batch.kubernetes.io/job-name": "e02-b32-20261201071223",
+                    "controller-uid": "788df7f5-a96a-47e5-ba8a-86ffb0d44e70",
+                    "eks.amazonaws.com/pod-identity": "enabled",
+                    "job-name": "e02-b32-20261201071223",
+                    "topology.kubernetes.io/region": "ap-northeast-2",
+                    "topology.kubernetes.io/zone": "ap-northeast-2c"
+                },
+                "name": "e02-b32-20261201071223-8m7lp",
+                "namespace": "gpu-training",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "e02-b32-20261201071223",
+                        "uid": "788df7f5-a96a-47e5-ba8a-86ffb0d44e70"
+                    }
+                ],
+                "resourceVersion": "7036",
+                "uid": "beb03936-f958-45fe-8ff5-499edfb9fa95"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "env": [
+                            {
+                                "name": "RUN_ID",
+                                "value": "e02-b32-20261201071223"
+                            },
+                            {
+                                "name": "DATA_BUCKET",
+                                "value": "shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an"
+                            },
+                            {
+                                "name": "BATCH_SIZE",
+                                "value": "32"
+                            },
+                            {
+                                "name": "EPOCHS",
+                                "value": "3"
+                            },
+                            {
+                                "name": "AWS_STS_REGIONAL_ENDPOINTS",
+                                "value": "regional"
+                            },
+                            {
+                                "name": "AWS_DEFAULT_REGION",
+                                "value": "ap-northeast-2"
+                            },
+                            {
+                                "name": "AWS_REGION",
+                                "value": "ap-northeast-2"
+                            },
+                            {
+                                "name": "AWS_CONTAINER_CREDENTIALS_FULL_URI",
+                                "value": "http://169.254.170.23/v1/credentials"
+                            },
+                            {
+                                "name": "AWS_CONTAINER_AUTHORIZATION_TOKEN_FILE",
+                                "value": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount/eks-pod-identity-token"
+                            }
+                        ],
+                        "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "yolo",
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "10Gi",
+                                "nvidia.com/gpu": "1"
+                            },
+                            "requests": {
+                                "cpu": "2",
+                                "memory": "6Gi",
+                                "nvidia.com/gpu": "1"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/workspace",
+                                "name": "workspace"
+                            },
+                            {
+                                "mountPath": "/dev/shm",
+                                "name": "shm"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-6z2tk",
+                                "readOnly": true
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount",
+                                "name": "eks-pod-identity-token",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+                "nodeSelector": {
+                    "workload": "gpu"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "yolo",
+                "serviceAccountName": "yolo",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoSchedule",
+                        "key": "nvidia.com/gpu",
+                        "operator": "Equal",
+                        "value": "true"
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoSchedule",
+                        "key": "nvidia.com/gpu",
+                        "operator": "Exists"
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "eks-pod-identity-token",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "audience": "pods.eks.amazonaws.com",
+                                        "expirationSeconds": 82406,
+                                        "path": "eks-pod-identity-token"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "emptyDir": {
+                            "sizeLimit": "30Gi"
+                        },
+                        "name": "workspace"
+                    },
+                    {
+                        "emptyDir": {
+                            "medium": "Memory",
+                            "sizeLimit": "1Gi"
+                        },
+                        "name": "shm"
+                    },
+                    {
+                        "name": "kube-api-access-6z2tk",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "allocatedResources": {
+                    "cpu": "2",
+                    "memory": "6Gi",
+                    "nvidia.com/gpu": "1"
+                },
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:14:39Z",
+                        "observedGeneration": 1,
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:12:24Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:14:37Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:14:37Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:12:24Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "allocatedResources": {
+                            "cpu": "2",
+                            "memory": "6Gi",
+                            "nvidia.com/gpu": "1"
+                        },
+                        "allocatedResourcesStatus": [
+                            {
+                                "name": "nvidia.com/gpu",
+                                "resources": [
+                                    {
+                                        "health": "Healthy",
+                                        "resourceID": "GPU-55602149-083e-f28d-2eef-6469b52c974b"
+                                    }
+                                ]
+                            }
+                        ],
+                        "containerID": "containerd://928fdd3d51c4d28fec7e829f64b3186fdab3e6437ccc7a2257d4023cd39fccf0",
+                        "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                        "imageID": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo@sha256:a4663a7117e43efffd3cdd80c54a9498fa869970564cf1c80018d997be1095c1",
+                        "lastState": {},
+                        "name": "yolo",
+                        "ready": false,
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "10Gi",
+                                "nvidia.com/gpu": "1"
+                            },
+                            "requests": {
+                                "cpu": "2",
+                                "memory": "6Gi",
+                                "nvidia.com/gpu": "1"
+                            }
+                        },
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://928fdd3d51c4d28fec7e829f64b3186fdab3e6437ccc7a2257d4023cd39fccf0",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-01T07:14:36Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-01T07:12:25Z"
+                            }
+                        },
+                        "user": {
+                            "linux": {
+                                "gid": 0,
+                                "supplementalGroups": [
+                                    0
+                                ],
+                                "uid": 0
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/workspace",
+                                "name": "workspace"
+                            },
+                            {
+                                "mountPath": "/dev/shm",
+                                "name": "shm"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-6z2tk",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount",
+                                "name": "eks-pod-identity-token",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "10.42.11.58",
+                "hostIPs": [
+                    {
+                        "ip": "10.42.11.58"
+                    }
+                ],
+                "observedGeneration": 1,
+                "phase": "Succeeded",
+                "podIP": "10.42.11.95",
+                "podIPs": [
+                    {
+                        "ip": "10.42.11.95"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "resources": {
+                    "limits": {
+                        "cpu": "3",
+                        "memory": "10Gi"
+                    },
+                    "requests": {
+                        "cpu": "1999m",
+                        "memory": "6Gi"
+                    }
+                },
+                "startTime": "2026-12-01T07:12:24Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:22:21Z",
+                "generateName": "e02-b32-20261201072219-",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "02b3d79b-e187-4570-a167-8fb69f92a3b8",
+                    "batch.kubernetes.io/job-name": "e02-b32-20261201072219",
+                    "controller-uid": "02b3d79b-e187-4570-a167-8fb69f92a3b8",
+                    "eks.amazonaws.com/pod-identity": "enabled",
+                    "job-name": "e02-b32-20261201072219",
+                    "topology.kubernetes.io/region": "ap-northeast-2",
+                    "topology.kubernetes.io/zone": "ap-northeast-2c"
+                },
+                "name": "e02-b32-20261201072219-7zbkc",
+                "namespace": "gpu-training",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "e02-b32-20261201072219",
+                        "uid": "02b3d79b-e187-4570-a167-8fb69f92a3b8"
+                    }
+                ],
+                "resourceVersion": "8878",
+                "uid": "e4cc9709-3f9d-440b-8e51-0163ad2f5f51"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "env": [
+                            {
+                                "name": "RUN_ID",
+                                "value": "e02-b32-20261201072219"
+                            },
+                            {
+                                "name": "DATA_BUCKET",
+                                "value": "shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an"
+                            },
+                            {
+                                "name": "BATCH_SIZE",
+                                "value": "32"
+                            },
+                            {
+                                "name": "EPOCHS",
+                                "value": "3"
+                            },
+                            {
+                                "name": "AWS_STS_REGIONAL_ENDPOINTS",
+                                "value": "regional"
+                            },
+                            {
+                                "name": "AWS_DEFAULT_REGION",
+                                "value": "ap-northeast-2"
+                            },
+                            {
+                                "name": "AWS_REGION",
+                                "value": "ap-northeast-2"
+                            },
+                            {
+                                "name": "AWS_CONTAINER_CREDENTIALS_FULL_URI",
+                                "value": "http://169.254.170.23/v1/credentials"
+                            },
+                            {
+                                "name": "AWS_CONTAINER_AUTHORIZATION_TOKEN_FILE",
+                                "value": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount/eks-pod-identity-token"
+                            }
+                        ],
+                        "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "yolo",
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "10Gi",
+                                "nvidia.com/gpu": "1"
+                            },
+                            "requests": {
+                                "cpu": "2",
+                                "memory": "6Gi",
+                                "nvidia.com/gpu": "1"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/workspace",
+                                "name": "workspace"
+                            },
+                            {
+                                "mountPath": "/dev/shm",
+                                "name": "shm"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-q2cft",
+                                "readOnly": true
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount",
+                                "name": "eks-pod-identity-token",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+                "nodeSelector": {
+                    "workload": "gpu"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "yolo",
+                "serviceAccountName": "yolo",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoSchedule",
+                        "key": "nvidia.com/gpu",
+                        "operator": "Equal",
+                        "value": "true"
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoSchedule",
+                        "key": "nvidia.com/gpu",
+                        "operator": "Exists"
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "eks-pod-identity-token",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "audience": "pods.eks.amazonaws.com",
+                                        "expirationSeconds": 80161,
+                                        "path": "eks-pod-identity-token"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "emptyDir": {
+                            "sizeLimit": "30Gi"
+                        },
+                        "name": "workspace"
+                    },
+                    {
+                        "emptyDir": {
+                            "medium": "Memory",
+                            "sizeLimit": "1Gi"
+                        },
+                        "name": "shm"
+                    },
+                    {
+                        "name": "kube-api-access-q2cft",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "allocatedResources": {
+                    "cpu": "2",
+                    "memory": "6Gi",
+                    "nvidia.com/gpu": "1"
+                },
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:24:35Z",
+                        "observedGeneration": 1,
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:22:21Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:24:34Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:24:34Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:22:21Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "allocatedResources": {
+                            "cpu": "2",
+                            "memory": "6Gi",
+                            "nvidia.com/gpu": "1"
+                        },
+                        "allocatedResourcesStatus": [
+                            {
+                                "name": "nvidia.com/gpu",
+                                "resources": [
+                                    {
+                                        "health": "Healthy",
+                                        "resourceID": "GPU-55602149-083e-f28d-2eef-6469b52c974b"
+                                    }
+                                ]
+                            }
+                        ],
+                        "containerID": "containerd://c386dbc1840197d9783252eaa6fa5ed9317e471e6a31259d52e06cd948433400",
+                        "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                        "imageID": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo@sha256:a4663a7117e43efffd3cdd80c54a9498fa869970564cf1c80018d997be1095c1",
+                        "lastState": {},
+                        "name": "yolo",
+                        "ready": false,
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "10Gi",
+                                "nvidia.com/gpu": "1"
+                            },
+                            "requests": {
+                                "cpu": "2",
+                                "memory": "6Gi",
+                                "nvidia.com/gpu": "1"
+                            }
+                        },
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://c386dbc1840197d9783252eaa6fa5ed9317e471e6a31259d52e06cd948433400",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-01T07:24:33Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-01T07:22:22Z"
+                            }
+                        },
+                        "user": {
+                            "linux": {
+                                "gid": 0,
+                                "supplementalGroups": [
+                                    0
+                                ],
+                                "uid": 0
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/workspace",
+                                "name": "workspace"
+                            },
+                            {
+                                "mountPath": "/dev/shm",
+                                "name": "shm"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-q2cft",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount",
+                                "name": "eks-pod-identity-token",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "10.42.11.58",
+                "hostIPs": [
+                    {
+                        "ip": "10.42.11.58"
+                    }
+                ],
+                "observedGeneration": 1,
+                "phase": "Succeeded",
+                "podIP": "10.42.11.66",
+                "podIPs": [
+                    {
+                        "ip": "10.42.11.66"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "resources": {
+                    "limits": {
+                        "cpu": "3",
+                        "memory": "10Gi"
+                    },
+                    "requests": {
+                        "cpu": "1999m",
+                        "memory": "6Gi"
+                    }
+                },
+                "startTime": "2026-12-01T07:22:21Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:25:55Z",
+                "generateName": "e02-b64-20261201072553-",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "bb11bf36-f7ef-433e-8a61-504c6817337e",
+                    "batch.kubernetes.io/job-name": "e02-b64-20261201072553",
+                    "controller-uid": "bb11bf36-f7ef-433e-8a61-504c6817337e",
+                    "eks.amazonaws.com/pod-identity": "enabled",
+                    "job-name": "e02-b64-20261201072553",
+                    "topology.kubernetes.io/region": "ap-northeast-2",
+                    "topology.kubernetes.io/zone": "ap-northeast-2c"
+                },
+                "name": "e02-b64-20261201072553-w98hc",
+                "namespace": "gpu-training",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "e02-b64-20261201072553",
+                        "uid": "bb11bf36-f7ef-433e-8a61-504c6817337e"
+                    }
+                ],
+                "resourceVersion": "9560",
+                "uid": "799a8fcb-470e-4d65-a0cd-a83b71d70068"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "env": [
+                            {
+                                "name": "RUN_ID",
+                                "value": "e02-b64-20261201072553"
+                            },
+                            {
+                                "name": "DATA_BUCKET",
+                                "value": "shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an"
+                            },
+                            {
+                                "name": "BATCH_SIZE",
+                                "value": "64"
+                            },
+                            {
+                                "name": "EPOCHS",
+                                "value": "3"
+                            },
+                            {
+                                "name": "AWS_STS_REGIONAL_ENDPOINTS",
+                                "value": "regional"
+                            },
+                            {
+                                "name": "AWS_DEFAULT_REGION",
+                                "value": "ap-northeast-2"
+                            },
+                            {
+                                "name": "AWS_REGION",
+                                "value": "ap-northeast-2"
+                            },
+                            {
+                                "name": "AWS_CONTAINER_CREDENTIALS_FULL_URI",
+                                "value": "http://169.254.170.23/v1/credentials"
+                            },
+                            {
+                                "name": "AWS_CONTAINER_AUTHORIZATION_TOKEN_FILE",
+                                "value": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount/eks-pod-identity-token"
+                            }
+                        ],
+                        "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "yolo",
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "10Gi",
+                                "nvidia.com/gpu": "1"
+                            },
+                            "requests": {
+                                "cpu": "2",
+                                "memory": "6Gi",
+                                "nvidia.com/gpu": "1"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/workspace",
+                                "name": "workspace"
+                            },
+                            {
+                                "mountPath": "/dev/shm",
+                                "name": "shm"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-lptg7",
+                                "readOnly": true
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount",
+                                "name": "eks-pod-identity-token",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+                "nodeSelector": {
+                    "workload": "gpu"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "yolo",
+                "serviceAccountName": "yolo",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoSchedule",
+                        "key": "nvidia.com/gpu",
+                        "operator": "Equal",
+                        "value": "true"
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoSchedule",
+                        "key": "nvidia.com/gpu",
+                        "operator": "Exists"
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "eks-pod-identity-token",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "audience": "pods.eks.amazonaws.com",
+                                        "expirationSeconds": 81848,
+                                        "path": "eks-pod-identity-token"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "emptyDir": {
+                            "sizeLimit": "30Gi"
+                        },
+                        "name": "workspace"
+                    },
+                    {
+                        "emptyDir": {
+                            "medium": "Memory",
+                            "sizeLimit": "1Gi"
+                        },
+                        "name": "shm"
+                    },
+                    {
+                        "name": "kube-api-access-lptg7",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "allocatedResources": {
+                    "cpu": "2",
+                    "memory": "6Gi",
+                    "nvidia.com/gpu": "1"
+                },
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:28:11Z",
+                        "observedGeneration": 1,
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:25:55Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:28:10Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:28:10Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:25:55Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "allocatedResources": {
+                            "cpu": "2",
+                            "memory": "6Gi",
+                            "nvidia.com/gpu": "1"
+                        },
+                        "allocatedResourcesStatus": [
+                            {
+                                "name": "nvidia.com/gpu",
+                                "resources": [
+                                    {
+                                        "health": "Healthy",
+                                        "resourceID": "GPU-55602149-083e-f28d-2eef-6469b52c974b"
+                                    }
+                                ]
+                            }
+                        ],
+                        "containerID": "containerd://80dde204c2855d2c8daa81181366e3ba956c58a1431263eebe9de88c76a10953",
+                        "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                        "imageID": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo@sha256:a4663a7117e43efffd3cdd80c54a9498fa869970564cf1c80018d997be1095c1",
+                        "lastState": {},
+                        "name": "yolo",
+                        "ready": false,
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "10Gi",
+                                "nvidia.com/gpu": "1"
+                            },
+                            "requests": {
+                                "cpu": "2",
+                                "memory": "6Gi",
+                                "nvidia.com/gpu": "1"
+                            }
+                        },
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://80dde204c2855d2c8daa81181366e3ba956c58a1431263eebe9de88c76a10953",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-01T07:28:10Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-01T07:25:56Z"
+                            }
+                        },
+                        "user": {
+                            "linux": {
+                                "gid": 0,
+                                "supplementalGroups": [
+                                    0
+                                ],
+                                "uid": 0
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/workspace",
+                                "name": "workspace"
+                            },
+                            {
+                                "mountPath": "/dev/shm",
+                                "name": "shm"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-lptg7",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount",
+                                "name": "eks-pod-identity-token",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "10.42.11.58",
+                "hostIPs": [
+                    {
+                        "ip": "10.42.11.58"
+                    }
+                ],
+                "observedGeneration": 1,
+                "phase": "Succeeded",
+                "podIP": "10.42.11.202",
+                "podIPs": [
+                    {
+                        "ip": "10.42.11.202"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "resources": {
+                    "limits": {
+                        "cpu": "3",
+                        "memory": "10Gi"
+                    },
+                    "requests": {
+                        "cpu": "1999m",
+                        "memory": "6Gi"
+                    }
+                },
+                "startTime": "2026-12-01T07:25:55Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:38:13Z",
+                "generateName": "e03-a-20261201073811-",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "6f570b57-05da-40fb-b291-c658efc1b97e",
+                    "batch.kubernetes.io/job-name": "e03-a-20261201073811",
+                    "controller-uid": "6f570b57-05da-40fb-b291-c658efc1b97e",
+                    "eks.amazonaws.com/pod-identity": "enabled",
+                    "job-name": "e03-a-20261201073811",
+                    "topology.kubernetes.io/region": "ap-northeast-2",
+                    "topology.kubernetes.io/zone": "ap-northeast-2c"
+                },
+                "name": "e03-a-20261201073811-wvg5q",
+                "namespace": "gpu-training",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "e03-a-20261201073811",
+                        "uid": "6f570b57-05da-40fb-b291-c658efc1b97e"
+                    }
+                ],
+                "resourceVersion": "12047",
+                "uid": "a3ff3480-7aad-4578-9145-882837d956cb"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "env": [
+                            {
+                                "name": "RUN_ID",
+                                "value": "e03-a-20261201073811"
+                            },
+                            {
+                                "name": "DATA_BUCKET",
+                                "value": "shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an"
+                            },
+                            {
+                                "name": "BATCH_SIZE",
+                                "value": "32"
+                            },
+                            {
+                                "name": "EPOCHS",
+                                "value": "5"
+                            },
+                            {
+                                "name": "AWS_STS_REGIONAL_ENDPOINTS",
+                                "value": "regional"
+                            },
+                            {
+                                "name": "AWS_DEFAULT_REGION",
+                                "value": "ap-northeast-2"
+                            },
+                            {
+                                "name": "AWS_REGION",
+                                "value": "ap-northeast-2"
+                            },
+                            {
+                                "name": "AWS_CONTAINER_CREDENTIALS_FULL_URI",
+                                "value": "http://169.254.170.23/v1/credentials"
+                            },
+                            {
+                                "name": "AWS_CONTAINER_AUTHORIZATION_TOKEN_FILE",
+                                "value": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount/eks-pod-identity-token"
+                            }
+                        ],
+                        "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "yolo",
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "10Gi",
+                                "nvidia.com/gpu": "1"
+                            },
+                            "requests": {
+                                "cpu": "2",
+                                "memory": "6Gi",
+                                "nvidia.com/gpu": "1"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/workspace",
+                                "name": "workspace"
+                            },
+                            {
+                                "mountPath": "/dev/shm",
+                                "name": "shm"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-zgbbg",
+                                "readOnly": true
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount",
+                                "name": "eks-pod-identity-token",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+                "nodeSelector": {
+                    "workload": "gpu"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "yolo",
+                "serviceAccountName": "yolo",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoSchedule",
+                        "key": "nvidia.com/gpu",
+                        "operator": "Equal",
+                        "value": "true"
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoSchedule",
+                        "key": "nvidia.com/gpu",
+                        "operator": "Exists"
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "eks-pod-identity-token",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "audience": "pods.eks.amazonaws.com",
+                                        "expirationSeconds": 82508,
+                                        "path": "eks-pod-identity-token"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "emptyDir": {
+                            "sizeLimit": "30Gi"
+                        },
+                        "name": "workspace"
+                    },
+                    {
+                        "emptyDir": {
+                            "medium": "Memory",
+                            "sizeLimit": "1Gi"
+                        },
+                        "name": "shm"
+                    },
+                    {
+                        "name": "kube-api-access-zgbbg",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "allocatedResources": {
+                    "cpu": "2",
+                    "memory": "6Gi",
+                    "nvidia.com/gpu": "1"
+                },
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:41:18Z",
+                        "observedGeneration": 1,
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:38:13Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:41:17Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:41:17Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:38:13Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "allocatedResources": {
+                            "cpu": "2",
+                            "memory": "6Gi",
+                            "nvidia.com/gpu": "1"
+                        },
+                        "containerID": "containerd://7009af787b73fa00d516d7906d24f1db1b4c97dae708c33e79a2178acdc4f8d7",
+                        "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                        "imageID": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo@sha256:a4663a7117e43efffd3cdd80c54a9498fa869970564cf1c80018d997be1095c1",
+                        "lastState": {},
+                        "name": "yolo",
+                        "ready": false,
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "10Gi",
+                                "nvidia.com/gpu": "1"
+                            },
+                            "requests": {
+                                "cpu": "2",
+                                "memory": "6Gi",
+                                "nvidia.com/gpu": "1"
+                            }
+                        },
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://7009af787b73fa00d516d7906d24f1db1b4c97dae708c33e79a2178acdc4f8d7",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-01T07:41:16Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-01T07:38:14Z"
+                            }
+                        },
+                        "user": {
+                            "linux": {
+                                "gid": 0,
+                                "supplementalGroups": [
+                                    0
+                                ],
+                                "uid": 0
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/workspace",
+                                "name": "workspace"
+                            },
+                            {
+                                "mountPath": "/dev/shm",
+                                "name": "shm"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-zgbbg",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount",
+                                "name": "eks-pod-identity-token",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "10.42.11.58",
+                "hostIPs": [
+                    {
+                        "ip": "10.42.11.58"
+                    }
+                ],
+                "observedGeneration": 1,
+                "phase": "Succeeded",
+                "podIP": "10.42.11.184",
+                "podIPs": [
+                    {
+                        "ip": "10.42.11.184"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "resources": {
+                    "limits": {
+                        "cpu": "3",
+                        "memory": "10Gi"
+                    },
+                    "requests": {
+                        "memory": "6Gi"
+                    }
+                },
+                "startTime": "2026-12-01T07:38:13Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:38:14Z",
+                "generateName": "e03-b-20261201073811-",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "825972a5-94c4-4636-9b32-3a277a070dac",
+                    "batch.kubernetes.io/job-name": "e03-b-20261201073811",
+                    "controller-uid": "825972a5-94c4-4636-9b32-3a277a070dac",
+                    "eks.amazonaws.com/pod-identity": "enabled",
+                    "job-name": "e03-b-20261201073811",
+                    "topology.kubernetes.io/region": "ap-northeast-2",
+                    "topology.kubernetes.io/zone": "ap-northeast-2a"
+                },
+                "name": "e03-b-20261201073811-m72km",
+                "namespace": "gpu-training",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "e03-b-20261201073811",
+                        "uid": "825972a5-94c4-4636-9b32-3a277a070dac"
+                    }
+                ],
+                "resourceVersion": "12341",
+                "uid": "aefb867a-263a-40e0-ad4c-fe39f7e3925f"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "env": [
+                            {
+                                "name": "RUN_ID",
+                                "value": "e03-b-20261201073811"
+                            },
+                            {
+                                "name": "DATA_BUCKET",
+                                "value": "shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an"
+                            },
+                            {
+                                "name": "BATCH_SIZE",
+                                "value": "32"
+                            },
+                            {
+                                "name": "EPOCHS",
+                                "value": "5"
+                            },
+                            {
+                                "name": "AWS_STS_REGIONAL_ENDPOINTS",
+                                "value": "regional"
+                            },
+                            {
+                                "name": "AWS_DEFAULT_REGION",
+                                "value": "ap-northeast-2"
+                            },
+                            {
+                                "name": "AWS_REGION",
+                                "value": "ap-northeast-2"
+                            },
+                            {
+                                "name": "AWS_CONTAINER_CREDENTIALS_FULL_URI",
+                                "value": "http://169.254.170.23/v1/credentials"
+                            },
+                            {
+                                "name": "AWS_CONTAINER_AUTHORIZATION_TOKEN_FILE",
+                                "value": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount/eks-pod-identity-token"
+                            }
+                        ],
+                        "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "yolo",
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "10Gi",
+                                "nvidia.com/gpu": "1"
+                            },
+                            "requests": {
+                                "cpu": "2",
+                                "memory": "6Gi",
+                                "nvidia.com/gpu": "1"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/workspace",
+                                "name": "workspace"
+                            },
+                            {
+                                "mountPath": "/dev/shm",
+                                "name": "shm"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-mgzdx",
+                                "readOnly": true
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount",
+                                "name": "eks-pod-identity-token",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "ip-10-42-10-33.ap-northeast-2.compute.internal",
+                "nodeSelector": {
+                    "workload": "gpu"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "yolo",
+                "serviceAccountName": "yolo",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoSchedule",
+                        "key": "nvidia.com/gpu",
+                        "operator": "Equal",
+                        "value": "true"
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoSchedule",
+                        "key": "nvidia.com/gpu",
+                        "operator": "Exists"
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "eks-pod-identity-token",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "audience": "pods.eks.amazonaws.com",
+                                        "expirationSeconds": 85667,
+                                        "path": "eks-pod-identity-token"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "emptyDir": {
+                            "sizeLimit": "30Gi"
+                        },
+                        "name": "workspace"
+                    },
+                    {
+                        "emptyDir": {
+                            "medium": "Memory",
+                            "sizeLimit": "1Gi"
+                        },
+                        "name": "shm"
+                    },
+                    {
+                        "name": "kube-api-access-mgzdx",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "allocatedResources": {
+                    "cpu": "2",
+                    "memory": "6Gi",
+                    "nvidia.com/gpu": "1"
+                },
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:42:50Z",
+                        "observedGeneration": 1,
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:38:14Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:42:49Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:42:49Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:38:14Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "allocatedResources": {
+                            "cpu": "2",
+                            "memory": "6Gi",
+                            "nvidia.com/gpu": "1"
+                        },
+                        "allocatedResourcesStatus": [
+                            {
+                                "name": "nvidia.com/gpu",
+                                "resources": [
+                                    {
+                                        "health": "Healthy",
+                                        "resourceID": "GPU-6c96d81c-fed3-dc26-4f1a-b86ebb0444c6"
+                                    }
+                                ]
+                            }
+                        ],
+                        "containerID": "containerd://540668fa3f8b2cc3664bd0acf9e80c860912274a5088272f474f450c4c9b131d",
+                        "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                        "imageID": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo@sha256:a4663a7117e43efffd3cdd80c54a9498fa869970564cf1c80018d997be1095c1",
+                        "lastState": {},
+                        "name": "yolo",
+                        "ready": false,
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "10Gi",
+                                "nvidia.com/gpu": "1"
+                            },
+                            "requests": {
+                                "cpu": "2",
+                                "memory": "6Gi",
+                                "nvidia.com/gpu": "1"
+                            }
+                        },
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://540668fa3f8b2cc3664bd0acf9e80c860912274a5088272f474f450c4c9b131d",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-01T07:42:49Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-01T07:39:43Z"
+                            }
+                        },
+                        "user": {
+                            "linux": {
+                                "gid": 0,
+                                "supplementalGroups": [
+                                    0
+                                ],
+                                "uid": 0
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/workspace",
+                                "name": "workspace"
+                            },
+                            {
+                                "mountPath": "/dev/shm",
+                                "name": "shm"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-mgzdx",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount",
+                                "name": "eks-pod-identity-token",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "10.42.10.33",
+                "hostIPs": [
+                    {
+                        "ip": "10.42.10.33"
+                    }
+                ],
+                "observedGeneration": 1,
+                "phase": "Succeeded",
+                "podIP": "10.42.10.127",
+                "podIPs": [
+                    {
+                        "ip": "10.42.10.127"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "resources": {
+                    "requests": {
+                        "memory": "6Gi"
+                    }
+                },
+                "startTime": "2026-12-01T07:38:14Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:38:16Z",
+                "generateName": "e03-c-20261201073811-",
+                "generation": 1,
+                "labels": {
+                    "batch.kubernetes.io/controller-uid": "55076a25-81b2-4d42-bc92-364b005e3d78",
+                    "batch.kubernetes.io/job-name": "e03-c-20261201073811",
+                    "controller-uid": "55076a25-81b2-4d42-bc92-364b005e3d78",
+                    "eks.amazonaws.com/pod-identity": "enabled",
+                    "job-name": "e03-c-20261201073811",
+                    "topology.kubernetes.io/region": "ap-northeast-2",
+                    "topology.kubernetes.io/zone": "ap-northeast-2c"
+                },
+                "name": "e03-c-20261201073811-lztg6",
+                "namespace": "gpu-training",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "e03-c-20261201073811",
+                        "uid": "55076a25-81b2-4d42-bc92-364b005e3d78"
+                    }
+                ],
+                "resourceVersion": "12630",
+                "uid": "a53395ec-911d-40b4-b5ac-5e5c0e6fb4e2"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "env": [
+                            {
+                                "name": "RUN_ID",
+                                "value": "e03-c-20261201073811"
+                            },
+                            {
+                                "name": "DATA_BUCKET",
+                                "value": "shared-gpu-cluster-REDACTED_ACCOUNT-ap-northeast-2-an"
+                            },
+                            {
+                                "name": "BATCH_SIZE",
+                                "value": "32"
+                            },
+                            {
+                                "name": "EPOCHS",
+                                "value": "5"
+                            },
+                            {
+                                "name": "AWS_STS_REGIONAL_ENDPOINTS",
+                                "value": "regional"
+                            },
+                            {
+                                "name": "AWS_DEFAULT_REGION",
+                                "value": "ap-northeast-2"
+                            },
+                            {
+                                "name": "AWS_REGION",
+                                "value": "ap-northeast-2"
+                            },
+                            {
+                                "name": "AWS_CONTAINER_CREDENTIALS_FULL_URI",
+                                "value": "http://169.254.170.23/v1/credentials"
+                            },
+                            {
+                                "name": "AWS_CONTAINER_AUTHORIZATION_TOKEN_FILE",
+                                "value": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount/eks-pod-identity-token"
+                            }
+                        ],
+                        "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                        "imagePullPolicy": "IfNotPresent",
+                        "name": "yolo",
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "10Gi",
+                                "nvidia.com/gpu": "1"
+                            },
+                            "requests": {
+                                "cpu": "2",
+                                "memory": "6Gi",
+                                "nvidia.com/gpu": "1"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/workspace",
+                                "name": "workspace"
+                            },
+                            {
+                                "mountPath": "/dev/shm",
+                                "name": "shm"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-mkxg7",
+                                "readOnly": true
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount",
+                                "name": "eks-pod-identity-token",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+                "nodeSelector": {
+                    "workload": "gpu"
+                },
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "yolo",
+                "serviceAccountName": "yolo",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoSchedule",
+                        "key": "nvidia.com/gpu",
+                        "operator": "Equal",
+                        "value": "true"
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoSchedule",
+                        "key": "nvidia.com/gpu",
+                        "operator": "Exists"
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "eks-pod-identity-token",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "audience": "pods.eks.amazonaws.com",
+                                        "expirationSeconds": 83808,
+                                        "path": "eks-pod-identity-token"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "emptyDir": {
+                            "sizeLimit": "30Gi"
+                        },
+                        "name": "workspace"
+                    },
+                    {
+                        "emptyDir": {
+                            "medium": "Memory",
+                            "sizeLimit": "1Gi"
+                        },
+                        "name": "shm"
+                    },
+                    {
+                        "name": "kube-api-access-mkxg7",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "allocatedResources": {
+                    "cpu": "2",
+                    "memory": "6Gi",
+                    "nvidia.com/gpu": "1"
+                },
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:44:23Z",
+                        "observedGeneration": 1,
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:41:18Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:44:22Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:44:22Z",
+                        "observedGeneration": 1,
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-01T07:41:18Z",
+                        "observedGeneration": 1,
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "allocatedResources": {
+                            "cpu": "2",
+                            "memory": "6Gi",
+                            "nvidia.com/gpu": "1"
+                        },
+                        "containerID": "containerd://c2de1e7f21e482cc6a2cac911e9cbccda8de0411662d51b46876da3187f0a3d9",
+                        "image": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1",
+                        "imageID": "REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo@sha256:a4663a7117e43efffd3cdd80c54a9498fa869970564cf1c80018d997be1095c1",
+                        "lastState": {},
+                        "name": "yolo",
+                        "ready": false,
+                        "resources": {
+                            "limits": {
+                                "cpu": "3",
+                                "memory": "10Gi",
+                                "nvidia.com/gpu": "1"
+                            },
+                            "requests": {
+                                "cpu": "2",
+                                "memory": "6Gi",
+                                "nvidia.com/gpu": "1"
+                            }
+                        },
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://c2de1e7f21e482cc6a2cac911e9cbccda8de0411662d51b46876da3187f0a3d9",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-01T07:44:21Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-01T07:41:19Z"
+                            }
+                        },
+                        "user": {
+                            "linux": {
+                                "gid": 0,
+                                "supplementalGroups": [
+                                    0
+                                ],
+                                "uid": 0
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/workspace",
+                                "name": "workspace"
+                            },
+                            {
+                                "mountPath": "/dev/shm",
+                                "name": "shm"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-mkxg7",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            },
+                            {
+                                "mountPath": "/var/run/secrets/pods.eks.amazonaws.com/serviceaccount",
+                                "name": "eks-pod-identity-token",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "10.42.11.58",
+                "hostIPs": [
+                    {
+                        "ip": "10.42.11.58"
+                    }
+                ],
+                "observedGeneration": 1,
+                "phase": "Succeeded",
+                "podIP": "10.42.11.93",
+                "podIPs": [
+                    {
+                        "ip": "10.42.11.93"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "resources": {
+                    "limits": {
+                        "cpu": "3",
+                        "memory": "10Gi"
+                    },
+                    "requests": {
+                        "cpu": "1999m",
+                        "memory": "6Gi"
+                    }
+                },
+                "startTime": "2026-12-01T07:41:18Z"
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

@@ -1,0 +1,325 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "matrix",
+    "result": [
+      {
+        "metric": {
+          "UUID": "GPU-55602149-083e-f28d-2eef-6469b52c974b",
+          "__name__": "DCGM_FI_DEV_POWER_USAGE",
+          "container": "exporter",
+          "device": "nvidia0",
+          "endpoint": "metrics",
+          "exported_container": "yolo",
+          "exported_namespace": "gpu-training",
+          "exported_pod": "e03-a-20261201073811-wvg5q",
+          "gpu": "0",
+          "hostname": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+          "instance": "10.42.11.217:9400",
+          "job": "dcgm-dcgm-exporter",
+          "modelName": "NVIDIA L4",
+          "namespace": "monitoring",
+          "pci_bus_id": "00000000:31:00.0",
+          "pod": "dcgm-dcgm-exporter-b5tsq",
+          "service": "dcgm-dcgm-exporter"
+        },
+        "values": [
+          [
+            1796110706,
+            "17.138"
+          ],
+          [
+            1796110721,
+            "33.245"
+          ],
+          [
+            1796110736,
+            "33.245"
+          ],
+          [
+            1796110751,
+            "68.433"
+          ],
+          [
+            1796110766,
+            "68.433"
+          ],
+          [
+            1796110781,
+            "62.697"
+          ],
+          [
+            1796110796,
+            "62.697"
+          ],
+          [
+            1796110811,
+            "67.637"
+          ],
+          [
+            1796110826,
+            "67.637"
+          ],
+          [
+            1796110841,
+            "69.513"
+          ],
+          [
+            1796110856,
+            "69.513"
+          ],
+          [
+            1796110871,
+            "71.42"
+          ]
+        ]
+      },
+      {
+        "metric": {
+          "UUID": "GPU-55602149-083e-f28d-2eef-6469b52c974b",
+          "__name__": "DCGM_FI_DEV_POWER_USAGE",
+          "container": "exporter",
+          "device": "nvidia0",
+          "endpoint": "metrics",
+          "exported_container": "yolo",
+          "exported_namespace": "gpu-training",
+          "exported_pod": "e03-c-20261201073811-lztg6",
+          "gpu": "0",
+          "hostname": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+          "instance": "10.42.11.217:9400",
+          "job": "dcgm-dcgm-exporter",
+          "modelName": "NVIDIA L4",
+          "namespace": "monitoring",
+          "pci_bus_id": "00000000:31:00.0",
+          "pod": "dcgm-dcgm-exporter-b5tsq",
+          "service": "dcgm-dcgm-exporter"
+        },
+        "values": [
+          [
+            1796110886,
+            "71.42"
+          ],
+          [
+            1796110901,
+            "18.091"
+          ],
+          [
+            1796110916,
+            "18.091"
+          ],
+          [
+            1796110931,
+            "74.245"
+          ],
+          [
+            1796110946,
+            "74.245"
+          ],
+          [
+            1796110961,
+            "70.933"
+          ],
+          [
+            1796110976,
+            "70.933"
+          ],
+          [
+            1796110991,
+            "71.707"
+          ],
+          [
+            1796111006,
+            "71.707"
+          ],
+          [
+            1796111021,
+            "70.899"
+          ],
+          [
+            1796111036,
+            "70.899"
+          ],
+          [
+            1796111051,
+            "71.438"
+          ]
+        ]
+      },
+      {
+        "metric": {
+          "UUID": "GPU-55602149-083e-f28d-2eef-6469b52c974b",
+          "__name__": "DCGM_FI_DEV_POWER_USAGE",
+          "container": "exporter",
+          "device": "nvidia0",
+          "endpoint": "metrics",
+          "gpu": "0",
+          "hostname": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+          "instance": "10.42.11.217:9400",
+          "job": "dcgm-dcgm-exporter",
+          "modelName": "NVIDIA L4",
+          "namespace": "monitoring",
+          "pci_bus_id": "00000000:31:00.0",
+          "pod": "dcgm-dcgm-exporter-b5tsq",
+          "service": "dcgm-dcgm-exporter"
+        },
+        "values": [
+          [
+            1796110691,
+            "17.138"
+          ],
+          [
+            1796111066,
+            "71.438"
+          ]
+        ]
+      },
+      {
+        "metric": {
+          "UUID": "GPU-6c96d81c-fed3-dc26-4f1a-b86ebb0444c6",
+          "__name__": "DCGM_FI_DEV_POWER_USAGE",
+          "container": "exporter",
+          "device": "nvidia0",
+          "endpoint": "metrics",
+          "exported_container": "yolo",
+          "exported_namespace": "gpu-training",
+          "exported_pod": "e03-b-20261201073811-m72km",
+          "gpu": "0",
+          "hostname": "ip-10-42-10-33.ap-northeast-2.compute.internal",
+          "instance": "10.42.10.41:9400",
+          "job": "dcgm-dcgm-exporter",
+          "modelName": "NVIDIA L4",
+          "namespace": "monitoring",
+          "pci_bus_id": "00000000:31:00.0",
+          "pod": "dcgm-dcgm-exporter-m2s7l",
+          "service": "dcgm-dcgm-exporter"
+        },
+        "values": [
+          [
+            1796110721,
+            "16.819"
+          ],
+          [
+            1796110736,
+            "16.819"
+          ],
+          [
+            1796110751,
+            "16.816"
+          ],
+          [
+            1796110766,
+            "16.816"
+          ],
+          [
+            1796110781,
+            "16.816"
+          ],
+          [
+            1796110796,
+            "16.816"
+          ],
+          [
+            1796110811,
+            "16.819"
+          ],
+          [
+            1796110826,
+            "16.819"
+          ],
+          [
+            1796110841,
+            "73.796"
+          ],
+          [
+            1796110856,
+            "73.796"
+          ],
+          [
+            1796110871,
+            "41.236"
+          ],
+          [
+            1796110886,
+            "41.236"
+          ],
+          [
+            1796110901,
+            "72.169"
+          ],
+          [
+            1796110916,
+            "72.169"
+          ],
+          [
+            1796110931,
+            "68.142"
+          ],
+          [
+            1796110946,
+            "68.142"
+          ],
+          [
+            1796110961,
+            "66.722"
+          ],
+          [
+            1796110976,
+            "66.722"
+          ]
+        ]
+      },
+      {
+        "metric": {
+          "UUID": "GPU-6c96d81c-fed3-dc26-4f1a-b86ebb0444c6",
+          "__name__": "DCGM_FI_DEV_POWER_USAGE",
+          "container": "exporter",
+          "device": "nvidia0",
+          "endpoint": "metrics",
+          "gpu": "0",
+          "hostname": "ip-10-42-10-33.ap-northeast-2.compute.internal",
+          "instance": "10.42.10.41:9400",
+          "job": "dcgm-dcgm-exporter",
+          "modelName": "NVIDIA L4",
+          "namespace": "monitoring",
+          "pci_bus_id": "00000000:31:00.0",
+          "pod": "dcgm-dcgm-exporter-m2s7l",
+          "service": "dcgm-dcgm-exporter"
+        },
+        "values": [
+          [
+            1796110691,
+            "16.816"
+          ],
+          [
+            1796110706,
+            "16.816"
+          ],
+          [
+            1796110991,
+            "24.707"
+          ],
+          [
+            1796111006,
+            "24.707"
+          ],
+          [
+            1796111021,
+            "17.668"
+          ],
+          [
+            1796111036,
+            "17.668"
+          ],
+          [
+            1796111051,
+            "17.317"
+          ],
+          [
+            1796111066,
+            "17.317"
+          ]
+        ]
+      }
+    ]
+  }
+}

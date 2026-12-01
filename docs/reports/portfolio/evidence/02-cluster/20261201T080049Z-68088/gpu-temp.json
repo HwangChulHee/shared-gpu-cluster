@@ -1,0 +1,274 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "matrix",
+    "result": [
+      {
+        "metric": {
+          "UUID": "GPU-55602149-083e-f28d-2eef-6469b52c974b",
+          "__name__": "DCGM_FI_DEV_GPU_TEMP",
+          "container": "exporter",
+          "device": "nvidia0",
+          "endpoint": "metrics",
+          "exported_container": "yolo",
+          "exported_namespace": "gpu-training",
+          "exported_pod": "e05-node-loss-20261201075325-7vlhn",
+          "gpu": "0",
+          "hostname": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+          "instance": "10.42.11.217:9400",
+          "job": "dcgm-dcgm-exporter",
+          "modelName": "NVIDIA L4",
+          "namespace": "monitoring",
+          "pci_bus_id": "00000000:31:00.0",
+          "pod": "dcgm-dcgm-exporter-b5tsq",
+          "service": "dcgm-dcgm-exporter"
+        },
+        "values": [
+          [
+            1796111620,
+            "36"
+          ],
+          [
+            1796111635,
+            "36"
+          ],
+          [
+            1796111650,
+            "44"
+          ],
+          [
+            1796111665,
+            "44"
+          ],
+          [
+            1796111680,
+            "47"
+          ],
+          [
+            1796111695,
+            "47"
+          ],
+          [
+            1796111710,
+            "54"
+          ],
+          [
+            1796111725,
+            "54"
+          ],
+          [
+            1796111740,
+            "60"
+          ],
+          [
+            1796111755,
+            "60"
+          ],
+          [
+            1796111770,
+            "63"
+          ],
+          [
+            1796111785,
+            "63"
+          ],
+          [
+            1796111800,
+            "66"
+          ],
+          [
+            1796111815,
+            "66"
+          ]
+        ]
+      },
+      {
+        "metric": {
+          "UUID": "GPU-55602149-083e-f28d-2eef-6469b52c974b",
+          "__name__": "DCGM_FI_DEV_GPU_TEMP",
+          "container": "exporter",
+          "device": "nvidia0",
+          "endpoint": "metrics",
+          "gpu": "0",
+          "hostname": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+          "instance": "10.42.11.217:9400",
+          "job": "dcgm-dcgm-exporter",
+          "modelName": "NVIDIA L4",
+          "namespace": "monitoring",
+          "pci_bus_id": "00000000:31:00.0",
+          "pod": "dcgm-dcgm-exporter-b5tsq",
+          "service": "dcgm-dcgm-exporter"
+        },
+        "values": [
+          [
+            1796111605,
+            "37"
+          ]
+        ]
+      },
+      {
+        "metric": {
+          "UUID": "GPU-6c96d81c-fed3-dc26-4f1a-b86ebb0444c6",
+          "__name__": "DCGM_FI_DEV_GPU_TEMP",
+          "container": "exporter",
+          "device": "nvidia0",
+          "endpoint": "metrics",
+          "exported_container": "yolo",
+          "exported_namespace": "gpu-training",
+          "exported_pod": "e05-node-loss-20261201075325-trxtp",
+          "gpu": "0",
+          "hostname": "ip-10-42-10-33.ap-northeast-2.compute.internal",
+          "instance": "10.42.10.41:9400",
+          "job": "dcgm-dcgm-exporter",
+          "modelName": "NVIDIA L4",
+          "namespace": "monitoring",
+          "pci_bus_id": "00000000:31:00.0",
+          "pod": "dcgm-dcgm-exporter-m2s7l",
+          "service": "dcgm-dcgm-exporter"
+        },
+        "values": [
+          [
+            1796111845,
+            "36"
+          ],
+          [
+            1796111860,
+            "35"
+          ],
+          [
+            1796111875,
+            "35"
+          ],
+          [
+            1796111890,
+            "47"
+          ],
+          [
+            1796111905,
+            "47"
+          ],
+          [
+            1796111920,
+            "52"
+          ],
+          [
+            1796111935,
+            "52"
+          ],
+          [
+            1796111950,
+            "58"
+          ],
+          [
+            1796111965,
+            "58"
+          ],
+          [
+            1796111980,
+            "63"
+          ],
+          [
+            1796111995,
+            "63"
+          ]
+        ]
+      },
+      {
+        "metric": {
+          "UUID": "GPU-6c96d81c-fed3-dc26-4f1a-b86ebb0444c6",
+          "__name__": "DCGM_FI_DEV_GPU_TEMP",
+          "container": "exporter",
+          "device": "nvidia0",
+          "endpoint": "metrics",
+          "gpu": "0",
+          "hostname": "ip-10-42-10-33.ap-northeast-2.compute.internal",
+          "instance": "10.42.10.41:9400",
+          "job": "dcgm-dcgm-exporter",
+          "modelName": "NVIDIA L4",
+          "namespace": "monitoring",
+          "pci_bus_id": "00000000:31:00.0",
+          "pod": "dcgm-dcgm-exporter-m2s7l",
+          "service": "dcgm-dcgm-exporter"
+        },
+        "values": [
+          [
+            1796111605,
+            "47"
+          ],
+          [
+            1796111620,
+            "42"
+          ],
+          [
+            1796111635,
+            "42"
+          ],
+          [
+            1796111650,
+            "39"
+          ],
+          [
+            1796111665,
+            "39"
+          ],
+          [
+            1796111680,
+            "39"
+          ],
+          [
+            1796111695,
+            "39"
+          ],
+          [
+            1796111710,
+            "38"
+          ],
+          [
+            1796111725,
+            "38"
+          ],
+          [
+            1796111740,
+            "36"
+          ],
+          [
+            1796111755,
+            "36"
+          ],
+          [
+            1796111770,
+            "36"
+          ],
+          [
+            1796111785,
+            "36"
+          ],
+          [
+            1796111800,
+            "37"
+          ],
+          [
+            1796111815,
+            "37"
+          ],
+          [
+            1796111830,
+            "36"
+          ],
+          [
+            1796112010,
+            "60"
+          ],
+          [
+            1796112025,
+            "60"
+          ],
+          [
+            1796112040,
+            "49"
+          ]
+        ]
+      }
+    ]
+  }
+}

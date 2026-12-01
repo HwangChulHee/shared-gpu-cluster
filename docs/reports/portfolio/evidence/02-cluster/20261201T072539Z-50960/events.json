@@ -1,0 +1,393 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-01T07:12:24Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "e02-b32-20261201071223-8m7lp",
+                "namespace": "gpu-training",
+                "resourceVersion": "6606",
+                "uid": "beb03936-f958-45fe-8ff5-499edfb9fa95"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-01T07:12:24Z",
+            "message": "Successfully assigned gpu-training/e02-b32-20261201071223-8m7lp to ip-10-42-11-58.ap-northeast-2.compute.internal",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:12:24Z",
+                "name": "e02-b32-20261201071223-8m7lp.18ed0fc04aca533f",
+                "namespace": "gpu-training",
+                "resourceVersion": "6610",
+                "uid": "accbeec2-a3e0-4c6f-a04a-8d84f5e65558"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-01T07:12:25Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{yolo}",
+                "kind": "Pod",
+                "name": "e02-b32-20261201071223-8m7lp",
+                "namespace": "gpu-training",
+                "resourceVersion": "6607",
+                "uid": "beb03936-f958-45fe-8ff5-499edfb9fa95"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-01T07:12:25Z",
+            "message": "Container image \"REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:12:25Z",
+                "name": "e02-b32-20261201071223-8m7lp.18ed0fc069436aeb",
+                "namespace": "gpu-training",
+                "resourceVersion": "6614",
+                "uid": "4399655e-fb0c-4446-aa4f-394568259a78"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+            "source": {
+                "component": "kubelet",
+                "host": "ip-10-42-11-58.ap-northeast-2.compute.internal"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-01T07:12:25Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{yolo}",
+                "kind": "Pod",
+                "name": "e02-b32-20261201071223-8m7lp",
+                "namespace": "gpu-training",
+                "resourceVersion": "6607",
+                "uid": "beb03936-f958-45fe-8ff5-499edfb9fa95"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-01T07:12:25Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:12:25Z",
+                "name": "e02-b32-20261201071223-8m7lp.18ed0fc06a07b197",
+                "namespace": "gpu-training",
+                "resourceVersion": "6616",
+                "uid": "5786d334-f420-406b-8977-5a913e306546"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+            "source": {
+                "component": "kubelet",
+                "host": "ip-10-42-11-58.ap-northeast-2.compute.internal"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-01T07:12:25Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{yolo}",
+                "kind": "Pod",
+                "name": "e02-b32-20261201071223-8m7lp",
+                "namespace": "gpu-training",
+                "resourceVersion": "6607",
+                "uid": "beb03936-f958-45fe-8ff5-499edfb9fa95"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-01T07:12:25Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:12:25Z",
+                "name": "e02-b32-20261201071223-8m7lp.18ed0fc07ab6fe4c",
+                "namespace": "gpu-training",
+                "resourceVersion": "6617",
+                "uid": "4f4f6d1e-0f78-4db8-bb95-df8852098e43"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+            "source": {
+                "component": "kubelet",
+                "host": "ip-10-42-11-58.ap-northeast-2.compute.internal"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-01T07:12:24Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "e02-b32-20261201071223",
+                "namespace": "gpu-training",
+                "resourceVersion": "6604",
+                "uid": "788df7f5-a96a-47e5-ba8a-86ffb0d44e70"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-01T07:12:24Z",
+            "message": "Created pod: e02-b32-20261201071223-8m7lp",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:12:24Z",
+                "name": "e02-b32-20261201071223.18ed0fc04a5e2100",
+                "namespace": "gpu-training",
+                "resourceVersion": "6609",
+                "uid": "47ada345-84ab-45ae-ab20-fe880009d592"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-01T07:14:39Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "e02-b32-20261201071223",
+                "namespace": "gpu-training",
+                "resourceVersion": "7035",
+                "uid": "788df7f5-a96a-47e5-ba8a-86ffb0d44e70"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-01T07:14:39Z",
+            "message": "Job completed",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:14:39Z",
+                "name": "e02-b32-20261201071223.18ed0fdfb99b69bd",
+                "namespace": "gpu-training",
+                "resourceVersion": "7038",
+                "uid": "56af53d6-0f51-436a-a841-42e6481fb2e6"
+            },
+            "reason": "Completed",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-01T07:22:21Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "kind": "Pod",
+                "name": "e02-b32-20261201072219-7zbkc",
+                "namespace": "gpu-training",
+                "resourceVersion": "8449",
+                "uid": "e4cc9709-3f9d-440b-8e51-0163ad2f5f51"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-01T07:22:21Z",
+            "message": "Successfully assigned gpu-training/e02-b32-20261201072219-7zbkc to ip-10-42-11-58.ap-northeast-2.compute.internal",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:22:21Z",
+                "name": "e02-b32-20261201072219-7zbkc.18ed104b1dc41d28",
+                "namespace": "gpu-training",
+                "resourceVersion": "8453",
+                "uid": "a3d05af7-01bf-4243-b77c-07466fab0cc6"
+            },
+            "reason": "Scheduled",
+            "reportingComponent": "default-scheduler",
+            "reportingInstance": "",
+            "source": {
+                "component": "default-scheduler"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-01T07:22:21Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{yolo}",
+                "kind": "Pod",
+                "name": "e02-b32-20261201072219-7zbkc",
+                "namespace": "gpu-training",
+                "resourceVersion": "8450",
+                "uid": "e4cc9709-3f9d-440b-8e51-0163ad2f5f51"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-01T07:22:21Z",
+            "message": "Container image \"REDACTED_ACCOUNT.dkr.ecr.ap-northeast-2.amazonaws.com/shared-gpu-g2-yolo:v1\" already present on machine and can be accessed by the pod",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:22:21Z",
+                "name": "e02-b32-20261201072219-7zbkc.18ed104b40e0b4b7",
+                "namespace": "gpu-training",
+                "resourceVersion": "8461",
+                "uid": "07b13093-c01c-4436-822b-d4a8de987ab0"
+            },
+            "reason": "Pulled",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+            "source": {
+                "component": "kubelet",
+                "host": "ip-10-42-11-58.ap-northeast-2.compute.internal"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-01T07:22:21Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{yolo}",
+                "kind": "Pod",
+                "name": "e02-b32-20261201072219-7zbkc",
+                "namespace": "gpu-training",
+                "resourceVersion": "8450",
+                "uid": "e4cc9709-3f9d-440b-8e51-0163ad2f5f51"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-01T07:22:21Z",
+            "message": "Container created",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:22:21Z",
+                "name": "e02-b32-20261201072219-7zbkc.18ed104b4232b7e3",
+                "namespace": "gpu-training",
+                "resourceVersion": "8462",
+                "uid": "c1f9b138-2802-4607-ab5b-cfa0f70f8d7f"
+            },
+            "reason": "Created",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+            "source": {
+                "component": "kubelet",
+                "host": "ip-10-42-11-58.ap-northeast-2.compute.internal"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-01T07:22:22Z",
+            "involvedObject": {
+                "apiVersion": "v1",
+                "fieldPath": "spec.containers{yolo}",
+                "kind": "Pod",
+                "name": "e02-b32-20261201072219-7zbkc",
+                "namespace": "gpu-training",
+                "resourceVersion": "8450",
+                "uid": "e4cc9709-3f9d-440b-8e51-0163ad2f5f51"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-01T07:22:22Z",
+            "message": "Container started",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:22:22Z",
+                "name": "e02-b32-20261201072219-7zbkc.18ed104b537deed8",
+                "namespace": "gpu-training",
+                "resourceVersion": "8465",
+                "uid": "51d5cc4c-b9e0-45a2-bd18-931cbcfa2b05"
+            },
+            "reason": "Started",
+            "reportingComponent": "kubelet",
+            "reportingInstance": "ip-10-42-11-58.ap-northeast-2.compute.internal",
+            "source": {
+                "component": "kubelet",
+                "host": "ip-10-42-11-58.ap-northeast-2.compute.internal"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-01T07:22:21Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "e02-b32-20261201072219",
+                "namespace": "gpu-training",
+                "resourceVersion": "8448",
+                "uid": "02b3d79b-e187-4570-a167-8fb69f92a3b8"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-01T07:22:21Z",
+            "message": "Created pod: e02-b32-20261201072219-7zbkc",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:22:21Z",
+                "name": "e02-b32-20261201072219.18ed104b1d517b21",
+                "namespace": "gpu-training",
+                "resourceVersion": "8452",
+                "uid": "5d99fc8c-f611-4430-be3b-31b0f07f6ffe"
+            },
+            "reason": "SuccessfulCreate",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        },
+        {
+            "apiVersion": "v1",
+            "count": 1,
+            "eventTime": null,
+            "firstTimestamp": "2026-12-01T07:24:36Z",
+            "involvedObject": {
+                "apiVersion": "batch/v1",
+                "kind": "Job",
+                "name": "e02-b32-20261201072219",
+                "namespace": "gpu-training",
+                "resourceVersion": "8877",
+                "uid": "02b3d79b-e187-4570-a167-8fb69f92a3b8"
+            },
+            "kind": "Event",
+            "lastTimestamp": "2026-12-01T07:24:36Z",
+            "message": "Job completed",
+            "metadata": {
+                "creationTimestamp": "2026-12-01T07:24:36Z",
+                "name": "e02-b32-20261201072219.18ed106a88ed1b6c",
+                "namespace": "gpu-training",
+                "resourceVersion": "8880",
+                "uid": "1342362a-de3d-45f7-bc06-402272b8b9da"
+            },
+            "reason": "Completed",
+            "reportingComponent": "job-controller",
+            "reportingInstance": "",
+            "source": {
+                "component": "job-controller"
+            },
+            "type": "Normal"
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

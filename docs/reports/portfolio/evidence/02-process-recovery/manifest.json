@@ -1,0 +1,32 @@
+[
+  {
+    "path": "experiment.json",
+    "source_sha256": "d182cd149d595a86a1e5d5d91bc4453f6d513be4153d6b5e3ef4eb1cc97fafcd",
+    "published_sha256": "a30a6d1b61c65cec4dcbb20728c21a2aeab541ef74bedd469e0398ca35688aa3",
+    "redacted": true
+  },
+  {
+    "path": "resume.log",
+    "source_sha256": "7d239810b150ab621aebfe8a1901bba5c7e12364a6d1ef812502b12a50433ad2",
+    "published_sha256": "7d239810b150ab621aebfe8a1901bba5c7e12364a6d1ef812502b12a50433ad2",
+    "redacted": false
+  },
+  {
+    "path": "training/args.yaml",
+    "source_sha256": "f34994aeb80a34ce7cffdd81567347110404d9610ae16809de543c2c80cd2b47",
+    "published_sha256": "f34994aeb80a34ce7cffdd81567347110404d9610ae16809de543c2c80cd2b47",
+    "redacted": false
+  },
+  {
+    "path": "training/results.csv",
+    "source_sha256": "54f36d83a2c9a5ae2edb0d606496abd60ab2f292ebf78d0384487a26a839dddb",
+    "published_sha256": "54f36d83a2c9a5ae2edb0d606496abd60ab2f292ebf78d0384487a26a839dddb",
+    "redacted": false
+  },
+  {
+    "path": "training.log",
+    "source_sha256": "53b6cc7248c7c53a568ee86a01f20130bd3489aad64a9e5ca4d23edcd45cfc36",
+    "published_sha256": "53b6cc7248c7c53a568ee86a01f20130bd3489aad64a9e5ca4d23edcd45cfc36",
+    "redacted": false
+  }
+]
