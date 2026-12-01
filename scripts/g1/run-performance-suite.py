@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run six controlled G1 YOLO experiments. No GPU activity in --dry-run mode."""
+"""Run controlled G1 YOLO experiments. No GPU activity in --dry-run mode."""
 import argparse
 import csv
 from datetime import datetime, timezone
@@ -19,6 +19,8 @@ CASES = [
     ("workers-b8-w8", 8, 8),
 ]
 
+LARGE_BATCH_CASES = [(f"batch-b{b}-w2", b, 2) for b in (64, 128, 256)]
+
 EXTRA_CASES = [
     ("batch-b32-w4", 32, 4),
     ("batch-b32-w8", 32, 8),
@@ -31,6 +33,7 @@ def main():
     p.add_argument("--session", required=True, help="Unique session identifier, e.g. g1-20261125-a")
     p.add_argument("--output", type=Path, default=Path("artifacts/g1-comparisons"))
     p.add_argument("--epochs", type=int, default=3)
+    p.add_argument("--large-batches", action="store_true", help="Run Batch 64/128/256 only, Workers 2")
     p.add_argument("--extra-cases", action="store_true",
                    help="Run only the two Batch 32 / Workers 4,8 follow-up cases")
     p.add_argument("--only-case", choices=[c[0] for c in CASES], help="Run one case first for staged validation")
@@ -73,11 +76,13 @@ def main():
     if check.returncode:
         raise SystemExit(check.returncode)
 
+    if args.large_batches and (args.extra_cases or args.only_case or args.exclude_case):
+        p.error("--large-batches cannot be combined with other case selectors")
     if args.extra_cases and (args.only_case or args.exclude_case):
         p.error("--extra-cases cannot be combined with --only-case/--exclude-case")
     if args.only_case and args.exclude_case:
         p.error("--only-case and --exclude-case cannot be combined")
-    available_cases = EXTRA_CASES if args.extra_cases else CASES
+    available_cases = LARGE_BATCH_CASES if args.large_batches else (EXTRA_CASES if args.extra_cases else CASES)
     selected_cases = [
         case for case in available_cases
         if (not args.only_case or case[0] == args.only_case)
@@ -163,6 +168,7 @@ def main():
             if args.upload_s3:
                 failure_dest = f"s3://{args.s3_bucket}/results/g1-comparisons/{args.session}/{name}/"
                 subprocess.run(["aws", "s3", "sync", str(case_output), failure_dest, "--region", args.region], check=False)
+                subprocess.run(["aws", "s3", "cp", str(table), f"s3://{args.s3_bucket}/results/g1-comparisons/{args.session}/comparison.csv", "--region", args.region], check=False)
             print(f"[STOP] {name} failed: exit={result.returncode}; see training.log. No more cases run.", file=sys.stderr)
             raise SystemExit(result.returncode)
 
