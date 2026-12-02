@@ -4,54 +4,9 @@
 
 ## 1. 시스템 아키텍처
 
-```mermaid
-flowchart TB
-    Admin["Administrator<br/>Terraform · kubectl · Helm"]
-    subgraph AWS["AWS · ap-northeast-2"]
-        EKS["Amazon EKS Control Plane<br/>API Server · Scheduler · Job Controller"]
-        subgraph VPC["VPC · 10.42.0.0/16"]
-            IGW["Internet Gateway"]
-            subgraph AZA["ap-northeast-2a"]
-                subgraph PA["Public Subnet · 10.42.0.0/24"]
-                    NAT["NAT Gateway"]
-                end
-                subgraph PRA["Private Subnet · 10.42.10.0/24"]
-                    GA["GPU Worker · g6.xlarge · NVIDIA L4<br/>Training Pod · Device Plugin<br/>DCGM Exporter · Node Exporter"]
-                end
-            end
-            subgraph AZC["ap-northeast-2c"]
-                subgraph PC["Public Subnet · 10.42.1.0/24"]
-                    PublicC["Public Subnet"]
-                end
-                subgraph PRC["Private Subnet · 10.42.11.0/24"]
-                    GB["GPU Worker · g6.xlarge · NVIDIA L4<br/>Training Pod · Device Plugin<br/>DCGM Exporter · Node Exporter"]
-                    CPU["CPU Worker · m6i.large<br/>CoreDNS · Prometheus · Grafana<br/>kube-state-metrics · Node Exporter"]
-                end
-            end
-            EP["S3 Gateway Endpoint"]
-        end
-        S3[("Amazon S3<br/>Dataset · Checkpoint · Results")]
-        ECR["Amazon ECR<br/>Training Container Image"]
-        ASG["GPU Node Group / ASG<br/>Desired capacity: 2"]
-    end
-    Admin -->|"kubectl / Helm"| EKS
-    Admin -. "Terraform / AWS API" .-> ASG
-    EKS ---|"Private API"| GA
-    EKS --- GB
-    EKS --- CPU
-    ASG -. "Instance management" .-> GA
-    ASG -.-> GB
-    GA --> NAT
-    GB --> NAT
-    CPU --> NAT
-    NAT --> IGW
-    IGW -->|"ECR API / registry"| ECR
-    GA --> EP
-    GB --> EP
-    EP --> S3
-    CPU -. "Metrics scrape" .-> GA
-    CPU -. "Metrics scrape" .-> GB
-```
+![EKS 기반 GPU 학습 환경 아키텍처](assets/eks-gpu-architecture.svg)
+
+[아키텍처 원본 SVG](assets/eks-gpu-architecture.svg)
 
 *실험 초기 Worker 배치를 기준으로 표현하였다. Node Group은 두 Private Subnet을 사용하며, 실제 Node 배치는 변경될 수 있다. 일부 공통 시스템 DaemonSet과 세부 AWS API 경로는 생략하였다.*
 
