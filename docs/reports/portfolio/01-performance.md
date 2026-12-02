@@ -4,30 +4,9 @@
 
 ## 1. 시스템 아키텍처
 
-```mermaid
-flowchart TB
-    Local["Local WSL<br/>Terraform · AWS CLI"]
-    subgraph AWS["AWS · ap-northeast-2"]
-        subgraph VPC["VPC · 10.43.0.0/16"]
-            IGW["Internet Gateway"]
-            subgraph PUB["Public Subnet · 10.43.1.0/24 · AZ 2a"]
-                subgraph EC2["EC2 g6.xlarge · NVIDIA L4"]
-                    Train["YOLO11n · PyTorch · CUDA"]
-                    Monitor["Metrics Collector<br/>GPU / CPU / RAM"]
-                    Disk[("EBS gp3 · 100 GiB")]
-                    Train --- Disk
-                    Monitor -. "1초 간격 측정" .-> Train
-                end
-            end
-            IGW --- EC2
-        end
-        S3[("Amazon S3<br/>Dataset / Results / Metrics")]
-    end
-    Local -. "Terraform 생성·삭제" .-> EC2
-    S3 -->|"데이터셋 다운로드"| Train
-    EC2 -->|"실험 결과 백업"| S3
-    S3 -->|"결과 다운로드"| Local
-```
+![단일 GPU 서버 기반 성능 실험 아키텍처](assets/single-gpu-architecture.svg)
+
+[아키텍처 원본 SVG](assets/single-gpu-architecture.svg)
 
 Terraform을 통해 단일 GPU 서버를 구축하고 학습 실행, 자원 사용량 측정 및 결과 저장을 자동화하였다. EC2는 Public Subnet에 배치하되 외부 인바운드는 허용하지 않았으며, 기존 IAM Instance Profile로 S3에 접근하였다.
 
